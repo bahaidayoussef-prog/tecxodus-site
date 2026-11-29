@@ -1,0 +1,407 @@
+@@ etiquetage-cosmetique-mentions-obligatoires
+t: Étiquetage des cosmétiques au Maroc : les 9 mentions obligatoires
+s: Étiquetage cosmétique au Maroc : mentions obligatoires
+d: Dénomination, responsable, origine, contenu, durabilité, précautions, lot, ingrédients : les mentions exigées sur un cosmétique vendu au Maroc.
+c: cosmetiques
+k: étiquetage cosmétique, mentions obligatoires, Maroc, ingrédients
+src: circcosm
+---
+> Un cosmétique vendu au Maroc doit porter sur son récipient et son emballage neuf mentions : dénomination sans confusion avec un médicament, nom et adresse du fabricant ou du responsable de la mise sur le marché, pays d’origine, contenu, date de durabilité minimale ou durée après ouverture, précautions d’emploi, numéro de lot et liste des ingrédients. Elles doivent être indélébiles, apparentes et disponibles en arabe et/ou en français.
+## Les mentions une à une
+|N°|Mention|Précision de la circulaire|
+|1|Dénomination|Ne doit pas créer de confusion avec un médicament ou une maladie|
+|2|Fabricant ou responsable de la mise sur le marché|Nom ou raison sociale et adresse(s)|
+|3|Pays d’origine|—|
+|4|Contenu|Masse ou volume, sauf moins de 5 g ou 5 ml, échantillons gratuits, unidoses|
+|5|Date de durabilité minimale|« À utiliser de préférence avant fin… » ou symbole suivi de la date|
+|6|Durée d’utilisation après ouverture|Pour les produits dont la durabilité dépasse 30 mois|
+|7|Précautions particulières d’emploi|Sur notice ou étiquette jointe si impossible sur l’emballage|
+|8|Numéro de lot|Sur l’emballage seul si le produit est trop petit|
+|9|Liste des ingrédients|Ordre décroissant de poids, précédée du mot « ingrédients »|
+## Les règles de présentation
+Les mentions doivent figurer « en caractères indélébiles et apposées de façon apparente ». Quand la taille du produit l’empêche, une notice, une étiquette, une bande ou une carte jointe peut porter les précautions et la liste des ingrédients, avec un renvoi par symbole sur l’emballage. La question de la langue est traitée dans [étiquetage en arabe et en français](@etiquetage-cosmetique-arabe-francais) ; les dates dans [date de durabilité et PAO](@date-durabilite-pao-cosmetique).
+## Mentions supplémentaires pour le cannabis
+Les produits à base de cannabis ajoutent : numéro(s) d’autorisation ANRAC, nom et quantité de la matière utilisée, expéditeur et destinataire, mention « produit de cannabis » ou logo, et emplacement du futur numéro d’enregistrement à côté du responsable de la mise sur le marché.
+## Modifier une étiquette
+Toute modification des mentions légales est une variation majeure qui impose une mise à jour du certificat. Une modification mineure de l’étiquetage ou de l’emballage se déclare par lettre de notification.
+## Contrôler avant l’expédition, pas après
+Le contrôle d’étiquette coûte peu sur une maquette et beaucoup sur un conteneur. Validez un « bon à tirer » par référence, puis vérifiez à la réception en entrepôt quelques unités de chaque lot. Un réétiquetage au Maroc doit rester dans le cadre de votre activité déclarée : voir [réétiqueter en entrepôt](@reetiquetage-cosmetiques-entrepot-regles).
+? Le numéro de lot est-il obligatoire sur tous les cosmétiques ?
+= Oui. Si les dimensions réduites du produit l’empêchent, il peut figurer uniquement sur l’emballage.
+? Les échantillons gratuits doivent-ils indiquer le contenu ?
+= Non, la mention du contenu n’est pas exigée pour les emballages de moins de 5 g ou 5 ml, les échantillons gratuits et les unidoses.
+? Peut-on mettre la liste des ingrédients sur une notice ?
+= Oui en cas d’impossibilité pratique, à condition qu’un symbole ou une indication abrégée sur l’emballage renvoie le consommateur à la notice.
+
+@@ etiquetage-cosmetique-arabe-francais
+t: Étiquette cosmétique en arabe ou en français : ce qu’exige le Maroc
+s: Étiquette cosmétique : arabe et/ou français au Maroc
+d: Les mentions obligatoires d’un cosmétique doivent être disponibles en arabe et/ou en français. Comment adapter une étiquette importée sans erreur.
+c: cosmetiques
+k: étiquette arabe, cosmétique, langue, Maroc
+src: circcosm
+---
+> La circulaire du 25 octobre 2023 exige que toutes les mentions obligatoires d’un cosmétique soient disponibles « en langue arabe et/ou française ». Une étiquette uniquement en anglais, en turc ou en chinois ne suffit donc pas : il faut au minimum l’arabe ou le français, et beaucoup d’importateurs choisissent les deux pour toucher tous les consommateurs.
+## Ce que dit le texte
+La formule « arabe et/ou française » laisse le choix entre l’une, l’autre ou les deux langues. Elle concerne toutes les informations obligatoires : dénomination, responsable, origine, contenu, dates, précautions, lot et ingrédients. La liste des ingrédients suit habituellement la nomenclature internationale INCI ; le mot qui la précède, « ingrédients », doit lui aussi être compréhensible pour le consommateur marocain.
+## Les trois stratégies d’étiquetage
+|Stratégie|Avantage|Point d’attention|
+|Étiquette d’origine déjà en français|Aucune adaptation|Vérifier que le responsable de la mise sur le marché marocain est cité si nécessaire|
+|Étiquette spécifique Maroc imprimée par le fabricant|Rendu professionnel, aucune manipulation locale|Minimum de commande, délais d’impression|
+|Sur-étiquette apposée au Maroc|Souplesse|Opération à encadrer : activité déclarée, traçabilité, adhérence durable|
+## Bien traduire les précautions
+Les précautions d’emploi et avertissements sont les mentions les plus sensibles. Une traduction approximative de « Éviter le contact avec les yeux » ou « Réservé à un usage professionnel » peut induire en erreur. Faites relire la version arabe par une personne compétente et gardez la même structure que l’original, mention par mention.
+## La sur-étiquette, une opération encadrée
+Coller une étiquette en arabe sur un produit fini importé est une manipulation qui touche les mentions légales. Elle doit correspondre exactement à la maquette déposée lors de l’enregistrement, ne masquer aucune information d’origine indispensable, et être tracée par lot. Voir [réétiqueter en entrepôt](@reetiquetage-cosmetiques-entrepot-regles).
+## La checklist de relecture
+1. toutes les mentions de l’article 10 présentes ;
+2. arabe et/ou français pour chacune ;
+3. caractères lisibles et indélébiles ;
+4. aucune allégation thérapeutique dans l’une ou l’autre langue ;
+5. cohérence parfaite avec la maquette du dossier.
+? Une étiquette uniquement en anglais est-elle acceptée ?
+= Non, les mentions obligatoires doivent être disponibles en arabe et/ou en français.
+? Faut-il obligatoirement les deux langues ?
+= Non, le texte dit « arabe et/ou française ». Une seule des deux langues satisfait l’exigence, mais les deux améliorent la lisibilité pour le consommateur.
+? La liste INCI doit-elle être traduite ?
+= Les noms INCI sont une nomenclature internationale. Vérifiez auprès de l’AMMPS la présentation attendue et assurez-vous que l’intitulé « ingrédients » figure dans la langue retenue.
+
+@@ date-durabilite-pao-cosmetique
+t: Date de durabilité minimale et PAO : dater correctement un cosmétique
+s: Date de durabilité et PAO d’un cosmétique au Maroc
+d: Quand indiquer une date de péremption, quand la remplacer par la durée après ouverture, et comment gérer ces dates en stock.
+c: cosmetiques
+k: date de durabilité, PAO, période après ouverture, cosmétique
+src: circcosm
+---
+> Un cosmétique porte une date de durabilité minimale (« à utiliser de préférence avant fin… » ou le symbole sablier suivi de la date). Si sa durabilité dépasse 30 mois, la date n’est pas obligatoire, mais il faut alors indiquer la durée d’utilisation après ouverture (PAO, symbole du pot ouvert avec la durée en mois ou années), sauf si ce concept n’est pas pertinent.
+## Deux mécanismes, deux usages
+|Produit|Mention|Exemple|
+|Durabilité de 30 mois ou moins|Date de durabilité minimale|« À utiliser de préférence avant fin 06/2028 »|
+|Durabilité supérieure à 30 mois|Durée après ouverture|Symbole pot ouvert « 12M »|
+|Produit dont l’ouverture n’a pas de sens (aérosol, unidose)|Selon pertinence|Vérifier avec le fabricant|
+La date s’exprime en jour/mois/année ou mois/année. Elle correspond à la date jusqu’à laquelle le produit, conservé dans des conditions appropriées, continue à remplir sa fonction initiale.
+## « Conservé dans des conditions appropriées »
+La date n’a de valeur que si les conditions de stockage annoncées sont respectées. Ces conditions figurent dans la fiche signalétique du dossier d’enregistrement (rubrique « conditions de stockage et durée de conservation »). Un stock exposé à de fortes chaleurs, en conteneur au port ou dans un local mal ventilé, peut se dégrader avant la date. Voir [la température de stockage en été](@temperature-stockage-cosmetiques-ete).
+## Gérer les dates en entrepôt
+1. **Saisir la date à la réception**, lot par lot, pas seulement le numéro de lot.
+2. **Expédier selon la date (FEFO)** : le lot qui expire le premier sort le premier.
+3. **Fixer un seuil de commercialisation** : beaucoup de distributeurs refusent un produit à moins de quelques mois de sa date ; définissez votre règle avec vos clients.
+4. **Bloquer les lots proches de la date** et décider : promotion, déstockage, destruction tracée.
+Pour les produits avec PAO uniquement, la date de fabrication tirée du numéro de lot et la durée de stabilité déclarée servent de repère interne.
+## Les erreurs à éviter
+- confondre date de fabrication et date de durabilité ;
+- omettre la PAO sur un produit sans date ;
+- réétiqueter avec une date différente de celle du fabricant ;
+- stocker sans enregistrer les dates, ce qui rend impossible une rotation correcte.
+Voir [traçabilité par lot et FEFO](@tracabilite-lots-fefo-cosmetiques).
+? Un parfum doit-il porter une date de péremption ?
+= Si sa durabilité minimale excède 30 mois, la date n’est pas obligatoire ; la durée après ouverture est alors indiquée lorsque le concept est pertinent.
+? Le symbole sablier remplace-t-il la mention écrite ?
+= Oui, la circulaire admet la mention « à utiliser de préférence avant fin… » ou le symbole suivi de la date.
+? Qui fixe la durée après ouverture ?
+= Le fabricant, sur la base des études de stabilité figurant au dossier technique.
+
+@@ certificat-vente-libre-cosmetique
+t: Certificat de vente libre d’un cosmétique : import et export
+s: Certificat de vente libre (CVL) cosmétique au Maroc
+d: À l’import, le CVL du pays d’origine prouve que le produit y est vendu légalement ; à l’export, l’AMMPS délivre le CVL des produits enregistrés au Maroc.
+c: cosmetiques
+k: certificat de vente libre, CVL, cosmétique, export
+src: circcosm,tarkhiss,douane
+---
+> Le certificat de vente libre (CVL) atteste qu’un produit est légalement commercialisé dans un pays. À l’importation, le CVL ou l’autorisation de mise en vente du pays d’origine fait partie du dossier d’enregistrement d’un cosmétique. À l’exportation, l’autorité sanitaire marocaine délivre un CVL pour les produits enregistrés au Maroc, démarche ouverte sur TARKHISS.
+## Le CVL dans un dossier d’importation
+Pour un cosmétique importé, le dossier administratif comprend « une attestation d’autorisation de mise en vente dans le pays d’origine visée par l’autorité compétente ou de tutelle », ou un certificat de vente libre, en original ou copie certifiée conforme. Le document doit désigner le produit tel qu’il sera enregistré : même nom, même fabricant.
+|Pays d’origine|Document fréquent|À vérifier|
+|Union européenne|Certificat émis par une autorité ou une organisation professionnelle habilitée|Visa ou légalisation demandée|
+|Turquie, Asie|Certificat d’autorité sanitaire ou chambre de commerce|Autorité « compétente ou de tutelle »|
+|Produit façonné à l’étranger sans CVL|Contrat de sous-traitance|Voir [façonnage à l’étranger](@cosmetique-faconne-etranger-sous-traitance)|
+## Le CVL pour exporter depuis le Maroc
+L’article 12 de la circulaire permet de délivrer un CVL pour un cosmétique enregistré au Maroc, en vue de son exportation. Le dossier :
+- demande précisant les pays d’exportation ;
+- copie du certificat d’enregistrement en vigueur ;
+- autorisation d’exportation ANRAC valide pour les produits au cannabis ;
+- engagement du représentant légal qu’aucune modification n’a affecté le dossier initial.
+Pour un produit fabriqué au Maroc, le CVL n’est délivré qu’après l’obtention du certificat d’enregistrement.
+## CVL et dédouanement
+Le certificat de vente libre figure aussi dans la liste des documents cosmétiques recevables par la douane (circulaire n° 6546/311). Demandez à votre transitaire dans quelle situation il sera présenté, car le document de base reste le certificat d’enregistrement.
+## Anticiper les délais
+Un CVL étranger peut demander plusieurs semaines entre la demande, l’émission et la légalisation. Demandez-le dès le début du projet, et vérifiez sa date : un document ancien peut être refusé.
+? Un CVL d’un pays de transit est-il accepté ?
+= Le texte vise l’autorisation de mise en vente dans le pays d’origine. Un document d’un pays de simple transit ne remplit pas cette fonction.
+? Les coopératives d’argan peuvent-elles obtenir un CVL ?
+= Oui si leurs produits sont enregistrés au Maroc : le CVL d’export est délivré sur la base du certificat d’enregistrement en vigueur.
+? Le CVL doit-il être traduit ?
+= Prévoyez une traduction en français ou en arabe si l’original est dans une autre langue, selon les consignes du formulaire en vigueur.
+
+@@ cosmetique-vrac-conditionne-maroc
+t: Importer un cosmétique en vrac et le conditionner au Maroc
+s: Cosmétique importé en vrac et conditionné au Maroc
+d: Importer une crème ou un shampooing en vrac et le remplir au Maroc : déclaration d’activité, pièces spécifiques, marque OMPIC et contrôle des lots.
+c: cosmetiques
+k: cosmétique vrac, conditionnement Maroc, sous-traitance, importation
+src: circcosm
+---
+> Importer un cosmétique en vrac pour le conditionner au Maroc est prévu par la circulaire de 2023. L’établissement doit déclarer l’activité de conditionnement du produit en vrac, et le dossier d’enregistrement ajoute l’autorisation d’exercice du fabricant dans son pays, le contrat entre le fabricant et la société marocaine et le certificat OMPIC du nom de marque.
+## Pourquoi ce modèle intéresse les marques
+Le vrac réduit le coût de transport, permet d’adapter les contenances au marché local et de produire une étiquette en arabe directement sur l’emballage. Mais il transforme l’importateur en acteur de la fabrication : il manipule un produit nu, et sa responsabilité s’étend au conditionnement.
+## La déclaration d’établissement
+Le modèle de déclaration (annexe B) distingue le « produit en vrac » et le « conditionnement du produit en vrac ». Cochez exactement les activités réalisées et déclarez les moyens : salle de conditionnement, équipements de remplissage, contrôle qualité. Si le conditionnement est sous-traité, identifiez le site.
+## Les pièces spécifiques du dossier
+|Pièce|Pourquoi|
+|Autorisation d’exercice du fabricant dans le pays d’origine (ou équivalent)|Prouver que le vrac vient d’un fabricant autorisé|
+|Contrat entre le fabricant et la société marocaine|Fixer les responsabilités|
+|Certificat OMPIC du nom de marque|Exigé pour les produits importés en vrac et conditionnés au Maroc|
+|Certificat BPF ISO 22716 ou équivalent|Bonnes pratiques de fabrication|
+## Les bonnes pratiques côté Maroc
+Le conditionnement est une étape de fabrication. La norme ISO 22716 couvre aussi le remplissage, l’étiquetage et le contrôle. Prévoyez :
+1. une zone propre séparée du stockage général ;
+2. une quarantaine du vrac jusqu’au contrôle ;
+3. un numéro de lot de conditionnement relié au lot de vrac ;
+4. des échantillons conservés par lot ;
+5. la libération de chaque lot par une personne qualifiée.
+Voir [BPF et ISO 22716](@bpf-iso-22716-cosmetique).
+## Ce qu’un entrepôt logistique peut faire, ou non
+Un entrepôt 3PL peut recevoir, stocker en quarantaine et expédier le vrac et les produits conditionnés. Le remplissage d’un produit nu relève en revanche d’un site de fabrication adapté. Ne confiez pas cette opération à un site non déclaré.
+? Le vrac importé doit-il être enregistré ?
+= C’est le produit fini qui est enregistré par référence, avec les pièces spécifiques prévues pour un produit importé en vrac et conditionné au Maroc.
+? Faut-il une marque déposée à l’OMPIC ?
+= Oui, la circulaire demande le certificat d’enregistrement OMPIC du nom de marque pour les produits importés en vrac et conditionnés au Maroc.
+? Peut-on conditionner dans un entrepôt de stockage ?
+= Le conditionnement d’un produit en vrac est une activité de fabrication qui doit être déclarée et réalisée dans des conditions conformes aux bonnes pratiques.
+
+@@ cosmetique-faconne-etranger-sous-traitance
+t: Cosmétique façonné à l’étranger pour une marque marocaine : le dossier
+s: Cosmétique façonné à l’étranger : sous-traitance et dossier
+d: Votre marque est fabriquée par un façonnier en Turquie, en France ou en Asie : contrat de sous-traitance, marque OMPIC et pièces de l’enregistrement.
+c: cosmetiques
+k: façonnage, sous-traitance, marque privée, cosmétique importé
+src: circcosm
+---
+> Quand un fabricant étranger produit un cosmétique pour une marque marocaine (marque propre ou « private label »), le produit n’a souvent pas de certificat de vente libre dans le pays d’origine. La circulaire prévoit alors la copie du contrat de sous-traitance entre la société marocaine et le fabricant, ainsi que le certificat OMPIC du nom de marque.
+## Le cas typique
+Une société marocaine crée sa marque de soins, choisit un façonnier à l’étranger, valide une formule et un packaging, puis importe le produit fini. Le produit n’est pas vendu dans le pays du façonnier : impossible d’obtenir l’autorisation de mise en vente qu’on demanderait pour une marque internationale.
+## Les pièces qui remplacent le CVL
+|Pièce|Contenu attendu|
+|Contrat de sous-traitance|Parties, produits, responsabilités qualité, propriété de la formule, communication du dossier technique|
+|Certificat OMPIC|Le nom de marque enregistré au Maroc|
+|Attestation du fabricant|Autorise la société marocaine à commercialiser le produit|
+|Certificat ISO 22716 du façonnier|Bonnes pratiques de fabrication du site|
+Les autres pièces du dossier restent les mêmes : fiche signalétique, fiche de sécurité au Centre antipoison, maquette, notice.
+## Ce que le contrat doit prévoir
+1. la fourniture du dossier technique, ou l’accès à celui-ci pendant au moins 10 ans après le dernier lot ;
+2. la notification de toute modification de formule, de site ou d’emballage, qui déclenche une variation majeure au Maroc ;
+3. le bulletin d’analyse de chaque lot ;
+4. la coopération en cas d’effet indésirable ou de rappel ;
+5. l’étiquetage en arabe et/ou en français conforme à la maquette.
+## Le rôle de la société marocaine
+Dans ce modèle, la société marocaine est commettant et titulaire du certificat. Elle porte la cosmétovigilance et répond du produit vis-à-vis de l’autorité. Sa capacité à documenter la chaîne compte : qui fabrique, où, selon quelles spécifications, et comment chaque lot est tracé jusqu’au client.
+? Faut-il un CVL pour un produit en marque privée ?
+= Si le produit façonné à l’étranger ne dispose pas de CVL dans le pays d’origine, la circulaire demande la copie du contrat de sous-traitance.
+? Qui est le « commettant » ?
+= La société pour le compte de laquelle le produit est fabriqué, ici la société marocaine titulaire de la marque.
+? Le façonnier doit-il être certifié ISO 22716 ?
+= Le dossier comprend un certificat BPF ISO 22716 ou équivalent pour le site de fabrication.
+
+@@ marque-ompic-produit-cosmetique
+t: Marque déposée à l’OMPIC : quand l’exige-t-on pour un cosmétique ?
+s: Marque OMPIC et enregistrement d’un cosmétique
+d: Le certificat OMPIC du nom de marque est demandé pour les cosmétiques fabriqués au Maroc, façonnés à l’étranger ou importés en vrac. Ce qu’il faut savoir.
+c: cosmetiques
+k: OMPIC, marque, cosmétique, enregistrement
+src: circcosm
+---
+> La circulaire de 2023 demande le certificat d’enregistrement de la marque à l’Office marocain de la propriété industrielle et commerciale (OMPIC) pour trois cas : les cosmétiques fabriqués localement, ceux façonnés à l’étranger et ceux importés en vrac et conditionnés au Maroc. Pour une marque internationale importée finie, c’est l’attestation du fabricant et l’autorisation de mise en vente au pays d’origine qui jouent ce rôle.
+## Pourquoi l’OMPIC ?
+Dans ces trois cas, la marque est portée par une société marocaine ou utilisée sur un produit conditionné au Maroc. Le certificat OMPIC prouve que la société a des droits sur le nom qu’elle met sur le marché, et évite qu’un produit soit enregistré sous une marque appartenant à un tiers.
+|Situation|Certificat OMPIC demandé ?|
+|Fabrication locale|Oui|
+|Façonnage à l’étranger (marque marocaine)|Oui|
+|Import en vrac conditionné au Maroc|Oui|
+|Import d’un produit fini de marque étrangère|Non cité ; attestation du fabricant|
+## Anticiper le dépôt de marque
+Le dépôt et l’enregistrement d’une marque prennent du temps. Déposez la marque dès la conception du projet, dans la classe correspondant aux cosmétiques, et avant de commander les emballages. Changer de nom après coup signifie refaire maquettes, étiquettes et parfois dossier.
+## Vérifier la disponibilité du nom
+Avant tout dépôt, vérifiez qu’aucune marque proche n’existe déjà pour des produits similaires. Une opposition ou un litige peut bloquer la commercialisation, même après l’enregistrement sanitaire.
+## Cohérence entre marque, étiquette et certificat
+Le nom déposé, le nom sur l’étiquette et le nom sur le certificat d’enregistrement doivent être identiques. Une variation (accent, tiret, mot ajouté) peut créer un doute lors d’un contrôle. Changer de nom commercial est d’ailleurs une variation majeure.
+? Un importateur de marque étrangère doit-il déposer la marque à l’OMPIC ?
+= La circulaire ne liste pas cette pièce pour un produit fini importé de marque étrangère ; le dossier repose sur l’attestation du fabricant et l’autorisation de mise en vente au pays d’origine.
+? Une demande de marque en cours suffit-elle ?
+= Le texte parle du certificat d’enregistrement OMPIC. Faites confirmer par l’AMMPS si une preuve de dépôt peut être acceptée provisoirement.
+? Peut-on changer le nom d’un produit enregistré ?
+= Oui, mais c’est une variation majeure qui impose la mise à jour du certificat.
+
+@@ bpf-iso-22716-cosmetique
+t: BPF et ISO 22716 : la preuve de bonne fabrication d’un cosmétique
+s: ISO 22716 : bonnes pratiques de fabrication cosmétique
+d: Pourquoi le certificat ISO 22716 ou équivalent est demandé pour enregistrer un cosmétique au Maroc, ce qu’il couvre et comment le vérifier.
+c: cosmetiques
+k: ISO 22716, BPF, bonnes pratiques de fabrication, cosmétique
+src: circcosm
+---
+> Le dossier d’enregistrement d’un cosmétique comprend un certificat de bonnes pratiques de fabrication (BPF) ISO 22716 ou équivalent. La norme ISO 22716 décrit l’organisation de la production, du contrôle, du stockage et de l’expédition des cosmétiques. Elle sert aussi de base à la déclaration sur l’honneur qui peut remplacer le dépôt du dossier technique.
+## Ce que couvre ISO 22716
+La norme traite du personnel, des locaux, des équipements, des matières premières et articles de conditionnement, de la production, des produits finis, du laboratoire de contrôle, du traitement des produits hors spécifications, des déchets, de la sous-traitance, des déviations, des réclamations et rappels, de la gestion des modifications, de l’audit interne et de la documentation. Le stockage et l’expédition y figurent : la chaîne ne s’arrête pas à la sortie de l’usine.
+## Ce qu’il faut vérifier sur le certificat
+|Point|Pourquoi|
+|Nom et adresse du site|Doivent correspondre au site de fabrication déclaré|
+|Périmètre|Fabrication, conditionnement, contrôle : selon ce qui est réalisé|
+|Organisme émetteur|Organisme reconnu ou autorité|
+|Validité|Certificat en cours au moment du dépôt|
+## Le « ou équivalent »
+La circulaire accepte un certificat ISO 22716 « ou équivalent ». Selon les pays, l’équivalent peut être une attestation de conformité délivrée par l’autorité ou une certification BPF reconnue. Faites confirmer par l’AMMPS l’équivalence d’un document inhabituel avant de le déposer.
+## ISO 22716 et la déclaration sur l’honneur
+Lorsque le dossier technique n’est pas déposé, l’établissement fournit une déclaration sur l’honneur légalisée attestant que le produit a été développé selon ISO 22716 et que le dossier technique est archivé. Cette déclaration engage la société marocaine : elle doit pouvoir produire les documents à tout moment.
+## Et après le site de fabrication ?
+Les bonnes pratiques valent aussi pour le stockage. Dans votre entrepôt ou chez votre prestataire : zone propre et sèche, séparation des produits non conformes, gestion des retours, traçabilité des lots, nettoyage documenté, lutte contre les nuisibles. Ces éléments seront regardés en cas d’inspection. Voir [préparer une inspection](@inspection-ammps-entrepot-preparer).
+? Un certificat ISO 9001 suffit-il ?
+= ISO 9001 est une norme de management de la qualité générale. La circulaire demande ISO 22716 ou un équivalent en bonnes pratiques de fabrication cosmétique : faites valider toute équivalence.
+? Le conditionneur au Maroc doit-il appliquer ISO 22716 ?
+= Le conditionnement fait partie de la fabrication. Les bonnes pratiques s’appliquent à cette étape comme au reste de la production.
+? Que faire si le certificat expire pendant l’instruction ?
+= Demandez au fabricant le certificat renouvelé et transmettez-le dès réception pour éviter une demande de complément.
+
+@@ evaluation-securite-cosmetique
+t: Évaluation de la sécurité d’un cosmétique : ce qu’attend le dossier
+s: Évaluation de la sécurité d’un cosmétique au Maroc
+d: Attestation d’évaluation de la sécurité, profil toxicologique, preuves des allégations : ce que le dossier technique doit démontrer pour un cosmétique.
+c: cosmetiques
+k: évaluation sécurité, toxicologie, allégations, cosmétique
+src: circcosm,ue1223
+---
+> Le dossier technique d’un cosmétique comprend une attestation d’évaluation de la sécurité pour la santé humaine du produit fini, réalisée selon les bonnes pratiques de laboratoire et tenant compte du profil toxicologique des ingrédients, de leur structure chimique et de leur niveau d’exposition. S’y ajoutent les preuves de l’effet revendiqué quand la nature du produit le justifie.
+## Qui évalue ?
+La fiche de sécurité de l’annexe D demande le nom, le prénom et les coordonnées de la personne qualifiée désignée pour l’évaluation de la sécurité. Pour une marque internationale, c’est souvent l’évaluateur du fabricant ; pour une marque marocaine façonnée à l’étranger, précisez contractuellement qui réalise et signe l’évaluation.
+## Les trois facteurs pris en compte
+|Facteur|Question|
+|Profil toxicologique des ingrédients|L’ingrédient présente-t-il un danger à la dose utilisée ?|
+|Structure chimique|Des impuretés ou des réactions sont-elles possibles ?|
+|Niveau d’exposition|Produit rincé ou non, zone d’application, fréquence, public|
+Un même ingrédient peut être acceptable dans un shampooing rincé et poser question dans une crème pour bébé laissée sur la peau.
+## Les ingrédients réglementés
+La circulaire renvoie aux annexes du règlement européen 1223/2009 : substances interdites, substances restreintes, colorants, conservateurs et filtres UV admis. Elle interdit aussi les substances cancérogènes, mutagènes ou toxiques pour la reproduction. L’évaluation doit montrer que chaque ingrédient respecte ces listes. Voir [substances interdites et restreintes](@substances-interdites-cosmetiques-annexes).
+## Les allégations à prouver
+« Hypoallergénique », « testé dermatologiquement », « non comédogène », « hydratation 48 h », « résistant à l’eau » : chaque allégation doit être soutenue par un test ou une donnée. Une allégation sans preuve fragilise le dossier ; une allégation de soin d’une maladie fait sortir le produit du champ cosmétique.
+## Ce que l’importateur doit vérifier
+1. l’existence d’une évaluation signée pour la formule exacte importée ;
+2. sa mise à jour après toute modification de formule ;
+3. la cohérence entre les allégations de l’étiquette, la notice, le site internet et les preuves ;
+4. la mention des populations sensibles (enfants, femmes enceintes) quand elles sont visées.
+? L’évaluation de la sécurité doit-elle être déposée ?
+= Elle fait partie du dossier technique. Si celui-ci n’est pas déposé, elle doit être archivée et pouvoir être communiquée à l’administration à tout moment.
+? Une évaluation européenne est-elle utilisable ?
+= Elle constitue une base solide, à condition qu’elle porte sur la formule exacte et que les ingrédients respectent les listes auxquelles renvoie la circulaire.
+? Faut-il prouver chaque allégation ?
+= La circulaire demande les preuves de l’effet revendiqué lorsque la nature de l’effet ou du produit le justifie. En pratique, toute allégation mesurable doit pouvoir être justifiée.
+
+@@ fiche-securite-centre-antipoison-cosmetique
+t: Fiche de sécurité au Centre antipoison : une pièce clé du dossier cosmétique
+s: Fiche de sécurité cosmétique au Centre antipoison (CAPM)
+d: Avant l’enregistrement, la formule d’un cosmétique est déclarée au Centre antipoison et de pharmacovigilance du Maroc. Contenu de la fiche et utilité.
+c: cosmetiques
+k: Centre antipoison, CAPM, fiche de sécurité, cosmétique
+src: circcosm
+---
+> Le dossier d’enregistrement d’un cosmétique comprend l’accusé de réception de la fiche de sécurité de la formule qualitative et quantitative, déposée auprès du Centre antipoison et de pharmacovigilance du Maroc. Cette fiche permet aux toxicologues de réagir vite en cas d’ingestion ou d’exposition accidentelle. Toute modification de formule doit aussi lui être notifiée.
+## Pourquoi le Centre antipoison
+En cas d’accident (un enfant qui avale un produit, une projection dans l’œil, une réaction cutanée grave), les médecins appellent le Centre antipoison. Celui-ci doit connaître la composition exacte du produit pour conseiller la bonne conduite à tenir. Le dépôt de la formule est donc à la fois une formalité d’enregistrement et un outil de santé publique.
+## Le contenu de la fiche (annexe D)
+1. dénomination du produit ;
+2. nom, adresse et raison sociale du demandeur ;
+3. catégorie et utilisation ;
+4. formule qualitative et quantitative ;
+5. données toxicologiques ;
+6. durée de vie ;
+7. aspect organoleptique ;
+8. présentations et conditionnements commercialisés ;
+9. nom et coordonnées de la personne qualifiée chargée de l’évaluation de la sécurité.
+## Le circuit
+|Moment|Démarche|
+|Avant l’enregistrement|Dépôt de la fiche de sécurité, obtention de l’accusé de réception|
+|Dépôt du dossier|Accusé de réception joint au dossier administratif|
+|Modification de formule|Lettre de notification au Centre, accusé joint à la mise à jour du certificat|
+## La confidentialité de la formule
+La formule quantitative est une information sensible pour le fabricant. Elle est transmise dans le cadre de cette déclaration de sécurité. Si le fabricant hésite à la communiquer à l’importateur, organisez une transmission directe au Centre, tout en obtenant l’accusé de réception nécessaire au dossier.
+## Lien avec la cosmétovigilance
+Les signalements d’effets indésirables reçus par le Centre et ceux recueillis par l’entreprise se rejoignent. La personne chargée de la cosmétovigilance doit savoir où trouver la fiche et la formule à jour. Voir [la cosmétovigilance en entreprise](@cosmetovigilance-responsable-entreprise).
+? La fiche de sécurité est-elle la même que la FDS des matières premières ?
+= Non. La fiche de l’annexe D porte sur le produit cosmétique fini. Les fiches de données de sécurité des matières premières font partie du dossier technique.
+? Faut-il refaire la fiche à chaque renouvellement ?
+= Le renouvellement suppose l’absence de modification. En cas de modification de formule, une notification au Centre est exigée pour la mise à jour.
+? Qui dépose la fiche ?
+= L’établissement demandeur de l’enregistrement, dont l’identité figure sur la fiche.
+
+@@ cosmetovigilance-responsable-entreprise
+t: Cosmétovigilance : désigner un responsable et traiter les effets indésirables
+s: Cosmétovigilance au Maroc : rôle du responsable
+d: La déclaration d’établissement identifie la personne chargée de la cosmétovigilance. Ses missions, ses outils et le lien avec l’entrepôt pour les rappels.
+c: cosmetiques
+k: cosmétovigilance, effets indésirables, responsable, rappel
+src: circcosm
+---
+> La cosmétovigilance consiste à recueillir, évaluer et suivre les effets indésirables des cosmétiques après leur mise sur le marché. Au Maroc, la déclaration d’un établissement cosmétique identifie la personne chargée de la cosmétovigilance. Elle doit pouvoir relier une réclamation à un lot, consulter la formule et organiser un retrait si nécessaire.
+## Une obligation inscrite dans la déclaration
+La rubrique VI du modèle de déclaration (annexe B) est consacrée à « l’identification de la personne chargée de la cosmétovigilance au sein de l’établissement ». Changer cette personne est une modification à déclarer dans le mois.
+## Les missions au quotidien
+1. **Recevoir** les signalements : clients, distributeurs, pharmacies, réseaux sociaux, service après-vente.
+2. **Documenter** : produit, numéro de lot, date d’achat, description de l’effet, gravité, photos si disponibles.
+3. **Évaluer** avec le fabricant et l’évaluateur de sécurité.
+4. **Déclarer** aux autorités selon les consignes en vigueur, notamment en cas d’effet grave.
+5. **Agir** : information des consommateurs, blocage de lots, retrait ou rappel.
+## Le registre de cosmétovigilance
+|Champ|Exemple|
+|Date de réception|12/03/2027|
+|Produit et référence|Crème visage 50 ml|
+|Numéro de lot|L2601A|
+|Effet décrit|Rougeurs après application|
+|Gravité|Non grave / grave|
+|Actions|Analyse lot, réponse client, information fabricant|
+## Le lien indispensable avec l’entrepôt
+Une alerte sur un lot ne sert à rien si l’on ne sait pas où il se trouve. Le responsable doit obtenir en quelques minutes : quantité restante en stock, quantités expédiées par client et par date, et possibilité de bloquer le lot. C’est pourquoi la saisie des numéros de lot à la réception et à l’expédition est indispensable. Voir [rappel de lot et logistique](@rappel-lot-produit-sante-logistique).
+## Le profil de la personne
+Pas nécessairement un médecin, mais quelqu’un de formé au recueil d’informations, joignable, et doté de l’autorité pour faire bloquer un lot. Prévoyez un suppléant pour les congés.
+? La cosmétovigilance est-elle obligatoire pour un petit importateur ?
+= La déclaration d’établissement comprend l’identification de la personne chargée de la cosmétovigilance, quelle que soit la taille de l’établissement.
+? Que faire d’un signalement sur les réseaux sociaux ?
+= Le traiter comme un signalement : contacter la personne, documenter le lot et l’effet, puis évaluer avec le fabricant.
+? Faut-il informer le fabricant étranger ?
+= Oui, il dispose des données de formule et de sécurité nécessaires à l’évaluation ; le contrat doit prévoir cette coopération.
+
+@@ autorisation-import-matieres-premieres-cosmetiques
+t: Importer des matières premières cosmétiques : l’autorisation de 12 mois
+s: Matières premières cosmétiques : autorisation d’import
+d: Tout fabricant local doit obtenir une autorisation d’importation pour chaque matière première cosmétique. Pièces, liste à fournir et validité de 12 mois.
+c: cosmetiques
+k: matières premières cosmétiques, autorisation d’importation, fabricant
+src: circcosm,douane,tarkhiss
+---
+> Toute matière première utilisée dans la formule d’un cosmétique doit faire l’objet d’une demande d’autorisation d’importation. Le dossier comprend la déclaration de la société, une déclaration sur l’honneur légalisée d’usage exclusif en cosmétique, les fiches techniques, un certificat de conformité ou sanitaire, un bulletin d’analyse contresigné et la liste des matières. L’autorisation est valable 12 mois.
+## Qui est concerné
+Les fabricants marocains de cosmétiques qui importent des actifs, des huiles, des tensioactifs, des parfums, des conservateurs ou des colorants. Les demandes d’autorisation d’importation de matières premières font partie des démarches ouvertes sur TARKHISS depuis le 31 mars 2026.
+## Le dossier
+|Pièce|Précision|
+|Copie de la déclaration de la société|Établissement déclaré comme fabricant|
+|Déclaration sur l’honneur légalisée|Usage exclusif pour la fabrication de cosmétiques et produits d’hygiène|
+|Fiches techniques|Par matière|
+|Certificat de conformité ou certificat sanitaire|Du fournisseur|
+|Bulletin d’analyse|Contresigné par le responsable légal de la société marocaine|
+|Liste des matières premières (version électronique)|Désignation scientifique, nom commercial, fournisseur, pays d’origine|
+## Une validité de 12 mois
+L’autorisation est valable 12 mois. Pour un fabricant qui importe régulièrement, cela impose un calendrier annuel : regroupez les matières dans une demande planifiée et suivez l’échéance comme celle d’un certificat. La douane accepte pour ces flux l’« attestation de déclaration des matières premières ».
+## Pourquoi la déclaration d’usage exclusif
+Beaucoup de matières (glycérine, huiles végétales, alcools) servent aussi à l’alimentaire, à la pharmacie ou à l’industrie. La déclaration sur l’honneur rattache l’importation à l’usage cosmétique. Une revente en l’état à d’autres usages sort de ce cadre.
+## Stocker les matières premières
+- réception avec contrôle d’identité, lot fournisseur et certificat d’analyse ;
+- quarantaine jusqu’à libération par le contrôle qualité ;
+- séparation des matières incompatibles (oxydants, inflammables, acides et bases) ;
+- respect des conditions des fiches de données de sécurité ;
+- rotation par date de réanalyse ou de péremption.
+Voir [quarantaine et libération des lots](@quarantaine-lots-cosmetiques-entrepot).
+? L’autorisation couvre-t-elle plusieurs importations ?
+= Elle est valable 12 mois pour les matières listées dans la demande, sous réserve des consignes en vigueur.
+? Une matière première pour un produit au CBD est-elle concernée ?
+= Oui, avec en plus les exigences ANRAC propres aux dérivés du cannabis.
+? Un négociant de matières premières peut-il utiliser ce circuit ?
+= La déclaration sur l’honneur porte sur un usage exclusif en fabrication cosmétique : vérifiez votre statut auprès de l’AMMPS si vous revendez des matières en l’état.

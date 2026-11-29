@@ -1,0 +1,328 @@
+@@ importer-dispositifs-medicaux-maroc-guide
+t: Importer des dispositifs médicaux au Maroc : le guide des démarches
+s: Importer des dispositifs médicaux au Maroc : guide
+d: Déclaration d’établissement, classe de risque, certificat d’enregistrement, matériovigilance : les étapes pour importer un dispositif médical au Maroc.
+c: dm
+k: importer dispositif médical Maroc, loi 84-12, enregistrement, AMMPS
+src: loi8412,dec214607,arrete2854,douane
+---
+> Pour importer un dispositif médical au Maroc, l’établissement importateur doit être déclaré avant de commencer son activité, puis chaque dispositif doit obtenir un certificat d’enregistrement, délivré après avis de la commission nationale consultative, dans un délai maximum de 120 jours après dossier complet et valable cinq ans. La loi n° 84-12 et le décret n° 2-14-607 fixent ce cadre.
+## 1. Vérifier que le produit est un dispositif médical
+La loi n° 84-12 définit le dispositif médical comme tout instrument, appareil, équipement, matière ou produit, y compris accessoires et logiciels, destiné à un usage médical chez l’homme, dont l’action principale n’est ni pharmacologique, ni immunologique, ni métabolique. Gants d’examen, seringues, pansements, lits médicaux, appareils d’imagerie, logiciels de diagnostic peuvent en relever.
+## 2. Identifier la classe de risque
+Classe I (risque faible), IIa (modéré), IIb (élevé), III (critique) : la classe conditionne le niveau d’exigence et le montant des sanctions. Voir [les classes de dispositifs](@classes-dispositifs-medicaux-risque).
+## 3. Déclarer l’établissement
+La déclaration précède le début de l’activité de fabrication, d’importation, d’exportation ou de distribution, avec la nature de l’activité et les dispositifs concernés. Voir [déclarer son établissement](@declaration-etablissement-dispositifs-medicaux).
+## 4. Enregistrer le dispositif
+Le dossier, fixé par l’arrêté n° 2854-15, comprend notamment la déclaration de conformité aux exigences essentielles de qualité, de sécurité et de performance. Voir [le dossier d’enregistrement](@dossier-enregistrement-dispositif-medical).
+## 5. Dédouaner
+Documents acceptés par la douane : certificat d’enregistrement, attestation de dépôt, attestation de dépôt de renouvellement, autorisation exceptionnelle d’importation, visa de facture.
+## 6. Stocker, distribuer, surveiller
+Bonnes pratiques de transport, de stockage et de distribution, traçabilité, et signalement des incidents dans les 48 heures (matériovigilance).
+|Étape|Texte|Délai ou validité|
+|Déclaration|Loi 84-12, art. 7|Avant l’activité ; modification sous 1 mois|
+|Enregistrement|Loi 84-12, art. 12 ; décret, art. 4|Instruction 120 jours maximum|
+|Certificat|Décret, art. 6|5 ans renouvelable|
+|Incident|Loi 84-12, art. 25|Signalement sous 48 heures|
+? Un marquage CE suffit-il pour vendre au Maroc ?
+= Non. Le marquage CE aide à démontrer la conformité aux exigences essentielles, mais le dispositif doit être enregistré au Maroc par un établissement déclaré.
+? Combien de temps prend l’enregistrement ?
+= Le décret n° 2-14-607 fixe un délai d’instruction maximum de 120 jours à compter du dépôt d’un dossier complet.
+? Qui peut importer des dispositifs médicaux ?
+= Un établissement d’importation déclaré à l’administration avant le début de son activité.
+
+@@ loi-84-12-dispositifs-medicaux-resume
+t: Loi 84-12 sur les dispositifs médicaux : l’essentiel en 10 points
+s: Loi 84-12 dispositifs médicaux : résumé en 10 points
+d: Définition, classes, déclaration, enregistrement, exemptions, matériovigilance, sanctions : les dispositions de la loi 84-12 qui comptent pour un importateur.
+c: dm
+k: loi 84-12, dispositifs médicaux, résumé, Maroc
+src: loi8412,dec214607
+---
+> La loi n° 84-12 relative aux dispositifs médicaux, promulguée par le dahir n° 1-13-90 du 30 août 2013, encadre toute la chaîne : définition et classes, déclaration des établissements, enregistrement préalable, exemptions, bonnes pratiques, matériovigilance et sanctions. Son décret d’application n° 2-14-607 du 18 septembre 2014 précise les délais et la validité.
+## Les 10 points à retenir
+1. **Définition large** (art. 1) : instruments, appareils, matières, logiciels et accessoires à finalité médicale, sans action principale pharmacologique, immunologique ou métabolique.
+2. **Quatre classes** (art. 4) : I, IIa, IIb, III, selon la durée d’utilisation, l’invasivité, le caractère actif et la partie du corps concernée.
+3. **Information** (art. 5) : notice ou étiquetage permettant l’usage sûr et l’identification du fabricant.
+4. **Déclaration préalable** (art. 7) des établissements de fabrication, d’importation, d’exportation et de distribution.
+5. **Distribution sous-traitable** (art. 10) sur la base d’un cahier des charges.
+6. **Bonnes pratiques** (art. 11) de transport, de stockage et de distribution.
+7. **Enregistrement préalable** (art. 12) après avis de la commission nationale consultative ; 120 jours maximum d’instruction et validité de cinq ans selon le décret.
+8. **Exemptions** (art. 13) : dispositifs usagés importés pour remise à neuf et export, échantillons d’évaluation et d’exposition sous autorisation spécifique.
+9. **Matériovigilance** (art. 24-25) : signalement de tout incident sous 48 heures.
+10. **Sanctions** (art. 42 à 48) : amendes fixes ou proportionnelles au chiffre d’affaires, confiscation, interdiction d’exercer.
+## Les dispositifs remis à neuf et l’urgence
+L’âge, la liste et la classe des dispositifs usagés ou remis à neuf pouvant être enregistrés sont fixés par voie réglementaire (art. 18). En cas d’urgence de santé publique, une autorisation exceptionnelle de mise sur le marché est possible (art. 21).
+## Ce que cela implique pour l’importateur
+|Obligation|Preuve à tenir|
+|Établissement déclaré|Attestation de déclaration à jour|
+|Produits enregistrés|Certificats valides par référence|
+|Bonnes pratiques|Procédures de stockage et de transport, registres|
+|Matériovigilance|Procédure, registre des incidents, contact désigné|
+Voir [les sanctions de la loi 84-12](@sanctions-loi-84-12-dispositifs-medicaux).
+? Quand la loi 84-12 a-t-elle été promulguée ?
+= Par le dahir n° 1-13-90 du 30 août 2013, publiée au Bulletin officiel n° 6188.
+? La loi s’applique-t-elle aux distributeurs ?
+= Oui, les établissements de distribution sont soumis à la déclaration et aux bonnes pratiques.
+? Les logiciels sont-ils concernés ?
+= Oui, la définition inclut les logiciels intervenant dans le fonctionnement du dispositif et ceux destinés à un usage médical.
+
+@@ classes-dispositifs-medicaux-risque
+t: Classes de dispositifs médicaux I, IIa, IIb et III : comment classer
+s: Classes I, IIa, IIb, III des dispositifs médicaux
+d: Durée d’utilisation, invasivité, caractère actif, partie du corps : les critères de classement d’un dispositif médical et leurs conséquences au Maroc.
+c: dm
+k: classe dispositif médical, classe I, classe III, risque
+src: loi8412
+---
+> La loi n° 84-12 classe les dispositifs médicaux en quatre classes selon leur dangerosité : classe I (risque potentiel faible), IIa (modéré), IIb (élevé) et III (critique). Le classement tient compte de la durée d’utilisation, du caractère invasif ou non, de l’usage chirurgical, du caractère actif et du contact avec une partie vitale du corps.
+## Les critères de l’article 4
+|Critère|Exemple de question|
+|Durée d’utilisation|Quelques minutes, quelques jours, plusieurs années ?|
+|Invasivité|Le dispositif pénètre-t-il dans le corps ?|
+|Usage chirurgical|Utilisé lors d’un acte chirurgical ?|
+|Caractère actif|Fonctionne-t-il avec une source d’énergie ?|
+|Partie vitale|Contact avec le système circulatoire ou nerveux central ?|
+## Des exemples indicatifs
+|Classe|Exemples courants|
+|I|Compresses non stériles, fauteuils roulants, abaisse-langues|
+|IIa|Aiguilles, sondes à usage court, appareils auditifs|
+|IIb|Implants orthopédiques de longue durée, appareils de dialyse|
+|III|Valves cardiaques, stents coronaires, implants en contact avec le système nerveux central|
+Ces exemples sont indicatifs : le classement exact se fait selon les règles applicables et figure dans la documentation du fabricant.
+## Pourquoi la classe compte
+- **Le dossier** : plus la classe est élevée, plus les preuves de sécurité et de performance sont lourdes.
+- **Les sanctions** : pour une mise sur le marché sans enregistrement, l’amende est de 5 à 7 % du chiffre d’affaires (minimum 700 000 DH) en classes I et IIa, et de 7 à 10 % (minimum 1 000 000 DH) en classes IIb et III.
+- **La logistique** : implants et dispositifs stériles exigent une traçabilité individuelle et un contrôle rigoureux des conditions de stockage.
+## Le bon réflexe
+Demandez au fabricant sa règle de classement et son certificat de conformité. Un dispositif marqué CE indique sa classe dans sa déclaration de conformité ; vérifiez qu’elle est cohérente avec l’usage que vous allez revendiquer au Maroc.
+? Qui détermine la classe d’un dispositif ?
+= Le fabricant la détermine selon les règles de classification ; elle est vérifiée lors de l’enregistrement.
+? Un accessoire a-t-il la même classe que le dispositif ?
+= Pas nécessairement : un accessoire peut être classé séparément selon sa propre finalité.
+? La classe influence-t-elle les sanctions ?
+= Oui, les amendes des articles 43 et 44 sont plus élevées pour les classes IIb et III.
+
+@@ declaration-etablissement-dispositifs-medicaux
+t: Déclarer un établissement de dispositifs médicaux au Maroc
+s: Déclaration d’établissement de dispositifs médicaux
+d: Fabrication, importation, exportation, distribution : qui doit déclarer son activité avant de commencer, que déclarer et comment gérer les modifications.
+c: dm
+k: déclaration établissement, dispositifs médicaux, importateur, distributeur
+src: loi8412,dec214607,arrete2854
+---
+> Tout établissement de fabrication, d’importation, d’exportation ou de distribution de dispositifs médicaux doit faire l’objet d’une déclaration à l’administration avant de commencer son activité (loi n° 84-12, art. 7). La déclaration indique la nature de l’activité et les dispositifs concernés ; toute modification doit être déclarée dans un délai d’un mois (décret n° 2-14-607, art. 2).
+## Quatre types d’établissements
+|Établissement|Définition simplifiée|
+|Fabrication|Fabrique, assemble ou remet à neuf|
+|Importation|Importe des dispositifs neufs, remis à neuf ou usagés (sous conditions)|
+|Exportation|Exporte des dispositifs|
+|Distribution|Achète en gros et stocke des dispositifs enregistrés pour les revendre|
+La dispensation par les pharmacies d’officine n’est pas soumise à déclaration préalable dans les conditions prévues par la loi.
+## Le contenu de la déclaration
+Le modèle et les pièces sont fixés par arrêté du ministre de la Santé. En pratique, prévoyez : identité de la société, activités, liste et classes des dispositifs, locaux de stockage, moyens humains et techniques, responsable de la matériovigilance.
+## Les modifications
+Changement d’adresse de stockage, nouvelle activité (par exemple la maintenance ou la distribution), nouveaux dispositifs, nouveau responsable : nouvelle déclaration dans le mois. L’oubli d’une déclaration de modification est sanctionné par une amende de 60 000 à 100 000 DH (art. 42).
+## Le stockage sous-traité
+La loi permet de sous-traiter la distribution sur la base d’un cahier des charges (art. 10). Si votre stock est chez un prestataire logistique, déclarez le lieu et formalisez les obligations : conditions de stockage, traçabilité, gestion des retours et des rappels. Voir [sous-traiter la distribution](@distribution-dispositifs-medicaux-sous-traitance).
+? Un revendeur de matériel médical doit-il se déclarer ?
+= Oui s’il achète en gros et stocke des dispositifs en vue de les distribuer : c’est un établissement de distribution au sens de la loi.
+? Le défaut de déclaration est-il sanctionné ?
+= Oui. L’article 43 prévoit une amende de 200 000 à 500 000 DH pour les classes I et IIa, et de 2 à 5 % du chiffre d’affaires (minimum 500 000 DH) pour les classes IIb et III.
+? Faut-il déclarer l’entrepôt du prestataire ?
+= Déclarez où sont stockés vos dispositifs et encadrez le prestataire par un cahier des charges.
+
+@@ dossier-enregistrement-dispositif-medical
+t: Dossier d’enregistrement d’un dispositif médical : les pièces clés
+s: Dossier d’enregistrement d’un dispositif médical
+d: Déclaration de conformité aux exigences essentielles, documents du fabricant, pièces datées et signées : ce que contient le dossier d’enregistrement d’un DM.
+c: dm
+k: dossier enregistrement, dispositif médical, exigences essentielles, arrêté 2854-15
+src: arrete2854,loi8412,dec214607
+---
+> Le dossier d’enregistrement d’un dispositif médical, fixé par l’arrêté du ministre de la Santé n° 2854-15, repose sur la démonstration de la conformité du dispositif aux exigences essentielles de qualité, de sécurité et de performance. Toutes les pièces administratives et la déclaration de conformité doivent être datées, signées et cachetées par le représentant légal de l’établissement marocain.
+## Les deux déclarations de conformité
+- une déclaration de l’établissement de fabrication attestant la conformité du ou des dispositifs aux exigences essentielles en vigueur, ou à des exigences au moins équivalentes aux exigences marocaines ;
+- une déclaration de l’établissement marocain attestant la conformité du dispositif à ces exigences.
+## Les pièces à prévoir
+|Pièce|Source|
+|Attestation de déclaration de l’établissement|AMMPS|
+|Déclaration de conformité du fabricant|Fabricant|
+|Certificats de conformité (organisme notifié, autorité d’origine)|Fabricant|
+|Notice et étiquetage|Fabricant, adaptés au Maroc|
+|Description technique, classe, usage revendiqué|Fabricant|
+|Autorisation de commercialisation au pays d’origine ou certificat de libre vente|Autorité d’origine|
+|Lettre d’autorisation du fabricant à l’importateur|Fabricant|
+|Quittance|Importateur|
+La liste exacte varie selon la nature du dispositif (stérile, actif, implantable, sur mesure, réactif) : consultez l’arrêté et le formulaire en vigueur.
+## La forme
+L’arrêté insiste : pièces datées, signées et cachetées par le représentant légal de l’établissement marocain. Un dossier signé par le seul fabricant étranger est incomplet.
+## L’instruction
+Le décret n° 2-14-607 fixe un délai maximum de 120 jours à compter du dépôt d’un dossier complet. Le certificat est délivré après avis de la commission nationale consultative des dispositifs médicaux. L’attestation de dépôt est recevable par la douane pendant l’instruction.
+## Conseils pratiques
+1. Faites traduire en français la notice et l’étiquetage destinés aux utilisateurs.
+2. Vérifiez la validité des certificats du fabricant à la date du dépôt.
+3. Alignez l’usage revendiqué sur celui du certificat d’origine.
+? Le certificat CE remplace-t-il le dossier ?
+= Non, il en constitue une pièce importante, mais le dossier marocain doit être complet et signé par l’établissement marocain.
+? Qui signe la déclaration de conformité marocaine ?
+= Le représentant légal de l’établissement marocain, qui date, signe et cachette les pièces.
+? Combien de temps dure l’instruction ?
+= 120 jours maximum à compter du dépôt d’un dossier complet, selon le décret n° 2-14-607.
+
+@@ certificat-enregistrement-dm-delais-validite
+t: Certificat d’enregistrement d’un dispositif médical : délais et validité
+s: Certificat DM : 120 jours d’instruction, 5 ans de validité
+d: 120 jours maximum d’instruction, validité de cinq ans, mise à jour et transfert : les règles du certificat d’enregistrement des dispositifs médicaux.
+c: dm
+k: certificat enregistrement, dispositif médical, validité 5 ans, 120 jours
+src: dec214607,loi8412,douane
+---
+> Le certificat d’enregistrement d’un dispositif médical est délivré après avis de la commission nationale consultative, dans un délai maximum de 120 jours à compter du dépôt du dossier complet. Il est valable cinq ans renouvelables. En cas de mise à jour ou de changement de titulaire, il reste valable pour la durée restante ; pour un dispositif usagé ou remis à neuf, pour la durée de vie restante.
+## Les règles du décret n° 2-14-607
+|Sujet|Règle|
+|Délai d’instruction|120 jours maximum après dossier complet (art. 4)|
+|Validité|5 ans renouvelable (art. 6)|
+|Mise à jour ou transfert|Validité restante de l’enregistrement en cours|
+|Dispositif usagé ou remis à neuf|Durée de vie restante|
+|Changement de titulaire|Autorisation selon les modalités fixées par arrêté (art. 5)|
+## Le dossier « complet »
+Le délai de 120 jours court à partir d’un dossier complet. Une pièce manquante suspend dans les faits l’horloge. La meilleure façon de raccourcir le délai est donc de déposer un dossier sans trou.
+## Le certificat en douane
+Le certificat d’enregistrement est le premier document accepté par la douane pour les dispositifs médicaux. Pendant l’instruction, l’attestation de dépôt est aussi recevable ; pendant le renouvellement, l’attestation de dépôt de la demande de renouvellement. Voir [renouveler un certificat](@renouvellement-certificat-dispositif-medical).
+## Les obligations après l’enregistrement
+- conserver la concordance entre le dispositif importé et celui enregistré (modèle, fabricant, références) ;
+- déclarer les modifications ;
+- assurer la matériovigilance et la traçabilité des lots ou numéros de série ;
+- respecter les bonnes pratiques de stockage et de distribution.
+? Que se passe-t-il si l’AMMPS ne répond pas en 120 jours ?
+= Le décret fixe un délai maximum ; en pratique, conservez l’attestation de dépôt et relancez l’administration en justifiant que le dossier était complet.
+? Un changement de titulaire relance-t-il les cinq ans ?
+= Non, le certificat reste valable pour la durée restante de l’enregistrement en cours.
+? Le certificat couvre-t-il toutes les tailles d’un même dispositif ?
+= Il couvre ce qui est décrit dans le dossier ; listez précisément les modèles, tailles et références.
+
+@@ echantillons-dispositifs-medicaux-salon
+t: Échantillons de dispositifs médicaux : évaluation et salons professionnels
+s: Échantillons de DM : évaluation et salons au Maroc
+d: Les échantillons destinés à l’évaluation ou à l’exposition sont exemptés d’enregistrement sous autorisation spécifique. Conditions et sanctions en cas de vente.
+c: dm
+k: échantillons dispositifs médicaux, salon, exposition, évaluation
+src: loi8412
+---
+> La loi n° 84-12 exempte d’enregistrement, sous réserve d’une autorisation spécifique, les échantillons importés destinés à l’évaluation en vue de l’enregistrement et les échantillons exposés dans les foires, congrès scientifiques et expositions, à condition d’afficher un panneau visible indiquant qu’ils ne peuvent être mis sur le marché ni en service avant leur enregistrement.
+## Deux usages exemptés
+|Usage|Condition|
+|Évaluation en vue de l’enregistrement|Autorisation spécifique|
+|Exposition (foire, congrès, salon)|Autorisation spécifique + panneau visible « ne peut être mis sur le marché ni en service avant enregistrement »|
+## Ce qui est interdit
+Mettre sur le marché des échantillons importés pour l’évaluation ou l’exposition est sanctionné par l’article 44 : 5 à 7 % du chiffre d’affaires hors taxes (minimum 700 000 DH) pour les classes I et IIa, 7 à 10 % (minimum 1 000 000 DH) pour les classes IIb et III. Un échantillon ne doit donc jamais être vendu, prêté pour un usage clinique ou laissé chez un client « à l’essai ».
+## Bien organiser un salon
+1. Demander l’autorisation spécifique suffisamment tôt.
+2. Préparer le panneau d’information dans les langues du public.
+3. Tenir une liste des échantillons (référence, numéro de série, quantité).
+4. Au retour, réintégrer les échantillons en stock bloqué, puis les réexporter, les détruire ou les conserver pour l’enregistrement.
+## La traçabilité
+Chaque échantillon doit être identifiable. Dans l’entrepôt, créez un statut « échantillon non enregistré », non disponible à la vente, pour éviter qu’il parte par erreur avec une commande.
+? Peut-on faire une démonstration sur patient avec un échantillon d’exposition ?
+= Non, l’échantillon d’exposition ne peut être ni mis sur le marché ni mis en service avant l’enregistrement.
+? Faut-il une autorisation pour des échantillons d’évaluation ?
+= Oui, l’exemption est accordée sous réserve d’une autorisation spécifique.
+? Que faire des échantillons après le salon ?
+= Les conserver sous statut bloqué, les réexporter ou les détruire de façon tracée ; ne jamais les vendre.
+
+@@ autorisation-exceptionnelle-dispositif-medical
+t: Autorisation exceptionnelle d’importation d’un dispositif médical
+s: Autorisation exceptionnelle d’import d’un dispositif médical
+d: En cas d’urgence de santé publique, un dispositif peut être autorisé avant son enregistrement. Conditions de l’article 21 de la loi 84-12 et usage en douane.
+c: dm
+k: autorisation exceptionnelle, dispositif médical, urgence, article 21
+src: loi8412,douane
+---
+> L’article 21 de la loi n° 84-12 permet à l’autorité sanitaire, lorsque les besoins de santé publique l’exigent et en cas d’urgence, d’autoriser à titre exceptionnel la mise sur le marché et la mise en service d’un dispositif médical avant l’achèvement de la procédure d’enregistrement. Le fabricant ou l’importateur doit justifier que l’efficacité, la qualité et la sécurité du dispositif ont été vérifiées. La douane accepte l’« autorisation exceptionnelle d’importation ».
+## Les conditions
+|Condition|Ce qu’elle signifie|
+|Besoins de santé publique|Pénurie, épidémie, catastrophe, absence d’alternative enregistrée|
+|Urgence|Délai incompatible avec l’enregistrement normal|
+|Preuves|Vérification de l’efficacité, de la qualité et de la sécurité dans les conditions normales d’emploi|
+## Ce qu’elle n’est pas
+L’autorisation exceptionnelle n’est pas un raccourci commercial. Elle répond à un besoin sanitaire et vise des quantités et une période déterminées. La mettre sur le marché en dehors de ce cadre expose aux sanctions de l’article 44.
+## Préparer une demande
+1. décrire le besoin (établissement demandeur, quantités, durée) ;
+2. joindre les certificats de conformité du fabricant et l’autorisation dans le pays d’origine ;
+3. fournir la notice en français ;
+4. engager le dépôt de l’enregistrement normal en parallèle.
+## Logistique
+Les flux d’urgence arrivent vite et sont souvent livrés directement aux hôpitaux. Gardez la traçabilité : lot ou numéro de série, établissement destinataire, date. Ces données serviront à la matériovigilance et à la régularisation.
+? Qui peut demander une autorisation exceptionnelle ?
+= Le fabricant ou l’importateur, qui doit justifier la vérification de l’efficacité, de la qualité et de la sécurité du dispositif.
+? L’autorisation exceptionnelle est-elle acceptée en douane ?
+= Oui, elle figure dans la liste des documents recevables pour les dispositifs médicaux.
+? Peut-on vendre le stock restant après l’urgence ?
+= Seulement dans les limites de l’autorisation. Au-delà, le dispositif doit être enregistré.
+
+@@ dispositifs-medicaux-usages-remis-neuf
+t: Dispositifs médicaux usagés ou remis à neuf : ce que permet la loi 84-12
+s: DM usagés ou remis à neuf : importer au Maroc
+d: Équipements reconditionnés, matériel d’occasion : quand un dispositif usagé ou remis à neuf peut être importé, enregistré ou seulement transiter pour export.
+c: dm
+k: dispositif médical usagé, remis à neuf, reconditionné, importation
+src: loi8412,dec214607
+---
+> La loi n° 84-12 encadre strictement les dispositifs médicaux usagés et remis à neuf. L’importateur peut importer des dispositifs usagés sous réserve d’un certificat de libre vente ; ceux importés pour être remis à neuf puis exportés sont exemptés d’enregistrement ; et l’âge, la liste, la classe et la nature des dispositifs usagés ou remis à neuf pouvant être enregistrés sont fixés par voie réglementaire.
+## Trois situations
+|Situation|Règle|
+|Dispositif usagé importé pour remise à neuf et réexport|Exempté d’enregistrement (art. 13)|
+|Dispositif remis à neuf destiné au marché marocain|Enregistrement, dans les limites d’âge, de liste et de classe fixées (art. 18)|
+|Remise à neuf réalisée au Maroc|L’établissement est assimilé à un fabricant (art. 1)|
+## La validité du certificat
+Pour un dispositif usagé ou remis à neuf, le certificat d’enregistrement est valable pour la durée de vie restante du dispositif, et non cinq ans (décret n° 2-14-607, art. 6).
+## Les points de vigilance
+- obtenir la liste réglementaire et vérifier que le dispositif y figure ;
+- documenter l’historique : date de fabrication, maintenance, remise à neuf ;
+- fournir la documentation technique et la notice en français ;
+- prévoir la maintenance et les pièces détachées.
+## Logistique
+Les équipements reconditionnés sont lourds, fragiles et souvent volumineux : emballage d’origine ou caisses adaptées, manutention par un personnel formé, stockage au sec. Identifiez chaque équipement par son numéro de série dès la réception.
+? Peut-on importer un échographe d’occasion pour le vendre ?
+= Seulement si le dispositif entre dans les limites réglementaires (âge, liste, classe) et après enregistrement.
+? Quelle est la validité du certificat d’un dispositif remis à neuf ?
+= Elle correspond à la durée de vie restante du dispositif.
+? Une société qui remet à neuf au Maroc est-elle un fabricant ?
+= Oui, la loi assimile à un établissement de fabrication celui qui procède à l’assemblage ou à la remise à neuf.
+
+@@ materiovigilance-signalement-48-heures
+t: Matériovigilance au Maroc : signaler un incident dans les 48 heures
+s: Matériovigilance : signalement sous 48 heures
+d: Fabricants, importateurs, distributeurs et professionnels doivent signaler tout incident lié à un dispositif médical sous 48 heures. Organisation et traçabilité.
+c: dm
+k: matériovigilance, incident, 48 heures, dispositif médical
+src: loi8412,dec214607
+---
+> La matériovigilance surveille les incidents et risques d’incidents liés aux dispositifs médicaux après leur mise sur le marché. Les responsables des établissements de fabrication, d’importation, d’exportation et de distribution, ainsi que les professionnels de santé utilisateurs, doivent signaler à l’administration, dans un délai de 48 heures, tout incident, risque d’incident, défaillance ou altération de la qualité (loi n° 84-12, art. 24-25).
+## Ce qui doit être signalé
+La loi vise quatre situations :
+- un incident ;
+- un risque d’incident ;
+- une défaillance du dispositif ;
+- une altération de sa qualité.
+En pratique, une blessure d’un patient ou d’un utilisateur, une panne en cours d’utilisation, un emballage stérile endommagé ou une notice trompeuse entrent dans ces catégories.
+## Le système national
+Le décret n° 2-14-607 décrit un système qui comporte : signalement, enregistrement, évaluation et exploitation des informations, études de sécurité, actions correctives et accès aux données de conception, fabrication, stockage, distribution et traçabilité.
+## S’organiser en 48 heures
+|Étape|Délai interne conseillé|
+|Réception de l’information (client, technicien, hôpital)|Immédiat|
+|Identification du dispositif, lot ou numéro de série|Quelques heures|
+|Signalement à l’administration|Dans les 48 heures|
+|Information du fabricant|Le jour même|
+|Mesures conservatoires (blocage du lot)|Dès que nécessaire|
+## L’apport de l’entrepôt
+Sans traçabilité, impossible de savoir quels clients ont reçu le lot concerné. Le WMS doit enregistrer le lot ou le numéro de série à l’entrée et à la sortie, et permettre de bloquer instantanément un lot. Voir [rappel de lot et logistique](@rappel-lot-produit-sante-logistique).
+## Les sanctions
+Le défaut de signalement d’un incident figure parmi les infractions de l’article 44, sanctionnées par une amende proportionnelle au chiffre d’affaires.
+? Un distributeur doit-il signaler un incident ?
+= Oui, les responsables des établissements de distribution sont soumis à l’obligation de signalement sous 48 heures.
+? Faut-il attendre la confirmation du fabricant ?
+= Non, le délai de 48 heures court à partir de la connaissance de l’incident ; informez le fabricant en parallèle.
+? Une notice mal traduite est-elle un incident ?
+= Si elle peut conduire à une mauvaise utilisation, elle crée un risque d’incident : traitez-la comme un signalement et informez le fabricant.

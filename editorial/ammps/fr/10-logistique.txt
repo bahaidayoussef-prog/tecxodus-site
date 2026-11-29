@@ -1,0 +1,445 @@
+@@ dedouanement-produits-sante-etapes
+t: Dédouaner des produits de santé au Maroc : les étapes pas à pas
+s: Dédouaner des produits de santé au Maroc : étapes
+d: Document sanitaire, déclaration en douane, contrôle, enlèvement, réception en entrepôt : le parcours de dédouanement d’un cosmétique ou d’un dispositif médical.
+c: logistique
+k: dédouanement, produits de santé, douane Maroc, transitaire
+src: douane,portnet
+---
+> Le dédouanement d’un produit de santé au Maroc suit le circuit douanier classique (déclaration, contrôle, paiement, enlèvement), avec une condition supplémentaire : présenter l’un des documents sanitaires acceptés pour la famille du produit (circulaire n° 6546/311). La concordance exacte entre la facture, le colisage et le document sanitaire est le point qui bloque le plus souvent.
+## Les étapes
+1. **Avant l’embarquement** : vérifier que chaque référence de la facture est couverte par un document valide (certificat, attestation de dépôt, autorisation).
+2. **Transmission au transitaire** : facture, liste de colisage, document sanitaire, certificat d’origine si besoin.
+3. **Arrivée** : la marchandise est placée sous douane au port ou à l’aéroport.
+4. **Déclaration** : le transitaire dépose la déclaration en détail avec les documents, via les systèmes douaniers et le guichet unique PortNet.
+5. **Contrôle** : documentaire, parfois physique.
+6. **Paiement des droits et taxes**, puis **mainlevée**.
+7. **Enlèvement** et transport vers l’entrepôt.
+8. **Réception** : contrôle des lots, de l’étiquetage et de l’état ; mise en stock.
+## Les causes de blocage
+|Cause|Prévention|
+|Référence absente du certificat|Contrôle facture/certificat avant départ|
+|Certificat expiré|Suivi des échéances, renouvellement anticipé|
+|Désignation différente sur la facture|Aligner les libellés sur le certificat|
+|Échantillons mêlés à la marchandise|Envois séparés, autorisation d’échantillons|
+|Étiquetage non conforme|Contrôle des maquettes avant production|
+## Le coût d’un blocage
+Chaque jour sous douane génère des frais de magasinage et parfois de surestaries de conteneur. Pour des produits sensibles à la chaleur, l’attente au port dégrade aussi la qualité.
+## Après la mainlevée
+Le stock arrive en entrepôt sous statut « en contrôle » jusqu’à la vérification des lots et de l’étiquetage. Voir [quarantaine et libération](@quarantaine-lots-cosmetiques-entrepot).
+? Quel document sanitaire présenter pour des cosmétiques ?
+= Le certificat d’enregistrement en règle générale, ou l’un des autres documents listés (attestation de dépôt, autorisations temporaires, autorisation d’échantillons…).
+? Le transitaire peut-il obtenir le document sanitaire ?
+= Le document est délivré à l’importateur titulaire ; le transitaire le présente à la douane.
+? Combien de temps dure le dédouanement ?
+= Il dépend surtout de la complétude des documents ; un dossier sanitaire en ordre évite l’essentiel des retards.
+
+@@ portnet-badr-produits-sante
+t: PortNet et systèmes douaniers : le circuit numérique d’un import de produits de santé
+s: PortNet et douane : import de produits de santé
+d: Guichet unique PortNet, déclaration en douane, plateforme TARKHISS : comment les outils numériques s’articulent pour importer un produit de santé au Maroc.
+c: logistique
+k: PortNet, douane, TARKHISS, guichet unique
+src: portnet,tarkhiss,douane
+---
+> L’importation d’un produit de santé au Maroc mobilise trois briques numériques : TARKHISS ou le portail de l’AMMPS pour obtenir le document sanitaire, PortNet, le guichet unique national des procédures du commerce extérieur, et le système de déclaration de la douane utilisé par le transitaire. Le document sanitaire obtenu d’un côté doit être reconnu de l’autre.
+## Les trois briques
+|Outil|Rôle|Utilisateur|
+|TARKHISS / portail AMMPS|Déclaration d’activité, enregistrement, autorisations|Importateur|
+|PortNet|Guichet unique : formalités du commerce extérieur, échanges entre acteurs|Importateur, transitaire, administrations|
+|Système de la douane|Déclaration, liquidation, mainlevée|Transitaire|
+## Le flux type
+1. l’importateur obtient le certificat ou l’autorisation sanitaire ;
+2. il transmet le document et les pièces commerciales au transitaire ;
+3. les formalités du commerce extérieur passent par PortNet ;
+4. le transitaire dépose la déclaration en douane avec la référence du document sanitaire ;
+5. la douane contrôle et accorde la mainlevée.
+## Les bonnes pratiques de données
+- un même libellé produit dans tous les systèmes ;
+- une liste des références et de leurs documents tenue à jour ;
+- des documents numériques nommés de façon claire et partagés avec le transitaire ;
+- les numéros de certificats et dates d’échéance dans l’ERP ou le WMS.
+## Ce que le numérique ne règle pas
+Les outils accélèrent les échanges, mais un document qui ne couvre pas la référence importée reste bloquant. La vérification de concordance avant embarquement reste le meilleur gain de temps.
+? Qu’est-ce que PortNet ?
+= Le guichet unique national des procédures du commerce extérieur, qui relie les acteurs de l’import et de l’export.
+? TARKHISS est-il relié à la douane ?
+= La plateforme délivre les documents de l’AMMPS ; vérifiez avec votre transitaire comment le document est transmis et contrôlé lors de la déclaration.
+? Qui dépose la déclaration en douane ?
+= En général le transitaire, sur la base des documents fournis par l’importateur.
+
+@@ entrepot-3pl-produits-sante-cosmetiques
+t: Entrepôt 3PL pour cosmétiques et produits de santé : ce qu’il faut exiger
+s: Entrepôt 3PL pour cosmétiques au Maroc : exigences
+d: Zones, lots, FEFO, quarantaine, rappels, documents : les critères pour choisir un entrepôt logistique pour cosmétiques, dispositifs et compléments au Maroc.
+c: logistique
+k: entrepôt cosmétiques, 3PL, stockage produits de santé, Casablanca
+src: circcosm,loi8412
+---
+> Un entrepôt qui stocke des cosmétiques, des dispositifs médicaux enregistrés ou des compléments doit pouvoir démontrer quatre choses : des conditions de stockage conformes aux indications du fabricant, une traçabilité par lot (et par numéro de série si nécessaire), une séparation des produits bloqués et une capacité de rappel rapide. Le statut réglementaire du produit reste à la charge de l’importateur.
+## Les critères de choix
+|Critère|Question à poser|
+|Zones|Réception, quarantaine, stock libéré, bloqué, retours sont-ils distincts ?|
+|Conditions|Le site respecte-t-il les plages de température et d’humidité requises ?|
+|Traçabilité|Le WMS enregistre-t-il lot et date à l’entrée et à la sortie ?|
+|Rotation|Le FEFO est-il appliqué automatiquement ?|
+|Rappel|Combien de temps pour bloquer un lot et lister les clients livrés ?|
+|Sécurité|Accès contrôlés, inventaires tournants, alarmes ?|
+|Documentation|Procédures écrites, registres de nettoyage et de nuisibles ?|
+## Pourquoi c’est important pour l’importateur
+La circulaire cosmétique place la détention du stock sous la responsabilité d’un personnel qualifié ; la loi 84-12 impose des bonnes pratiques de stockage et permet la sous-traitance sur cahier des charges. L’entrepôt fait donc partie de la conformité de l’importateur.
+## Ce que propose Tecxodus
+Tecxodus opère à Casablanca, Aïn Sebaâ, sur des surfaces de 100 à 20 000 m², avec un WMS qui suit le stock par référence et par lot, la préparation de commandes, le copacking et l’expédition partout au Maroc. Nous définissons avec chaque client les conditions de stockage de ses produits avant de confirmer le site. Nous ne sommes pas un établissement pharmaceutique et ne stockons pas de médicaments.
+## La checklist de démarrage
+1. liste des références avec conditions de conservation ;
+2. copies des certificats et dates d’échéance ;
+3. règles de réception et de libération ;
+4. procédure de rappel testée ;
+5. reporting : stock par lot, dates proches, mouvements.
+? Un entrepôt logistique peut-il stocker des cosmétiques ?
+= Oui, dans le respect des conditions de conservation et de la traçabilité ; l’importateur reste responsable du statut réglementaire des produits.
+? Faut-il un entrepôt dédié aux produits de santé ?
+= Pas forcément, mais des zones identifiées, une traçabilité par lot et une séparation des produits bloqués sont indispensables.
+? Tecxodus stocke-t-il des médicaments ?
+= Non, Tecxodus n’est pas un établissement pharmaceutique.
+
+@@ quarantaine-lots-cosmetiques-entrepot
+t: Quarantaine et libération des lots : le statut « en contrôle » en entrepôt
+s: Quarantaine des lots cosmétiques en entrepôt
+d: À la réception, chaque lot reste bloqué jusqu’au contrôle de l’étiquetage, des dates et des documents. Comment organiser la quarantaine et la libération.
+c: logistique
+k: quarantaine, libération lot, réception entrepôt, cosmétiques
+src: circcosm
+---
+> La quarantaine consiste à placer chaque lot reçu sous un statut « en contrôle », non disponible à la vente, jusqu’à ce qu’une personne habilitée vérifie l’étiquetage, les dates, l’état et la concordance avec les documents. La libération est une décision documentée de l’importateur ; l’entrepôt applique le statut dans le WMS.
+## Pourquoi une quarantaine
+- éviter de vendre un lot non conforme (étiquette erronée, référence non enregistrée) ;
+- isoler les produits abîmés pendant le transport ;
+- permettre le contrôle qualité des matières premières avant fabrication ;
+- garder la preuve que le contrôle a eu lieu.
+## Le circuit
+|Étape|Responsable|Trace|
+|Réception physique|Entrepôt|Bon de réception, photos|
+|Saisie lot et dates|Entrepôt|WMS|
+|Statut « en contrôle »|Entrepôt|WMS|
+|Contrôle documentaire et étiquetage|Importateur ou personne déléguée|Fiche de contrôle|
+|Décision : libéré, bloqué, refusé|Importateur|Ordre écrit|
+|Changement de statut|Entrepôt|Historique WMS|
+## Ce qu’on contrôle
+1. référence et contenance conformes au certificat ;
+2. étiquetage en arabe et/ou en français ;
+3. numéro de lot et date de durabilité lisibles ;
+4. état des emballages ;
+5. quantités par lot.
+## Les produits retournés
+Un retour client suit le même chemin : quarantaine, contrôle, puis remise en stock, reconditionnement autorisé ou destruction tracée.
+? Combien de temps dure une quarantaine ?
+= Le temps du contrôle ; il dépend de l’organisation de l’importateur. L’important est que le lot ne soit pas vendable pendant cette période.
+? L’entrepôt peut-il libérer un lot ?
+= Sur instruction de l’importateur, qui reste responsable de la décision.
+? La quarantaine est-elle obligatoire ?
+= Elle découle des bonnes pratiques et de la responsabilité de l’importateur sur la détention du stock ; c’est la meilleure protection contre une erreur de mise sur le marché.
+
+@@ tracabilite-lots-fefo-cosmetiques
+t: Traçabilité par lot et FEFO pour cosmétiques et produits de santé
+s: Traçabilité par lot et FEFO en entrepôt
+d: Saisir les lots, appliquer le FEFO, retrouver un client en quelques minutes : les règles de traçabilité qui rendent un rappel possible.
+c: logistique
+k: traçabilité lot, FEFO, cosmétiques, WMS
+src: circcosm,loi8412
+---
+> La traçabilité par lot consiste à savoir, pour chaque numéro de lot, combien d’unités ont été reçues, où elles sont stockées et à qui elles ont été livrées. Le FEFO (« first expired, first out ») fait sortir en premier le lot dont la date expire le plus tôt. Ensemble, ils rendent possibles la cosmétovigilance, la matériovigilance et les rappels.
+## Les données à saisir
+|Moment|Donnée|
+|Réception|Référence, lot, date de durabilité, quantité, fournisseur|
+|Stockage|Emplacement par lot|
+|Préparation|Lot prélevé par ligne de commande|
+|Expédition|Lot par client et par date|
+|Retour|Lot retourné, motif|
+## Le FEFO dans la pratique
+- le WMS propose automatiquement le lot le plus proche de sa date ;
+- une date minimale de livraison peut être fixée par client (par exemple, la grande distribution refuse les produits trop proches de la date) ;
+- les lots proches de la date sont signalés pour décision commerciale.
+## Le cas des produits sans date
+Pour un cosmétique dont la durabilité dépasse 30 mois et qui ne porte que la durée après ouverture, utilisez la date de fabrication ou de réception pour appliquer une rotation FIFO, et suivez l’âge du stock.
+## Le test de traçabilité
+Un bon indicateur : être capable, en moins d’une heure, de produire pour un lot donné la quantité restante et la liste des clients livrés avec les quantités. Faites l’exercice une fois par an avec votre prestataire.
+? Le FEFO est-il obligatoire ?
+= Il n’est pas écrit comme tel dans la circulaire, mais il découle de la gestion des dates de durabilité et des bonnes pratiques de stockage.
+? Faut-il tracer le lot à chaque commande e-commerce ?
+= C’est fortement recommandé : sans cela, un rappel oblige à contacter tous les clients.
+? Le numéro de série remplace-t-il le lot ?
+= Pour les équipements identifiés individuellement, oui ; pour les consommables, on trace le lot.
+
+@@ rappel-lot-produit-sante-logistique
+t: Rappel ou retrait d’un lot de produit de santé : le plan logistique
+s: Rappel de lot de produit de santé : plan logistique
+d: Bloquer un lot, identifier les clients, organiser les retours et la destruction : le plan à préparer avant d’en avoir besoin pour un cosmétique ou un dispositif.
+c: logistique
+k: rappel de lot, retrait, cosmétovigilance, matériovigilance
+src: circcosm,loi8412
+---
+> Un rappel de lot se gagne avant l’incident : il faut pouvoir bloquer immédiatement le lot en stock, identifier en quelques heures tous les clients livrés, organiser le retour des unités et documenter leur destruction. Pour les dispositifs médicaux, ne pas exécuter un retrait demandé est une infraction de l’article 44 de la loi 84-12.
+## Les déclencheurs
+- un signalement de cosmétovigilance ou de matériovigilance ;
+- un défaut de qualité constaté (contamination, erreur d’étiquette) ;
+- une demande de l’AMMPS (suspension, retrait du certificat) ;
+- une information du fabricant étranger.
+## Le plan en six étapes
+1. **Bloquer** le lot dans le WMS et physiquement (étiquette « bloqué »).
+2. **Extraire** la liste des clients, quantités et dates de livraison.
+3. **Informer** les clients selon la décision de l’importateur (retrait des rayons, retour).
+4. **Récupérer** les unités et les placer en zone bloquée.
+5. **Rapprocher** quantités reçues, vendues, retournées, restantes.
+6. **Détruire** ou retourner au fabricant, avec procès-verbal.
+## Les rôles
+|Acteur|Rôle|
+|Importateur|Décide, informe l’autorité et les clients|
+|Fabricant|Analyse la cause, décide des mesures correctives|
+|Entrepôt|Bloque, extrait les données, gère les retours|
+|Transporteur|Collecte les retours|
+## Le test annuel
+Simulez un rappel sur un lot réel : temps pour bloquer, temps pour produire la liste des clients, taux de rapprochement des quantités. Corrigez ce qui ne fonctionne pas.
+? Qui décide d’un rappel ?
+= L’importateur titulaire, en lien avec le fabricant et, le cas échéant, sur demande de l’autorité.
+? L’entrepôt peut-il bloquer un lot de lui-même ?
+= Il doit le faire immédiatement sur instruction de l’importateur, et signaler sans délai tout défaut constaté.
+? Que faire des produits rappelés ?
+= Les isoler, les compter, puis les détruire ou les retourner avec un procès-verbal.
+
+@@ temperature-stockage-cosmetiques-ete
+t: Chaleur et stockage des cosmétiques au Maroc : protéger les produits en été
+s: Chaleur et stockage des cosmétiques en été au Maroc
+d: Conteneurs au soleil, entrepôts non isolés, livraisons à midi : comment la chaleur abîme cosmétiques et compléments, et les mesures simples pour l’éviter.
+c: logistique
+k: température stockage, chaleur, cosmétiques, été Maroc
+src: circcosm
+---
+> La date de durabilité d’un cosmétique suppose un produit « conservé dans des conditions appropriées ». En été, un conteneur au soleil, un entrepôt mal isolé ou un véhicule de livraison peuvent dépasser largement les températures de conservation. Émulsions, produits solaires, rouges à lèvres, parfums et vitamines y sont sensibles.
+## Les produits les plus sensibles
+|Produit|Effet de la chaleur|
+|Crèmes et émulsions|Déphasage, changement de texture|
+|Rouges à lèvres, baumes|Fonte, déformation|
+|Produits solaires|Baisse d’efficacité des filtres|
+|Parfums|Altération de l’odeur, risque lié à l’alcool|
+|Compléments vitaminés|Perte de teneur|
+|Aérosols|Risque de pression excessive|
+## Les points chauds de la chaîne
+1. attente du conteneur au port ;
+2. quai de réception exposé ;
+3. stockage en hauteur sous toiture non isolée ;
+4. véhicules de livraison en milieu de journée ;
+5. points de vente sans climatisation.
+## Les mesures simples
+- planifier les arrivages pour réduire l’attente sous douane ;
+- décharger rapidement et ne pas laisser les palettes au soleil ;
+- stocker les produits sensibles dans les emplacements les plus frais, en bas ;
+- suivre la température de l’entrepôt et l’enregistrer ;
+- livrer tôt le matin en été pour les produits fragiles ;
+- utiliser des emballages isothermes pour l’e-commerce si nécessaire.
+## Le lien avec le dossier
+Les conditions de stockage déclarées dans la fiche signalétique et les études de stabilité doivent être réalistes pour le Maroc. Demandez au fabricant les résultats de stabilité à température élevée.
+? Faut-il une chambre froide pour les cosmétiques ?
+= Rarement ; la plupart des cosmétiques demandent un stockage tempéré, à l’abri de la chaleur excessive et de la lumière. Suivez les indications du fabricant.
+? Comment prouver que le stockage a été correct ?
+= Par l’enregistrement des températures de l’entrepôt et, pour les flux sensibles, des enregistreurs pendant le transport.
+? Un produit déformé par la chaleur peut-il être vendu ?
+= Non, il doit être bloqué et évalué : son aspect et peut-être sa qualité sont altérés.
+
+@@ inspection-ammps-entrepot-preparer
+t: Préparer une inspection de l’AMMPS : les documents à avoir sous la main
+s: Inspection AMMPS : les documents à préparer
+d: Déclaration, certificats, procédures, registres, traçabilité par lot : la liste de ce qu’un importateur doit pouvoir montrer lors d’une inspection.
+c: logistique
+k: inspection AMMPS, contrôle, documents, entrepôt
+src: circcosm,loi8412,loi1022
+---
+> L’inspection fait partie des missions de l’AMMPS. Un importateur de cosmétiques ou de dispositifs médicaux doit pouvoir présenter rapidement sa déclaration d’établissement, ses certificats valides, ses dossiers techniques ou leur accès, ses procédures de stockage et de vigilance, et la traçabilité de ses lots. Faire obstacle à une inspection est sanctionné par la loi 84-12.
+## La liste à tenir prête
+|Domaine|Document|
+|Établissement|Attestation de déclaration à jour, modifications déclarées|
+|Produits|Certificats d’enregistrement valides, liste des références|
+|Dossier technique|Archivé (10 ans pour les cosmétiques) ou accessible chez le fabricant|
+|Étiquetage|Maquettes validées, échantillons conformes|
+|Stockage|Procédures, relevés de température, plan des zones|
+|Traçabilité|Extraction stock par lot, historique des expéditions|
+|Vigilance|Responsable désigné, registre des signalements, procédure de rappel|
+|Prestataires|Contrat et cahier des charges logistique|
+## Le jour de l’inspection
+1. un interlocuteur désigné qui connaît les dossiers ;
+2. un accès rapide aux documents numériques ;
+3. la possibilité de montrer physiquement un lot et son historique dans le WMS ;
+4. un compte rendu interne des questions posées et des suites.
+## Si le stock est chez un prestataire
+Le contrat doit prévoir l’accès de l’autorité au site et la fourniture des données. Faites une visite préalable avec le prestataire pour vérifier que zones, affichages et registres sont en ordre.
+## Les écarts fréquents
+- certificat expiré pour une référence encore en stock ;
+- référence en stock non couverte par un certificat ;
+- absence de registre de vigilance ;
+- lots non identifiés dans le stock.
+? L’AMMPS peut-elle inspecter l’entrepôt d’un prestataire ?
+= L’inspection porte sur la détention du stock ; prévoyez contractuellement l’accès de l’autorité au site du prestataire.
+? Combien de temps conserver le dossier technique d’un cosmétique ?
+= Au minimum 10 ans après la fabrication du dernier lot.
+? Que risque-t-on en cas d’obstacle à l’inspection ?
+= Pour les dispositifs médicaux, l’article 43 de la loi 84-12 prévoit une amende de 200 000 à 500 000 DH ou un pourcentage du chiffre d’affaires selon la classe.
+
+@@ externaliser-stockage-importateur-cosmetiques
+t: Externaliser le stockage quand on importe des cosmétiques : avantages et clauses
+s: Externaliser le stockage de cosmétiques au Maroc
+d: Pourquoi un importateur de cosmétiques confie son stock à un 3PL, ce qu’il garde sous sa responsabilité et les clauses à prévoir dans le contrat.
+c: logistique
+k: externaliser stockage, cosmétiques, 3PL, contrat logistique
+src: circcosm
+---
+> Externaliser le stockage permet à un importateur de cosmétiques de payer l’espace et la préparation selon ses volumes, d’accéder à un WMS avec traçabilité par lot et d’absorber les pics (fêtes, promotions, e-commerce). Il garde en revanche la responsabilité réglementaire : déclaration, certificats, étiquetage, vigilance. Le contrat doit organiser cette répartition.
+## Les avantages
+|Avantage|Exemple|
+|Coût variable|Pas de bail ni d’équipe d’entrepôt à temps plein|
+|Traçabilité|Stock par lot et par date dans le WMS|
+|Capacité|Absorber un conteneur ou un pic saisonnier|
+|Services|Copacking, coffrets, préparation e-commerce et magasins|
+|Livraison|Réseau de transport national|
+## Ce qui reste chez l’importateur
+- la déclaration d’établissement et les certificats ;
+- la décision de libération et de blocage des lots ;
+- la cosmétovigilance et la relation avec l’AMMPS ;
+- la validation des étiquettes et des opérations sur le produit.
+## Les clauses à prévoir
+1. conditions de stockage par famille de produits ;
+2. réception avec contrôle et statut de quarantaine ;
+3. saisie des lots et dates, FEFO ;
+4. procédure de rappel et délais ;
+5. information immédiate sur tout défaut constaté ;
+6. opérations autorisées (copacking, sur-étiquetage) et leur encadrement ;
+7. accès de l’importateur et de l’autorité pour audit et inspection ;
+8. reporting périodique.
+## Bien démarrer
+Commencez par un inventaire précis des références, un fichier des certificats, et une période de rodage avec contrôles renforcés. Voir [l’offre d’entreposage de Tecxodus](https://www.tecxodus.com/entreposage-casablanca/).
+? Le prestataire devient-il responsable des produits ?
+= Il est responsable de la bonne exécution du stockage ; la responsabilité réglementaire du produit reste chez l’importateur.
+? Peut-on faire faire des coffrets par le prestataire ?
+= Oui si l’opération ne modifie pas le produit et respecte les références enregistrées ; encadrez-la par écrit.
+? Faut-il déclarer l’adresse de stockage ?
+= Indiquez dans votre déclaration les moyens et lieux de stockage, y compris chez un prestataire.
+
+@@ reetiquetage-cosmetiques-entrepot-regles
+t: Réétiqueter des cosmétiques en entrepôt : ce qui est permis et comment l’encadrer
+s: Réétiquetage de cosmétiques en entrepôt : règles
+d: Sur-étiquette en arabe, autocollant importateur, correction de mention : quand une opération d’étiquetage est possible et comment la tracer.
+c: logistique
+k: réétiquetage, sur-étiquette, cosmétiques, entrepôt
+src: circcosm
+---
+> Coller une étiquette en arabe ou une mention importateur sur un cosmétique est une opération qui touche aux mentions légales. Elle doit correspondre exactement à la maquette déposée lors de l’enregistrement, ne masquer aucune mention obligatoire, être réalisée dans le cadre de l’activité déclarée et être tracée par lot. Toute modification des mentions légales est une variation majeure.
+## Les cas fréquents
+|Opération|Point de vigilance|
+|Sur-étiquette en arabe des mentions obligatoires|Conforme à la maquette validée|
+|Ajout du nom et de l’adresse du responsable marocain|Cohérent avec le certificat|
+|Correction d’une erreur sur l’étiquette d’origine|Peut constituer une modification à déclarer|
+|Étiquette promotionnelle (« -20 % »)|Ne doit pas masquer les mentions légales|
+## Les conditions
+1. maquette de la sur-étiquette validée par l’importateur, identique au dossier ;
+2. étiquette indélébile et solidement collée ;
+3. aucune mention d’origine indispensable masquée (lot, date, ingrédients) ;
+4. ordre d’opération écrit, par lot et quantité ;
+5. contrôle par échantillonnage après l’opération ;
+6. traçabilité : lots traités, date, opérateur.
+## Ce qui est exclu
+- modifier la date de durabilité ou le numéro de lot ;
+- ajouter une allégation non présente au dossier ;
+- ouvrir l’emballage primaire.
+## Le rôle de l’entrepôt
+Un entrepôt de copacking réalise ces opérations dans une zone propre, avec un poste dédié, et documente chaque lot. Tecxodus réalise des opérations d’étiquetage et de copacking ; pour les cosmétiques, elles sont exécutées sur instruction écrite de l’importateur et selon sa maquette.
+? Peut-on coller une étiquette arabe sur un produit importé ?
+= Oui si elle reprend les mentions obligatoires conformément à la maquette validée et ne masque aucune information indispensable.
+? Peut-on prolonger une date en réétiquetant ?
+= Non, la date de durabilité est fixée par le fabricant sur la base de la stabilité.
+? Faut-il déclarer le réétiquetage à l’AMMPS ?
+= Si l’opération modifie les mentions légales enregistrées, c’est une variation majeure ; une modification mineure passe par lettre de notification.
+
+@@ checklist-importateur-cosmetiques
+t: Checklist de l’importateur de cosmétiques : 25 points avant la première commande
+s: Checklist importateur de cosmétiques : 25 points
+d: Société, fournisseur, dossier, étiquette, douane, entrepôt, vigilance : la checklist complète à cocher avant de passer la première commande de cosmétiques.
+c: logistique
+k: checklist, importateur cosmétiques, première commande, Maroc
+src: circcosm,douane,tarkhiss
+---
+> Avant de passer une première commande de cosmétiques destinés au Maroc, vérifiez cinq blocs : votre société, votre fournisseur, le dossier d’enregistrement, l’étiquetage et la chaîne douane-entrepôt-vigilance. Cette checklist de 25 points reprend les exigences de la circulaire du 25 octobre 2023 et de la liste douanière.
+## Bloc 1 : la société
+1. Société de droit marocain avec RC, ICE et statuts à jour.
+2. Établissement déclaré pour l’importation (et le conditionnement si besoin).
+3. Personne chargée de la cosmétovigilance désignée.
+4. Personnel qualifié pour l’importation et la détention du stock.
+5. Accès à TARKHISS opérationnel.
+## Bloc 2 : le fournisseur
+6. Attestation autorisant votre société à commercialiser.
+7. Autorisation de mise en vente au pays d’origine visée, ou CVL.
+8. Certificat ISO 22716 ou équivalent valide.
+9. Engagement à fournir le dossier technique ou à l’archiver 10 ans.
+10. Engagement à notifier toute modification de formule, site ou emballage.
+## Bloc 3 : le dossier
+11. Tableau des références (marque, désignation, fonction, contenance, nuance).
+12. Fiche signalétique par gamme.
+13. Fiche de sécurité déposée au Centre antipoison et accusé de réception.
+14. Évaluation de la sécurité et preuves des allégations.
+15. Quittance payée et dossier déposé.
+## Bloc 4 : l’étiquette
+16. Les 9 mentions obligatoires.
+17. Arabe et/ou français.
+18. Aucune allégation thérapeutique.
+19. Maquette identique au dossier.
+20. Dates et lot lisibles.
+## Bloc 5 : douane, entrepôt, vigilance
+21. Document sanitaire valide couvrant chaque référence de la facture.
+22. Transitaire informé, libellés alignés.
+23. Entrepôt avec traçabilité par lot et quarantaine.
+24. Conditions de stockage adaptées au climat.
+25. Procédure de rappel prête.
+? Faut-il cocher tous les points avant de commander ?
+= Les points des blocs 1 à 4 conditionnent la mise sur le marché ; le bloc 5 conditionne un dédouanement et une distribution sans incident.
+? Peut-on préparer le bloc 3 pendant la négociation ?
+= Oui, et c’est recommandé : la collecte des pièces du fournisseur est souvent la plus longue.
+? La checklist vaut-elle pour les produits d’hygiène ?
+= Oui, les produits d’hygiène corporelle suivent le même circuit que les cosmétiques.
+
+@@ erreurs-frequentes-dossier-ammps
+t: Les 12 erreurs qui bloquent un dossier ou un import auprès de l’AMMPS
+s: 12 erreurs qui bloquent un dossier AMMPS
+d: Pièce non certifiée, référence oubliée, CVL périmé, étiquette en anglais, échantillons vendus : les erreurs les plus courantes et comment les éviter.
+c: logistique
+k: erreurs dossier AMMPS, refus, blocage douane, cosmétiques
+src: circcosm,douane,loi8412
+---
+> La plupart des refus de dossier et des blocages en douane viennent de quelques erreurs récurrentes : documents non certifiés ou périmés, références mal découpées, étiquetage non conforme, certificats expirés et échantillons mis sur le marché. Elles s’évitent par une préparation méthodique et une vérification de concordance avant chaque expédition.
+## Les erreurs de dossier
+1. **Copies non certifiées** des statuts ou du registre de commerce.
+2. **Pièces étrangères non visées** ou non traduites.
+3. **Gamme mal découpée** : une contenance ou une teinte oubliée.
+4. **Fiche antipoison absente** ou formule différente de celle du dossier.
+5. **Allégation thérapeutique** dans la notice ou le nom du produit.
+6. **Compléments non fournis dans les 3 mois** : dossier archivé.
+## Les erreurs d’étiquetage
+7. **Étiquette sans arabe ni français.**
+8. **Mention manquante** : lot, PAO, pays d’origine, responsable.
+9. **Maquette modifiée** après l’enregistrement sans mise à jour.
+## Les erreurs d’importation
+10. **Référence de la facture absente du certificat.**
+11. **Certificat expiré** : la tolérance a pris fin le 31 décembre 2023.
+12. **Échantillons vendus** : pour les dispositifs médicaux, sanction de l’article 44 de la loi 84-12.
+## Le contrôle qui évite 80 % des problèmes
+|Avant chaque expédition|Vérifier|
+|Facture fournisseur|Chaque ligne a une référence couverte|
+|Certificat|Valide à la date d’arrivée prévue|
+|Étiquette|Conforme à la maquette|
+|Colisage|Lots et dates indiqués|
+|Transitaire|Dossier transmis avant l’arrivée|
+## Le réflexe en cas de doute
+Interroger l’AMMPS avant la commande coûte moins cher qu’un conteneur bloqué. Gardez une trace écrite des réponses obtenues.
+? Quelle est l’erreur la plus fréquente en douane ?
+= La non-concordance entre la facture et le certificat : référence, contenance ou désignation différente.
+? Un dossier archivé peut-il être repris ?
+= Il doit être redéposé ; la circulaire prévoit l’archivage après trois mois sans complément.
+? Comment éviter les allégations interdites ?
+= Relire étiquette, notice, site web et réseaux sociaux avec la même grille : aucune promesse de traiter ou prévenir une maladie.

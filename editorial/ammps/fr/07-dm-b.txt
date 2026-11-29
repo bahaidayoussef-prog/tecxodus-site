@@ -1,0 +1,321 @@
+@@ distribution-dispositifs-medicaux-sous-traitance
+t: Sous-traiter la distribution de dispositifs médicaux : le cahier des charges
+s: Sous-traiter la distribution de dispositifs médicaux
+d: La loi 84-12 autorise la sous-traitance de la distribution sur cahier des charges. Ce qu’il doit contenir quand vous confiez stockage et livraison à un prestataire.
+c: dm
+k: sous-traitance distribution, dispositifs médicaux, cahier des charges, 3PL
+src: loi8412
+---
+> L’article 10 de la loi n° 84-12 permet de déléguer la distribution des dispositifs médicaux par sous-traitance, sur la base d’un cahier des charges. L’établissement déclaré reste responsable : le cahier des charges doit garantir que le prestataire respecte les bonnes pratiques de transport, de stockage et de distribution et assure la traçabilité nécessaire à la matériovigilance.
+## Ce que la loi permet
+Un importateur peut confier à un prestataire logistique la réception, le stockage, la préparation et la livraison de ses dispositifs médicaux. Il n’a pas besoin de posséder son propre entrepôt, mais il doit encadrer l’opération par écrit.
+## Le contenu du cahier des charges
+|Rubrique|À préciser|
+|Périmètre|Produits, classes, volumes, sites|
+|Réception|Contrôle des références contre les certificats, des lots, des dates, de l’état des emballages|
+|Stockage|Conditions (température, humidité, propreté), séparation des produits bloqués|
+|Traçabilité|Lot ou numéro de série saisi à l’entrée et à la sortie|
+|Préparation et livraison|Règles FEFO, protection des produits stériles, transport adapté|
+|Retours|Quarantaine, décision par l’importateur|
+|Rappels|Blocage immédiat, extraction des destinataires, délais|
+|Incidents|Information de l’importateur sans délai pour respecter les 48 heures|
+|Audit|Droit d’audit de l’importateur et accès de l’autorité|
+## Les responsabilités qui ne se délèguent pas
+- la déclaration de l’établissement et l’enregistrement des produits ;
+- la décision de libérer ou de bloquer un lot ;
+- le signalement de matériovigilance ;
+- la relation avec l’AMMPS.
+## Ce qu’un 3PL apporte
+Un entrepôt organisé avec un WMS saisit les lots, applique le FEFO, bloque un lot en un clic et produit la liste des clients livrés. C’est exactement ce dont l’importateur a besoin pour un rappel. Voir [stockage et transport des DM](@stockage-transport-dispositifs-medicaux).
+? Le prestataire logistique doit-il être déclaré ?
+= La loi encadre la sous-traitance par cahier des charges. Vérifiez auprès de l’AMMPS si l’activité du prestataire nécessite sa propre déclaration selon ce qu’il réalise.
+? Qui reste responsable en cas d’incident ?
+= L’établissement déclaré, qui doit organiser avec le prestataire la remontée d’informations pour respecter le délai de 48 heures.
+? Le cahier des charges est-il obligatoire ?
+= Oui, la délégation de la distribution se fait sur la base d’un cahier des charges.
+
+@@ stockage-transport-dispositifs-medicaux
+t: Stocker et transporter des dispositifs médicaux : bonnes pratiques
+s: Stockage et transport des dispositifs médicaux
+d: Conditions de stockage, produits stériles, traçabilité par lot ou numéro de série, transport : les bonnes pratiques attendues par la loi 84-12.
+c: dm
+k: stockage dispositifs médicaux, bonnes pratiques, transport, stérile
+src: loi8412,dec214607
+---
+> La loi n° 84-12 impose le respect de bonnes pratiques de transport, de stockage et de distribution des dispositifs médicaux (art. 11). Concrètement : respecter les conditions indiquées par le fabricant, protéger l’intégrité des emballages stériles, tracer chaque lot ou numéro de série et pouvoir isoler immédiatement un produit douteux.
+## Les règles de base en entrepôt
+1. **Zones identifiées** : réception, quarantaine, stock libéré, produits bloqués, retours.
+2. **Conditions** : celles de l’étiquette du fabricant (température, humidité, lumière) ; pas de stockage au sol, protection contre la poussière.
+3. **Traçabilité** : lot, numéro de série, date de péremption saisis à la réception.
+4. **Rotation** : FEFO pour les produits datés (stériles, consommables).
+5. **Contrôle** : inventaires réguliers, écarts analysés.
+## Les produits stériles
+Un emballage stérile percé, humide ou écrasé fait perdre la stérilité. À la réception, contrôlez visuellement les cartons ; en stock, évitez les gerbages excessifs ; en préparation, manipulez sans couper les emballages primaires.
+## Les équipements actifs
+Appareils électriques ou électroniques : protection contre l’humidité, les chocs et les températures extrêmes ; conservation des emballages d’origine ; enregistrement des numéros de série.
+## Le transport
+|Risque|Mesure|
+|Chaleur dans le camion|Livraisons tôt, véhicule adapté pour les produits sensibles|
+|Chocs|Calage, emballage d’origine|
+|Mélange avec d’autres marchandises|Séparation des produits incompatibles|
+|Perte de traçabilité|Bon de livraison avec lots ou numéros de série|
+## Pourquoi c’est contrôlé
+Le décret n° 2-14-607 prévoit que la matériovigilance accède aux données de stockage, de distribution et de traçabilité. Un entrepôt incapable de dire où se trouve un lot met l’importateur en défaut.
+? Faut-il un entrepôt climatisé pour tous les DM ?
+= Non, il faut respecter les conditions indiquées par le fabricant. Les produits sensibles à la chaleur exigent une zone adaptée.
+? Les numéros de série doivent-ils être saisis ?
+= Pour les équipements et dispositifs identifiés individuellement, oui : c’est indispensable à la matériovigilance.
+? Que faire d’un carton stérile abîmé ?
+= Le placer en quarantaine et en informer l’importateur, qui décide du sort du produit.
+
+@@ sanctions-loi-84-12-dispositifs-medicaux
+t: Sanctions de la loi 84-12 : ce que risque un importateur de dispositifs médicaux
+s: Sanctions loi 84-12 : amendes et interdictions
+d: Amendes de 60 000 DH à 10 % du chiffre d’affaires, confiscation, interdiction d’exercer : le barème des sanctions applicables aux dispositifs médicaux.
+c: dm
+k: sanctions loi 84-12, amende, dispositifs médicaux, chiffre d’affaires
+src: loi8412
+---
+> La loi n° 84-12 prévoit des sanctions lourdes, dont certaines sont proportionnelles au chiffre d’affaires réalisé au Maroc : jusqu’à 10 % du chiffre d’affaires hors taxes, avec un minimum de 1 000 000 DH, pour la mise sur le marché d’un dispositif de classe IIb ou III sans enregistrement. En cas de risque de décès, l’interdiction d’exercer peut être définitive.
+## Le barème
+|Article|Infractions (exemples)|Classes I et IIa|Classes IIb et III|
+|42|Défaut de déclaration de modification, publicité non conforme|60 000 à 100 000 DH|60 000 à 100 000 DH|
+|43|Défaut de déclaration préalable, obstacle à l’inspection, non-respect des bonnes pratiques|200 000 à 500 000 DH|2 à 5 % du CA HT, minimum 500 000 DH|
+|44|Mise sur le marché sans enregistrement, vente d’échantillons, défaut de signalement d’incident, non-respect d’un retrait|5 à 7 % du CA HT, minimum 700 000 DH|7 à 10 % du CA HT, minimum 1 000 000 DH|
+## Les peines complémentaires (art. 48)
+- confiscation des dispositifs ;
+- interdiction d’exercer de 5 à 10 ans ;
+- interdiction définitive lorsque les utilisateurs ont été exposés à un risque de décès.
+Les autres infractions sont assimilées à celles de la loi n° 13-83 sur la répression des fraudes (art. 46).
+## Ce qui expose le plus souvent
+1. importer une référence non couverte par le certificat ;
+2. continuer à vendre après l’expiration du certificat ;
+3. vendre des échantillons d’évaluation ou de salon ;
+4. ne pas signaler un incident sous 48 heures ;
+5. ne pas exécuter un retrait demandé.
+## La prévention
+La plupart de ces risques se maîtrisent par la donnée : registre des certificats avec échéances, concordance facture-certificat, statut « bloqué » dans le WMS pour les échantillons et les lots retirés, procédure de matériovigilance testée.
+? L’amende se calcule-t-elle sur le chiffre d’affaires mondial ?
+= Non, la loi vise le chiffre d’affaires hors taxes réalisé au Maroc au cours du dernier exercice clos.
+? Une petite entreprise peut-elle payer moins que le minimum ?
+= Non, les minimums (500 000, 700 000 ou 1 000 000 DH selon le cas) s’appliquent même si le pourcentage donne un montant inférieur.
+? Quand l’interdiction devient-elle définitive ?
+= Lorsqu’il est établi que les utilisateurs ont été exposés à un risque de décès.
+
+@@ visa-facture-dispositif-medical
+t: Visa de facture : quand l’utiliser pour un dispositif médical
+s: Visa de facture d’un dispositif médical : usage
+d: Le visa de facture figure parmi les documents acceptés en douane pour les dispositifs médicaux, les réactifs et les produits non soumis. Usage et limites.
+c: dm
+k: visa de facture, dispositif médical, douane, réactifs
+src: douane
+---
+> Le visa de facture est un document par lequel l’autorité sanitaire vise une facture précise pour en permettre le dédouanement. La circulaire douanière n° 6546/311 le cite pour les dispositifs médicaux, les réactifs de diagnostic in vitro, les produits non soumis à l’enregistrement, et pour les échantillons d’articles de puériculture destinés à l’enregistrement.
+## Où il apparaît
+|Famille|Visa de facture accepté|
+|Dispositifs médicaux|Oui|
+|Réactifs de diagnostic in vitro|Oui|
+|Produits non soumis à l’enregistrement|Oui|
+|Puériculture|Pour les échantillons d’enregistrement|
+|Médicaments|« Facture visée » pour matières premières, articles de conditionnement, substances de référence|
+## Un document lié à une opération
+Contrairement au certificat d’enregistrement, qui couvre un produit pendant cinq ans, le visa porte sur une facture : des quantités, un fournisseur, une date. Il convient à des opérations ponctuelles, dans les cas admis par l’AMMPS.
+## Préparer la demande
+1. facture commerciale complète : désignation précise, références, quantités ;
+2. documentation technique du produit ;
+3. justification de l’opération (évaluation, besoin ponctuel, produit non soumis) ;
+4. statut de l’importateur.
+## Les limites
+Le visa ne permet pas une mise sur le marché durable d’un dispositif non enregistré. Pour un flux régulier, l’enregistrement reste indispensable.
+? Le visa de facture remplace-t-il l’enregistrement ?
+= Non, il vise une opération précise. Une commercialisation régulière nécessite un certificat d’enregistrement.
+? Peut-on viser une facture pro forma ?
+= Vérifiez avec l’AMMPS la nature de la facture attendue ; la facture doit correspondre à l’envoi dédouané.
+? Le visa vaut-il pour plusieurs expéditions ?
+= Il porte sur une facture ; une nouvelle facture appelle en principe un nouveau visa.
+
+@@ renouvellement-certificat-dispositif-medical
+t: Renouveler le certificat d’un dispositif médical sans bloquer les importations
+s: Renouveler un certificat de dispositif médical
+d: Validité de 5 ans, attestation de dépôt de renouvellement acceptée en douane, documents à jour : comment renouveler l’enregistrement d’un dispositif médical.
+c: dm
+k: renouvellement certificat, dispositif médical, attestation de dépôt
+src: dec214607,douane,arrete2854
+---
+> Le certificat d’enregistrement d’un dispositif médical est valable cinq ans et renouvelable. Pour éviter toute interruption, déposez la demande de renouvellement bien avant l’échéance : la douane accepte l’attestation de dépôt de la demande de renouvellement, ajoutée à sa liste en 2024 face au nombre élevé de renouvellements.
+## Pourquoi l’attestation de dépôt a été ajoutée
+La circulaire douanière n° 6546/311 du 1er mars 2024 explique que, compte tenu du flux élevé des demandes de renouvellement des certificats des dispositifs médicaux et des réactifs, la liste des documents recevables a été complétée par les attestations de dépôt de ces demandes. Le dépôt du renouvellement protège donc la continuité des importations.
+## Le calendrier conseillé
+|Échéance|Action|
+|J-9 mois|Vérifier avec le fabricant les changements (modèles, site, certificats CE, notice)|
+|J-6 mois|Rassembler les documents à jour|
+|J-4 mois|Déposer le renouvellement|
+|Après dépôt|Transmettre l’attestation au transitaire|
+Ce calendrier est indicatif : vérifiez le délai de dépôt fixé par les textes en vigueur.
+## Les documents à actualiser
+- certificats de conformité du fabricant (organisme notifié) souvent renouvelés entre-temps ;
+- déclaration de conformité à jour ;
+- notice et étiquetage actuels ;
+- liste exacte des modèles et références.
+## Renouvellement ou modification ?
+Si le fabricant a changé le dispositif, la question n’est plus seulement le renouvellement : déclarez et traitez la modification. Un renouvellement « à l’identique » d’un produit modifié crée une non-concordance.
+? Combien de temps vaut un certificat renouvelé ?
+= Le décret prévoit une validité de cinq ans renouvelable.
+? L’attestation de dépôt de renouvellement est-elle acceptée en douane ?
+= Oui, elle figure dans la liste de la circulaire n° 6546/311 pour les dispositifs médicaux.
+? Les documents expirés sont-ils encore tolérés ?
+= Non, la tolérance a pris fin le 31 décembre 2023, sauf exception limitée aux appels d’offres publics notifiés en 2023.
+
+@@ reactifs-diagnostic-in-vitro-import
+t: Importer des réactifs de diagnostic in vitro au Maroc
+s: Réactifs de diagnostic in vitro : importer au Maroc
+d: Tests, réactifs de laboratoire, automates : documents acceptés en douane, dons aux hôpitaux publics, chaîne du froid et traçabilité des lots.
+c: dm
+k: réactifs diagnostic in vitro, DIV, laboratoire, importation
+src: douane,loi8412
+---
+> Les réactifs de diagnostic in vitro (DIV) forment une famille à part dans la liste douanière. Pour les importer, il faut l’un des documents admis : certificat d’enregistrement, attestation de dépôt de renouvellement ou d’actualisation, attestation d’importation de dons pour les établissements de santé publics, ou visa de facture. Beaucoup de réactifs exigent en plus une chaîne du froid stricte.
+## Les documents acceptés
+|Document|Usage|
+|Certificat d’enregistrement|Cas général|
+|Attestation de dépôt de renouvellement ou d’actualisation|Pendant l’instruction d’un renouvellement|
+|Attestation d’importation des dons|Dons au profit des établissements publics de santé|
+|Visa de facture|Opérations ponctuelles admises|
+## Réactif, automate, consommable
+Un laboratoire importe souvent trois choses : les réactifs, l’automate qui les utilise et des consommables (tubes, cônes). Chacun peut relever d’un statut différent : vérifiez-le produit par produit, et ne supposez pas qu’un certificat couvre tout le système.
+## La chaîne du froid
+Beaucoup de réactifs se conservent entre 2 et 8 °C, certains congelés. Exigences pratiques :
+- transport réfrigéré avec enregistreur de température ;
+- dédouanement rapide pour éviter l’attente au port ou à l’aéroport ;
+- réception prioritaire et contrôle des enregistrements ;
+- stockage en chambre froide surveillée, alarmes, plan en cas de panne.
+## Péremption courte
+Les réactifs ont souvent une durée de vie courte. Appliquez le FEFO, suivez les dates à l’unité de lot et ajustez les commandes à la consommation réelle des laboratoires.
+? Les réactifs sont-ils des dispositifs médicaux ?
+= La liste douanière les traite comme une famille distincte avec ses propres documents. Vérifiez leur statut exact auprès de l’AMMPS.
+? Un hôpital public peut-il recevoir des réactifs en don ?
+= Oui, la douane accepte une attestation d’importation des dons octroyée pour le compte des établissements de santé publics.
+? Qui gère la chaîne du froid jusqu’au laboratoire ?
+= L’importateur, avec ses prestataires de transport et de stockage ; documentez chaque étape par des relevés de température.
+
+@@ equipements-biomedicaux-import-maintenance
+t: Importer des équipements biomédicaux : enregistrement, installation, maintenance
+s: Équipements biomédicaux : importer au Maroc
+d: Imagerie, monitoring, bloc opératoire : enregistrement par modèle, numéros de série, installation, maintenance et matériovigilance des équipements biomédicaux.
+c: dm
+k: équipement biomédical, imagerie, maintenance, importation
+src: loi8412,dec214607
+---
+> Les équipements biomédicaux (échographes, moniteurs, respirateurs, tables d’opération) sont des dispositifs médicaux actifs. Ils exigent un établissement déclaré, un certificat d’enregistrement par modèle, une traçabilité par numéro de série et une organisation de la maintenance. La loi n° 84-12 mentionne d’ailleurs les établissements de maintenance parmi ceux soumis à ses sanctions.
+## L’enregistrement par modèle
+Le dossier décrit précisément les modèles, versions, accessoires et logiciels. Une nouvelle version du logiciel embarqué ou un accessoire supplémentaire peut nécessiter une mise à jour. Listez tout ce qui sera livré.
+## Le numéro de série, colonne vertébrale
+|Moment|Donnée à enregistrer|
+|Réception|Modèle, numéro de série, accessoires|
+|Livraison|Client, site d’installation, date|
+|Installation|Procès-verbal de mise en service|
+|Maintenance|Interventions, pièces remplacées|
+|Incident|Signalement sous 48 heures|
+## Installation et maintenance
+La mise en service d’un équipement actif suppose des techniciens formés par le fabricant, la notice en français et un plan de maintenance préventive. Les appels d’offres publics demandent souvent ces engagements.
+## Logistique
+Équipements lourds et fragiles : manutention adaptée, emballages d’origine conservés, stockage au sec, protection contre les chocs. Ne déballez pas en entrepôt ce qui doit être installé chez le client.
+## Matériovigilance
+Une panne pendant l’usage, une alarme défaillante ou un défaut logiciel peuvent constituer un incident à signaler dans les 48 heures. Les techniciens de maintenance doivent connaître la procédure.
+? Un équipement d’occasion peut-il être importé ?
+= Seulement dans le cadre fixé pour les dispositifs usagés ou remis à neuf. Voir les règles de l’article 18 de la loi 84-12.
+? La maintenance est-elle une activité réglementée ?
+= La loi cite les établissements de maintenance parmi ceux passibles de sanctions ; vérifiez vos obligations de déclaration selon l’activité.
+? Une mise à jour logicielle impose-t-elle une démarche ?
+= Si elle modifie le dispositif tel qu’il a été enregistré, traitez-la comme une modification et vérifiez avec l’AMMPS.
+
+@@ consommables-medicaux-gants-masques-import
+t: Gants, masques, seringues : importer des consommables médicaux au Maroc
+s: Consommables médicaux : importer gants, masques, seringues
+d: Les consommables à usage médical sont des dispositifs médicaux. Classe, enregistrement, contrôle des lots et pièges des produits « d’usage général ».
+c: dm
+k: gants médicaux, masques, seringues, consommables
+src: loi8412,douane
+---
+> Gants d’examen, masques médicaux, seringues, compresses, sondes et pansements sont des dispositifs médicaux lorsqu’ils sont destinés à un usage médical. Ils doivent être enregistrés et importés par un établissement déclaré. Les produits équivalents destinés à un usage non médical (gants de ménage, masques de chantier) relèvent d’autres règles et peuvent nécessiter une attestation de négativité.
+## Usage médical ou non ?
+|Produit|Statut probable|
+|Gant d’examen médical|Dispositif médical|
+|Gant de ménage|Produit de consommation|
+|Masque chirurgical|Dispositif médical|
+|Masque de protection respiratoire industriel|Équipement de protection individuelle|
+|Seringue|Dispositif médical|
+C’est l’usage revendiqué par le fabricant, sur l’emballage et dans la documentation, qui tranche. En cas de doute à la frontière, voir [l’attestation de négativité](@attestation-negativite-produit-non-soumis).
+## Volume et concurrence
+Les consommables se vendent en gros volumes, souvent par appels d’offres. La concurrence par les prix pousse à multiplier les fournisseurs : chaque nouveau fabricant ou nouveau modèle implique un enregistrement. Ne changez pas de source sans vérifier la couverture du certificat.
+## Contrôle à la réception
+- concordance fabricant, modèle et taille avec le certificat ;
+- marquage, notice, mentions de stérilité ;
+- dates de péremption et numéros de lot ;
+- intégrité des emballages.
+## Stockage
+Produits légers et volumineux : optimisation des emplacements, FEFO pour les produits stériles, protection contre l’humidité et la poussière.
+? Un masque grand public est-il un dispositif médical ?
+= Pas s’il n’est pas destiné à un usage médical ; son statut dépend de la revendication du fabricant.
+? Faut-il enregistrer chaque taille de gant ?
+= Le certificat doit couvrir les références importées ; listez toutes les tailles et versions dans le dossier.
+? Peut-on importer des gants médicaux pour les revendre en grande surface ?
+= Ils restent des dispositifs médicaux : enregistrement et établissement déclaré sont nécessaires.
+
+@@ appels-offres-dispositifs-medicaux-import
+t: Appels d’offres publics de dispositifs médicaux : sécuriser l’importation
+s: Appels d’offres de dispositifs médicaux : l’import
+d: Certificat valide à la livraison, exception douanière de 2024, quantités du marché, traçabilité : ce qu’un fournisseur doit anticiper pour un marché public.
+c: dm
+k: appel d’offres, marché public, dispositifs médicaux, hôpital
+src: douane,loi8412
+---
+> Pour livrer un marché public de dispositifs médicaux, le fournisseur doit être un établissement déclaré, disposer d’un certificat d’enregistrement valide pour les références du marché, et présenter en douane un document recevable. La circulaire n° 6546/311 a prévu une exception temporaire pour les marchés notifiés en 2023 et exécutés en 2024, dans la limite des quantités du marché : elle montre que la validité des documents est vérifiée de près.
+## L’exception de 2024
+La douane a été autorisée à continuer l’enlèvement des dispositifs médicaux des marchés publics notifiés en 2023, sous couvert de documents délivrés précédemment, au-delà de leur échéance, sur présentation des pièces justifiant la notification du marché et dans la limite des quantités correspondantes. Cette exception était liée à une période précise ; elle ne constitue pas une règle générale.
+## Ce qu’il faut anticiper
+|Risque|Parade|
+|Certificat qui expire pendant l’exécution|Renouveler avant de soumissionner ; garder l’attestation de dépôt|
+|Référence du marché différente de la référence enregistrée|Contrôler la concordance dès l’offre|
+|Livraisons échelonnées|Planifier le stock et les arrivages|
+|Exigences de traçabilité de l’hôpital|Lots et numéros de série sur chaque bon de livraison|
+## L’entrepôt comme tampon
+Un marché impose des livraisons à date fixe vers plusieurs établissements. Un stock tampon dédié, identifié par marché, permet de livrer à temps malgré les aléas du transport international et du dédouanement.
+## Les pièces souvent demandées dans l’offre
+Attestation de déclaration de l’établissement, certificats d’enregistrement, documentation technique, engagements de maintenance et de formation pour les équipements. Préparez-les en dossier permanent.
+? Un certificat expiré peut-il encore servir pour un marché ?
+= Plus en règle générale : l’exception concernait les marchés notifiés en 2023 et exécutés en 2024. Renouvelez à temps.
+? Faut-il être déclaré pour répondre à un appel d’offres ?
+= Pour importer et distribuer les dispositifs, l’établissement doit être déclaré ; c’est en pratique une pièce de l’offre.
+? Comment prouver la traçabilité à l’hôpital ?
+= Par les numéros de lot ou de série portés sur les bons de livraison et conservés dans le système.
+
+@@ logiciel-dispositif-medical-maroc
+t: Logiciel dispositif médical au Maroc : quand une application est-elle concernée ?
+s: Logiciel dispositif médical au Maroc
+d: La loi 84-12 inclut les logiciels dans la définition du dispositif médical. Critères de qualification d’une application de santé et conséquences pour l’éditeur.
+c: dm
+k: logiciel dispositif médical, application santé, loi 84-12
+src: loi8412
+---
+> La définition du dispositif médical de la loi n° 84-12 inclut les logiciels intervenant dans le fonctionnement d’un dispositif. Un logiciel destiné par son éditeur à une finalité médicale (diagnostic, surveillance, aide à la décision thérapeutique) peut donc être concerné. Une application de bien-être ou de gestion administrative ne l’est pas.
+## Les questions de qualification
+1. **Quelle finalité ?** Médicale (diagnostiquer, prévenir, surveiller, traiter) ou non (agenda, facturation, bien-être) ?
+2. **Pour qui ?** Professionnels de santé ou patients ?
+3. **Quel rôle ?** Le logiciel pilote-t-il un appareil ou analyse-t-il des données pour produire une information médicale ?
+## Des exemples
+|Logiciel|Qualification probable|
+|Logiciel embarqué d’un échographe|Partie du dispositif|
+|Logiciel d’analyse d’images pour aider au diagnostic|Dispositif médical|
+|Application de prise de rendez-vous|Non|
+|Application de suivi sportif|Non, sauf finalité médicale revendiquée|
+## Les conséquences
+Un logiciel qualifié de dispositif médical suit les mêmes principes : établissement déclaré, enregistrement, classe de risque, matériovigilance. Les mises à jour qui changent la finalité ou les performances doivent être évaluées comme des modifications.
+## Les spécificités
+Pas de dédouanement physique pour un logiciel téléchargé, mais la mise sur le marché reste encadrée. Si le logiciel est livré avec un équipement, il est importé avec lui et doit figurer dans le dossier.
+? Une application de télémédecine est-elle un dispositif médical ?
+= Une plateforme de consultation qui ne produit pas elle-même d’information diagnostique ne l’est généralement pas ; un module d’analyse médicale peut l’être.
+? Une mise à jour impose-t-elle un nouvel enregistrement ?
+= Si elle modifie la finalité ou les performances du dispositif enregistré, traitez-la comme une modification et vérifiez avec l’AMMPS.
+? Qui doit déclarer un logiciel dispositif médical ?
+= L’établissement qui le met sur le marché au Maroc, comme pour tout dispositif.

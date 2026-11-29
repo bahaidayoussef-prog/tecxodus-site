@@ -1,0 +1,371 @@
+@@ importer-cosmetiques-maroc-guide
+t: Importer des cosmétiques au Maroc : le guide complet des démarches AMMPS
+s: Importer des cosmétiques au Maroc : guide AMMPS 2026
+d: Déclaration de la société, enregistrement par référence, étiquetage, dédouanement et stockage : toutes les étapes pour importer des cosmétiques au Maroc.
+c: cosmetiques
+k: importer cosmétiques Maroc, AMMPS, enregistrement, TARKHISS
+src: circcosm,tarkhiss,douane,ue1223
+---
+> Pour importer des cosmétiques au Maroc, il faut une société de droit marocain déclarée auprès de l’AMMPS comme établissement d’importation, puis un certificat d’enregistrement pour chaque référence (valable cinq ans), un étiquetage conforme en arabe et/ou en français et l’un des documents sanitaires acceptés par la douane au moment du dédouanement.
+## Étape 1 : vérifier que le produit est bien un cosmétique
+Le cadre de référence est la circulaire du ministère de la Santé du 25 octobre 2023 relative aux produits cosmétiques et d’hygiène corporelle. Elle s’applique aux produits destinés aux parties superficielles du corps ou à la bouche pour nettoyer, parfumer, embellir, protéger ou corriger les odeurs, et exclut les médicaments. Si votre produit revendique un effet thérapeutique, il sort du champ : voir [qualifier son produit](@qualifier-produit-cosmetique-medicament-dispositif).
+## Étape 2 : déclarer l’établissement importateur
+Tout établissement de fabrication, d’importation ou d’exportation de cosmétiques doit être déclaré préalablement à l’enregistrement de ses produits. Le dossier comprend notamment les statuts, le registre de commerce, l’ICE, la liste des moyens humains et matériels et la liste des produits. La déclaration désigne aussi la personne chargée de la cosmétovigilance. Détails : [déclarer son établissement](@declaration-etablissement-cosmetique-ammps).
+## Étape 3 : enregistrer chaque référence
+L’enregistrement se fait par référence : marque, désignation, fonction, contenance, nuance ou parfum. Le dossier administratif et le dossier technique sont décrits dans [les étapes de l’enregistrement](@enregistrement-produit-cosmetique-etapes). Le certificat peut couvrir une ou plusieurs références d’une même gamme.
+## Étape 4 : conformer l’étiquetage
+Dénomination, responsable de la mise sur le marché, pays d’origine, contenu, date de durabilité ou durée après ouverture, précautions, numéro de lot, liste des ingrédients : ces mentions doivent être indélébiles et disponibles en arabe et/ou en français. Voir [les mentions obligatoires](@etiquetage-cosmetique-mentions-obligatoires).
+## Étape 5 : dédouaner avec le bon document
+La douane accepte pour les cosmétiques : certificat d’enregistrement, attestation de dépôt, autorisation temporaire d’importation, autorisation d’importation des échantillons, certificat de vente libre, attestation de déclaration des matières premières, autorisation temporaire de commercialisation.
+## Étape 6 : stocker et tracer
+La circulaire place la détention du stock sous la responsabilité d’un personnel qualifié. À la réception : contrôle de la référence contre le certificat, du lot, de la date, de l’étiquetage. En stock : rotation par date, blocage des lots douteux, capacité de rappel. Voir [l’entrepôt pour produits cosmétiques](@entrepot-3pl-produits-sante-cosmetiques).
+## Le récapitulatif
+|Étape|Document clé|Validité ou délai|
+|Déclaration établissement|Attestation de déclaration|Modification à déclarer sous 1 mois|
+|Enregistrement|Certificat d’enregistrement|5 ans, renouvellement 90 jours avant|
+|Matières premières (fabricant)|Autorisation d’importation|12 mois|
+|Dédouanement|Document accepté par la douane|Valide au jour du dédouanement|
+|Dossier technique|Archivé|10 ans après le dernier lot fabriqué|
+? Un particulier peut-il importer des cosmétiques pour les revendre ?
+= La mise sur le marché suppose un établissement déclaré et des produits enregistrés au nom d’une société de droit marocain. La revente sans ce cadre expose à la saisie de la marchandise.
+? Combien de temps dure l’enregistrement d’un cosmétique ?
+= La circulaire ne fixe pas de délai d’instruction ; le plus long est souvent la collecte des pièces du fabricant. Le certificat obtenu est valable cinq ans.
+? Faut-il un pharmacien pour importer des cosmétiques ?
+= La circulaire exige un personnel qualifié pour la fabrication, l’importation, le contrôle qualité, l’évaluation de la sécurité et la détention du stock, sans imposer le statut d’établissement pharmaceutique.
+
+@@ declaration-etablissement-cosmetique-ammps
+t: Déclarer son établissement cosmétique auprès de l’AMMPS
+s: Déclaration d’établissement cosmétique (AMMPS)
+d: Qui doit déclarer son activité de fabrication, d’importation ou d’exportation de cosmétiques, quand, et que faire en cas de modification ou de cessation.
+c: cosmetiques
+k: déclaration établissement, cosmétiques, AMMPS, importateur
+src: circcosm,tarkhiss
+---
+> Tout établissement qui fabrique, importe ou exporte des cosmétiques ou des produits d’hygiène corporelle doit être déclaré à l’autorité sanitaire avant d’enregistrer le moindre produit. La déclaration identifie la société, ses activités, ses ressources, les catégories de produits et la personne chargée de la cosmétovigilance ; toute modification est à redéclarer dans un délai d’un mois.
+## Qui est concerné
+L’article 2 de la circulaire du 25 octobre 2023 vise les établissements de fabrication, d’importation et d’exportation. Le modèle de déclaration (annexe B) distingue, pour chaque activité, les matières premières, le produit en vrac, le conditionnement du produit en vrac et le produit fini. Un importateur de produits finis et un importateur de vrac conditionné au Maroc ne cochent donc pas les mêmes cases.
+## Ce que contient la déclaration
+Le modèle comporte six rubriques :
+1. identification de l’établissement : raison sociale, ICE, statut juridique, siège, représentant légal, contacts ;
+2. activités déclarées ;
+3. ressources : effectif total, matériel disponible ;
+4. objet : création, modification ou cessation ;
+5. catégories de produits concernées ;
+6. personne chargée de la cosmétovigilance.
+Les pièces à joindre sont détaillées dans [les pièces de la déclaration](@pieces-declaration-societe-cosmetique).
+## Trois types de déclaration
+|Type|Quand|
+|Déclaration initiale|Avant le premier enregistrement de produit|
+|Déclaration de modification|Dans le mois qui suit un changement affectant la déclaration|
+|Déclaration de cessation|À l’arrêt de l’activité|
+Changer de siège, de représentant légal, ajouter l’activité de fabrication ou de conditionnement, changer la personne chargée de la cosmétovigilance : autant de modifications à déclarer.
+## Le personnel qualifié
+La circulaire précise que la fabrication, l’importation, les contrôles qualité, l’évaluation de la sécurité pour la santé humaine et la détention du stock doivent être sous la responsabilité d’un personnel qualifié. Lorsque vous confiez le stockage à un prestataire, documentez comment cette responsabilité est assurée : cahier des charges, procédures de réception et de blocage, accès aux données de lot.
+## Où et comment déclarer
+Depuis le 31 mars 2026, la déclaration d’activité figure parmi les démarches cosmétiques ouvertes sur TARKHISS. L’attestation de déclaration obtenue est ensuite une pièce de chaque dossier d’enregistrement et de chaque demande d’autorisation d’importation de matières premières.
+? Un distributeur qui achète à un importateur doit-il se déclarer ?
+= La circulaire vise la fabrication, l’importation et l’exportation. Un revendeur qui achète localement des produits enregistrés n’est pas cité, mais vérifiez votre situation si vous reconditionnez ou réétiquetez.
+? Une coopérative peut-elle déclarer une activité cosmétique ?
+= Oui, avec des pièces spécifiques : arrêté de création, statut, attestation de dépôt au tribunal et dernier procès-verbal d’assemblée générale.
+? Que se passe-t-il si je ne déclare pas une modification ?
+= La déclaration ne reflète plus la réalité de l’établissement, ce qui peut bloquer vos dépôts ultérieurs et vous mettre en défaut lors d’une inspection.
+
+@@ pieces-declaration-societe-cosmetique
+t: Déclaration d’une société cosmétique : la liste des pièces à fournir
+s: Pièces de la déclaration d’une société cosmétique
+d: Statuts, registre de commerce, ICE, CNSS, moyens, liste de produits : les pièces du dossier de déclaration, avec les cas des coopératives et du cannabis.
+c: cosmetiques
+k: pièces déclaration, société cosmétique, ICE, registre de commerce
+src: circcosm,anrac
+---
+> Le dossier de déclaration d’une société cosmétique comprend : statuts et extrait du registre de commerce en copies certifiées conformes, ICE, attestation CNSS le cas échéant, liste des moyens humains et matériels, liste des produits importés ou fabriqués, et déclaration sur l’honneur de déclarer tout changement. Les coopératives et les produits à base de cannabis ont des pièces en plus.
+## Les pièces pour une société
+|Pièce|Précision|
+|Statuts de la société|Copie certifiée conforme à l’original|
+|Extrait du registre de commerce|Copie certifiée conforme, de préférence récente|
+|Identifiant commun de l’entreprise (ICE)|—|
+|Attestation d’affiliation CNSS|Le cas échéant|
+|Liste des moyens humains et matériels|Effectif, qualifications, équipements|
+|Liste de tous les produits|Importés et/ou fabriqués|
+|Déclaration sur l’honneur|Engagement de redéclarer tout changement des rubriques I, II et VI|
+## Les pièces pour une coopérative
+- copie de l’arrêté de création ;
+- copie du statut juridique ;
+- attestation de dépôt du dossier au tribunal ;
+- copie du dernier PV d’assemblée générale indiquant le responsable légal ;
+- liste des moyens humains et matériels ;
+- liste des produits ;
+- déclaration sur l’honneur.
+Les coopératives productrices d’huile d’argan ou de savons traditionnels sont directement concernées dès qu’elles fabriquent ou exportent des cosmétiques. Voir [les cosmétiques naturels à l’export](@cosmetiques-naturels-argan-export).
+## Le cas des produits à base de cannabis
+Un établissement qui fabrique, importe ou exporte des cosmétiques à base d’extraits de cannabis joint l’autorisation délivrée par l’ANRAC pour l’activité concernée (fabrication, transformation, commercialisation…). Voir [cosmétiques au CBD](@cosmetiques-cannabis-cbd-anrac).
+## Comment remplir la liste des moyens
+La liste des moyens n’est pas une formalité : elle montre que l’établissement peut assumer ses obligations. Indiquez la personne responsable du contrôle qualité, celle chargée de la cosmétovigilance, les locaux de stockage (propres ou chez un prestataire, avec l’adresse), les équipements de contrôle et le système de traçabilité. Si le stock est externalisé, citez le prestataire et le contrat.
+## Les erreurs fréquentes
+- extrait de registre de commerce trop ancien ou non certifié ;
+- liste de produits incomplète par rapport aux enregistrements demandés ensuite ;
+- personne chargée de la cosmétovigilance non identifiée ;
+- adresse de stockage absente alors que la marchandise sera stockée ailleurs qu’au siège.
+? Les copies doivent-elles être certifiées ?
+= Oui pour les statuts et l’extrait du registre de commerce, selon la circulaire de 2023.
+? Faut-il lister les produits avant de les enregistrer ?
+= Oui, la déclaration comprend la liste de tous les produits importés et/ou fabriqués. Tenez-la à jour à mesure que la gamme évolue.
+? L’attestation CNSS est-elle obligatoire ?
+= La circulaire la demande « le cas échéant », c’est-à-dire lorsque la société emploie du personnel affilié.
+
+@@ enregistrement-produit-cosmetique-etapes
+t: Enregistrer un produit cosmétique au Maroc : les étapes
+s: Enregistrer un cosmétique au Maroc : les étapes
+d: Enregistrement par référence, dossier administratif et technique, quittance, certificat : le parcours d’enregistrement d’un cosmétique auprès de l’AMMPS.
+c: cosmetiques
+k: enregistrement cosmétique, certificat d’enregistrement, AMMPS, référence
+src: circcosm,tarkhiss
+---
+> L’enregistrement d’un cosmétique se fait référence par référence, par une société de droit marocain déjà déclarée. On dépose un dossier administratif et un dossier technique (ou une déclaration sur l’honneur ISO 22716 avec archivage), on paie la rémunération du service, et l’on obtient un certificat d’enregistrement valable cinq ans, préalable à la mise sur le marché.
+## 1. Découper la gamme en références
+La circulaire définit la référence comme un produit présenté sous un nom de marque, une désignation, une fonction et une contenance, et distingué par une nuance, un parfum ou tout autre élément. Un rouge à lèvres en douze teintes représente douze références. Un kit dont les composants ne peuvent être vendus séparément, comme un kit de teinture capillaire, peut être enregistré sous une seule référence.
+## 2. Regrouper par gamme
+La gamme regroupe des produits de même catégorie d’une même marque ou d’un même fabricant, selon la classification de l’annexe E (produits pour la peau, maquillage, capillaires, parfums, soins dentaires…). La fiche signalétique et le certificat peuvent couvrir plusieurs références d’une même gamme.
+## 3. Constituer le dossier administratif
+Lettre de demande, attestation de déclaration de la société, fiche signalétique, quittance, certificat de vente libre ou autorisation de mise en vente du pays d’origine, photo et maquette, notice, accusé de réception de la fiche de sécurité du Centre antipoison, attestation du fabricant, certificat BPF ISO 22716 ou équivalent, et selon les cas contrat de sous-traitance ou certificat OMPIC. Détail : [le dossier administratif](@dossier-administratif-cosmetique-pieces).
+## 4. Constituer le dossier technique
+Formule, spécifications, fiches de sécurité des matières premières, méthode de fabrication, stabilité, évaluation de la sécurité, preuves des allégations, bulletin d’analyse. À défaut de le déposer, une déclaration sur l’honneur légalisée atteste le développement selon ISO 22716 et l’archivage du dossier. Détail : [le dossier technique](@dossier-technique-cosmetique-contenu).
+## 5. Déposer et suivre
+Les démarches cosmétiques sont ouvertes sur TARKHISS depuis le 31 mars 2026. En cas de demande de complément, la circulaire accorde trois mois à compter du courrier ; au-delà, le dossier est archivé.
+## 6. Recevoir le certificat
+Le certificat d’enregistrement est valable cinq ans et renouvelable. Pendant l’instruction, la douane accepte aussi certains documents temporaires (attestation de dépôt, autorisation temporaire d’importation ou de commercialisation) : voir [l’autorisation temporaire de commercialisation](@autorisation-temporaire-commercialisation-cosmetique).
+|Après l’enregistrement|Obligation|
+|Changement majeur (formule, fabricant, emballage, mentions)|Mise à jour du certificat|
+|Changement mineur d’étiquetage|Lettre de notification|
+|Changement de titulaire|Autorisation de transfert|
+|Échéance|Renouvellement au moins 90 jours avant|
+? Un même certificat peut-il couvrir plusieurs produits ?
+= Oui, il peut couvrir une ou plusieurs références d’une même gamme ayant fait l’objet de la demande.
+? Peut-on enregistrer un produit sans dossier technique complet ?
+= Le dépôt du dossier technique peut être remplacé par une déclaration sur l’honneur légalisée attestant le respect de la norme ISO 22716 et l’archivage du dossier, que l’administration peut demander à tout moment.
+? Qui est titulaire du certificat ?
+= La société de droit marocain déclarée qui dépose la demande. Le fabricant étranger l’autorise par une attestation.
+
+@@ dossier-administratif-cosmetique-pieces
+t: Dossier administratif d’enregistrement d’un cosmétique : les pièces
+s: Dossier administratif cosmétique : la liste des pièces
+d: Lettre, fiche signalétique, CVL, maquette, fiche antipoison, attestation fabricant, ISO 22716, OMPIC : la liste commentée du dossier administratif.
+c: cosmetiques
+k: dossier administratif, cosmétique, fiche signalétique, CVL
+src: circcosm
+---
+> Le dossier administratif prouve qui demande, pour quel produit et avec quelles garanties du fabricant. La circulaire du 25 octobre 2023 en fixe la liste : lettre de demande, attestation de déclaration, fiche signalétique, quittance, CVL ou autorisation de mise en vente, photo et maquette, notice, accusé de réception de la fiche de sécurité du Centre antipoison, attestation du fabricant, certificat BPF, et pièces complémentaires selon l’origine du produit.
+## Les pièces communes
+|Pièce|À vérifier|
+|Lettre de demande signée par le représentant légal|Adressée selon le modèle en vigueur|
+|Copie de l’attestation de déclaration de la société|Déclaration à jour|
+|Fiche signalétique (annexe C)|Peut regrouper toutes les références d’une gamme|
+|Quittance de paiement|Rémunération du service rendu|
+|Photo couleur et maquette du modèle vente|D’une des références de la gamme|
+|Notice d’utilisation|Cohérente avec l’étiquette|
+|Accusé de réception de la fiche de sécurité|Déposée au Centre antipoison et de pharmacovigilance|
+|Attestation du fabricant|Autorise la société marocaine à commercialiser|
+|Certificat BPF ISO 22716 ou équivalent|En cours de validité|
+## Les pièces selon l’origine du produit
+- **Produit importé fini** : attestation d’autorisation de mise en vente dans le pays d’origine visée par l’autorité compétente, ou CVL. Voir [le certificat de vente libre](@certificat-vente-libre-cosmetique).
+- **Produit façonné à l’étranger sans CVL au pays d’origine** : copie du contrat de sous-traitance. Voir [le façonnage à l’étranger](@cosmetique-faconne-etranger-sous-traitance).
+- **Produit fabriqué localement, façonné à l’étranger ou importé en vrac** : certificat OMPIC du nom de marque. Voir [la marque OMPIC](@marque-ompic-produit-cosmetique).
+- **Vrac conditionné au Maroc** : autorisation d’exercice du fabricant dans son pays et contrat avec la société marocaine. Voir [le vrac conditionné au Maroc](@cosmetique-vrac-conditionne-maroc).
+- **Produits au cannabis** : autorisation ANRAC, fiches de la matière première, bulletins d’un laboratoire reconnu (CBD, THC), déclaration THC zéro et étude de stabilité.
+## La fiche signalétique, pièce centrale
+L’annexe C demande : type de demande (nouvel enregistrement, renouvellement quinquennal, mise à jour), identification de chaque référence (forme, présentation, conditionnement primaire, nature et catégorie), demandeur, commettant, sites de fabrication, de conditionnement et de contrôle, formule qualitative, propriétés, utilisations, effets indésirables, avertissements, précautions, conditions de stockage et durée de conservation, durée après ouverture, principaux pays de commercialisation. Les conditions de stockage déclarées ici doivent être celles appliquées dans votre entrepôt.
+## Les points de contrôle avant dépôt
+1. même dénomination sur toutes les pièces ;
+2. même fabricant et même adresse de site ;
+3. pièces étrangères visées et, si besoin, traduites ;
+4. signatures, dates et cachets du représentant légal.
+? La fiche signalétique doit-elle être faite par référence ?
+= Non, elle peut contenir toutes les références d’une même gamme objet de la demande.
+? Qu’est-ce que le commettant ?
+= C’est le donneur d’ordre pour le compte duquel le produit est fabriqué. La fiche signalétique demande son nom et son adresse.
+? Le CVL est-il toujours obligatoire ?
+= Pour un produit importé, il faut le CVL ou l’autorisation de mise en vente du pays d’origine. Pour un produit fabriqué au Maroc, le CVL est délivré après l’enregistrement.
+
+@@ dossier-technique-cosmetique-contenu
+t: Dossier technique d’un cosmétique : contenu et conservation 10 ans
+s: Dossier technique cosmétique : contenu et archivage
+d: Formule, spécifications, stabilité, évaluation de la sécurité, preuves d’efficacité : ce que contient le dossier technique et comment l’archiver 10 ans.
+c: cosmetiques
+k: dossier technique, cosmétique, stabilité, évaluation sécurité
+src: circcosm,ue1223
+---
+> Le dossier technique démontre que le produit est sûr et conforme : formule, spécifications des matières premières et du produit fini, fiches de sécurité, fabrication, contrôles, stabilité, emballages, évaluation de la sécurité, preuves des allégations et bulletin d’analyse. Il peut ne pas être déposé, contre une déclaration sur l’honneur légalisée, mais doit être conservé au moins 10 ans après la fabrication du dernier lot.
+## Les éléments exigés
+1. formule qualitative et quantitative ;
+2. spécifications physico-chimiques des matières premières et du produit fini, et microbiologiques si applicable ;
+3. fiches de données de sécurité des matières premières ;
+4. méthode de fabrication avec schéma et contrôles en cours ;
+5. déclaration de conformité aux bonnes pratiques de fabrication ;
+6. méthodes de contrôle du produit fini ;
+7. études et protocole de stabilité avec durée de validité ;
+8. description des emballages primaire et secondaire ;
+9. attestation d’évaluation de la sécurité pour la santé humaine, réalisée selon les bonnes pratiques de laboratoire ;
+10. preuves de l’effet revendiqué lorsque la nature de l’effet ou du produit le justifie ;
+11. bulletin d’analyse du fabricant : désignation, numéro de lot, mois et année de fabrication, résultats.
+## Déposer ou archiver ?
+|Option|Ce que vous fournissez|Ce que vous devez garder|
+|Dépôt du dossier technique|Les 11 éléments ci-dessus|Le dossier à jour|
+|Déclaration sur l’honneur légalisée|Engagement ISO 22716 et archivage|Le dossier complet, communicable à tout moment|
+L’option déclaration n’allège pas l’obligation : l’administration peut demander les éléments à tout moment. Si le dossier est chez le fabricant étranger, prévoyez contractuellement sa communication rapide.
+## Les points qui posent problème
+- **La stabilité** : elle justifie la durée de validité et la durée après ouverture. Un produit stable en Europe tempérée doit être compatible avec un stockage d’été au Maroc. Voir [la température de stockage](@temperature-stockage-cosmetiques-ete).
+- **Les allégations** : « hydrate 24 h », « anti-rides », « hypoallergénique » appellent des preuves. Voir [l’évaluation de la sécurité](@evaluation-securite-cosmetique).
+- **Les ingrédients réglementés** : la circulaire renvoie aux annexes du règlement européen 1223/2009. Voir [substances interdites et restreintes](@substances-interdites-cosmetiques-annexes).
+## Conserver 10 ans
+Le dossier est conservé au minimum 10 ans à compter de la fabrication du dernier lot. Organisez un archivage par référence et par version de formule, avec la date de début et de fin de chaque version : une mise à jour de formule crée une nouvelle version, et l’ancienne doit rester consultable tant que des lots circulent.
+? Faut-il traduire le dossier technique ?
+= La circulaire ne l’impose pas explicitement. Vérifiez les consignes en vigueur au moment du dépôt et privilégiez le français pour faciliter l’instruction.
+? Le bulletin d’analyse doit-il porter sur un lot précis ?
+= Oui, il comporte la désignation du produit, le numéro de lot, le mois et l’année de fabrication et les résultats des contrôles.
+? Combien de temps conserver le dossier technique ?
+= Au minimum 10 ans à compter de la date de fabrication du dernier lot du produit.
+
+@@ certificat-enregistrement-cosmetique-5-ans
+t: Certificat d’enregistrement cosmétique : validité de 5 ans et ce qu’il couvre
+s: Certificat d’enregistrement cosmétique : validité 5 ans
+d: Ce que couvre le certificat d’enregistrement d’un cosmétique, sa durée de validité, ses limites et les événements qui imposent une mise à jour.
+c: cosmetiques
+k: certificat d’enregistrement, cosmétique, validité 5 ans
+src: circcosm,douane
+---
+> Le certificat d’enregistrement est le document préalable à la mise sur le marché d’un cosmétique au Maroc. Il est délivré pour une ou plusieurs références d’une même gamme, au nom de la société marocaine titulaire, et reste valable cinq ans, renouvelable. Il est aussi le premier document accepté par la douane pour les cosmétiques.
+## Ce que couvre le certificat
+Le certificat couvre les références listées, telles qu’elles ont été décrites dans le dossier : nom commercial, composition, fabricant, commettant, emballages et mentions légales. Il ne couvre pas une nouvelle teinte, une nouvelle contenance ou une nouvelle formule, même si le nom de la gamme est identique.
+## Ce qu’il ne couvre pas
+|Situation|Couvert ?|
+|Même produit, nouvelle contenance|Non, nouvelle référence|
+|Même produit, nouveau fabricant|Non, mise à jour (variation majeure)|
+|Changement de couleur du carton sans changement de mentions|Lettre de notification (modification mineure)|
+|Produit importé par une autre société|Non, sauf transfert de titularité|
+## Une validité de cinq ans
+L’article 4 de la circulaire fixe la validité à cinq ans. Une mise à jour ou un transfert ne relance pas le compteur : le certificat mis à jour reste valable pour la durée restante. Le renouvellement se dépose au moins 90 jours avant l’échéance ; voir [renouveler à temps](@renouvellement-certificat-cosmetique-90-jours).
+## Suspension et retrait
+Le certificat peut être retiré à la demande du titulaire ou si le produit présente un défaut de qualité, de sécurité ou d’efficacité. Le ministre peut aussi suspendre provisoirement ou retirer le certificat ; le titulaire dispose de 60 jours pour régulariser sa situation, faute de quoi le retrait prend effet de plein droit.
+## Comment l’exploiter au quotidien
+1. Gardez une copie numérique accessible au transitaire, à l’entrepôt et aux distributeurs.
+2. Paramétrez dans votre système la date d’expiration par référence, avec une alerte à J-120.
+3. Comparez chaque facture fournisseur à la liste des références couvertes avant l’expédition.
+4. Associez chaque lot reçu au certificat en vigueur à la date de dédouanement.
+? Le certificat est-il délivré par référence ou par gamme ?
+= Il est délivré pour une ou plusieurs références d’une même gamme ayant fait l’objet de la demande.
+? Une mise à jour prolonge-t-elle la validité ?
+= Non. Après mise à jour ou transfert, le certificat reste valable pour la durée restante de l’enregistrement en cours.
+? Que faire si le certificat est suspendu ?
+= Régulariser selon les observations de l’administration dans les 60 jours ; sinon, le retrait prend effet de plein droit.
+
+@@ renouvellement-certificat-cosmetique-90-jours
+t: Renouveler un certificat cosmétique : la règle des 90 jours
+s: Renouvellement cosmétique : déposer 90 jours avant
+d: Délai, pièces et déclaration de non-modification : comment renouveler le certificat d’enregistrement d’un cosmétique sans rupture d’importation.
+c: cosmetiques
+k: renouvellement, certificat cosmétique, 90 jours, AMMPS
+src: circcosm,douane,tarkhiss
+---
+> La demande de renouvellement d’un certificat d’enregistrement cosmétique doit être déposée au moins 90 jours avant son expiration. Le dossier reprend les pièces administratives de l’enregistrement, plus une déclaration sur l’honneur signée et cachetée attestant que le produit n’a subi aucune modification depuis le dernier enregistrement.
+## Le délai
+L’article 8 de la circulaire du 25 octobre 2023 impose un dépôt au moins 90 jours avant la date d’expiration. Ce délai protège l’importateur : il laisse le temps de l’instruction avant que le certificat ne soit plus valable en douane. Rappel : la tolérance douanière accordée aux documents expirés a pris fin au 31 décembre 2023.
+## Le dossier
+- les pièces du dossier administratif prévues pour l’enregistrement (paragraphe « a » de l’article 3) ;
+- une déclaration sur l’honneur du représentant légal attestant l’absence de modification ;
+- la quittance de paiement ;
+- la fiche signalétique cochée « renouvellement quinquennal ».
+Le renouvellement figure parmi les démarches cosmétiques dématérialisées sur TARKHISS.
+## Et si le produit a changé ?
+Si la formule, le fabricant, l’emballage ou les mentions ont changé, la déclaration de non-modification est impossible. Il faut d’abord traiter la variation par une [mise à jour du certificat](@mise-a-jour-certificat-cosmetique-variation), ou enregistrer une nouvelle référence. Ne laissez pas un renouvellement masquer un changement : l’écart serait visible au premier contrôle d’étiquette.
+## Organiser le calendrier
+|Échéance|Action|
+|J-180|Vérifier avec le fabricant que rien n’a changé ; demander les pièces à jour (CVL, ISO 22716)|
+|J-120|Préparer le dossier|
+|J-90 au plus tard|Déposer|
+|Après dépôt|Conserver la preuve de dépôt ; vérifier son utilisation possible en douane|
+## Pourquoi les retards coûtent cher
+Un certificat expiré bloque le dédouanement des lots suivants, même si le produit est vendu depuis cinq ans. Un conteneur immobilisé génère des frais de magasinage et peut provoquer une rupture chez les distributeurs. Prévoyez aussi votre stock tampon en entrepôt autour de la date d’échéance.
+? Que se passe-t-il si je dépose moins de 90 jours avant ?
+= Vous ne respectez pas le délai de la circulaire et risquez une période sans document valable pour importer. Déposez sans attendre et anticipez vos expéditions.
+? Le renouvellement exige-t-il un nouveau dossier technique ?
+= La circulaire renvoie au dossier administratif, complété par la déclaration de non-modification. Le dossier technique doit cependant rester disponible et à jour.
+? Le certificat renouvelé est-il de nouveau valable cinq ans ?
+= Le renouvellement est prévu pour une nouvelle période quinquennale ; la fiche signalétique parle d’ailleurs de « renouvellement quinquennal ».
+
+@@ mise-a-jour-certificat-cosmetique-variation
+t: Variation majeure d’un cosmétique : mettre à jour son certificat
+s: Variation majeure cosmétique : mise à jour du certificat
+d: Changement de nom, de formule, de fabricant ou d’emballage : quand une modification impose la mise à jour du certificat cosmétique et quel dossier déposer.
+c: cosmetiques
+k: variation majeure, mise à jour certificat, cosmétique
+src: circcosm
+---
+> Toute variation majeure d’un cosmétique déjà enregistré impose la mise à jour de son certificat : changement du nom commercial, de la composition, du commettant, du fabricant, de l’emballage primaire ou secondaire, ou des mentions légales. Une modification mineure de l’étiquetage ou de l’emballage se traite par simple lettre de notification.
+## Majeure ou mineure ?
+|Modification|Qualification selon la circulaire|
+|Nouveau nom commercial|Majeure|
+|Formule modifiée (même un parfum)|Majeure|
+|Nouveau fabricant ou nouveau commettant|Majeure|
+|Nouveau flacon, nouveau tube|Majeure (emballage primaire)|
+|Nouveau carton|Majeure (emballage secondaire)|
+|Mentions légales modifiées|Majeure|
+|Ajustement graphique sans incidence sur les mentions|Mineure : lettre de notification|
+La frontière entre « emballage » et « graphisme » peut être fine. En cas de doute, traitez la modification comme majeure ou interrogez l’AMMPS.
+## Le dossier de mise à jour
+- fiche signalétique datée, signée et cachetée ;
+- copie du certificat d’enregistrement ;
+- photo couleur et maquette d’une référence avant et après modification ;
+- CVL ou autorisation de mise en vente au pays d’origine pour les produits importés ;
+- accusé de réception de la notification des modifications de formule auprès du Centre antipoison ;
+- quittance de paiement.
+## La validité ne repart pas à zéro
+Le certificat mis à jour reste valable pour la durée restante de l’enregistrement. Une mise à jour à quelques mois de l’échéance peut donc être combinée avec la préparation du renouvellement.
+## Le piège des stocks mélangés
+Pendant la transition, l’ancienne et la nouvelle version coexistent : en entrepôt, chez les distributeurs, en magasin. Pour éviter les erreurs :
+1. créez une référence article distincte par version dans le WMS ;
+2. notez la date de bascule et les numéros de lot de chaque version ;
+3. écoulez l’ancienne version selon ce que permet votre certificat ;
+4. ne mélangez pas les versions dans un même colis.
+Voir [traçabilité par lot](@tracabilite-lots-fefo-cosmetiques).
+? Changer de fournisseur de flacons est-il une variation majeure ?
+= Si l’emballage primaire change, oui. Si le flacon est strictement identique, documentez-le auprès du fabricant et vérifiez avec l’AMMPS.
+? Une nouvelle traduction de l’étiquette est-elle une variation ?
+= Une modification des mentions légales est majeure ; une correction purement mineure de l’étiquetage relève de la lettre de notification.
+? Le Centre antipoison doit-il être informé ?
+= Oui pour les modifications de la formule qualitative et quantitative : l’accusé de réception fait partie du dossier.
+
+@@ transfert-titularite-certificat-cosmetique
+t: Changer d’importateur : le transfert de titularité d’un certificat cosmétique
+s: Transfert de titularité d’un certificat cosmétique
+d: Changement de distributeur exclusif, cession de marque : comment transférer un certificat d’enregistrement cosmétique d’une société à une autre.
+c: cosmetiques
+k: transfert titularité, changement importateur, certificat cosmétique
+src: circcosm
+---
+> Le certificat d’enregistrement d’un cosmétique appartient à une société marocaine. Pour qu’une autre société importe le même produit sous ce certificat, il faut une autorisation de transfert délivrée par l’autorité sanitaire, avec l’accord écrit du fabricant et de l’ancien titulaire.
+## Quand le transfert est nécessaire
+- la marque change de distributeur exclusif au Maroc ;
+- une filiale locale reprend l’importation assurée par un distributeur ;
+- une société est restructurée et l’activité passe à une nouvelle entité.
+## Le dossier
+|Pièce|Rôle|
+|Quittance de paiement|Rémunération du service|
+|Copie du certificat en cours de validité|Identifier l’enregistrement|
+|Déclaration du fabricant (ou mandataire) donnant son accord|Accord de la marque|
+|Déclaration du titulaire actuel donnant son accord|Accord du cédant|
+|Déclaration sur l’honneur du fabricant : aucune modification|Garantir l’identité du produit|
+|Liste des produits transférés|Périmètre exact|
+|Autorisation ANRAC du bénéficiaire|Uniquement pour les produits au cannabis|
+Le nouveau titulaire doit lui-même être un établissement déclaré.
+## Ce que le transfert ne change pas
+Le certificat transféré reste valable pour la durée restante de l’enregistrement en cours. Si le produit a changé, le transfert doit être combiné à une mise à jour.
+## Négocier le transfert en amont
+L’accord de l’ancien titulaire est une pièce du dossier. Prévoyez-le dans vos contrats de distribution : clause de coopération en fin de contrat, délai de remise de l’accord, sort du stock restant. Sans cette clause, un ancien distributeur peut retarder la reprise des importations.
+## Le stock en transition
+Le stock détenu par l’ancien titulaire reste sous sa responsabilité. Organisez un inventaire contradictoire par lot à la date de transfert, et décidez qui assure la cosmétovigilance et les rappels pour les lots déjà mis sur le marché. Un entrepôt tiers peut faciliter cette bascule en séparant physiquement les stocks des deux sociétés.
+? Le fabricant peut-il transférer seul le certificat ?
+= Non, la demande comprend à la fois l’accord du fabricant et celui du titulaire actuel.
+? Le transfert relance-t-il la validité de cinq ans ?
+= Non, le certificat reste valable pour la durée restante de l’enregistrement en cours.
+? Le nouvel importateur doit-il être déclaré ?
+= Oui, seul un établissement déclaré peut être titulaire d’un enregistrement.

@@ -1,0 +1,366 @@
+@@ importer-medicaments-maroc-qui-peut
+t: Qui peut importer des médicaments au Maroc ?
+s: Qui peut importer des médicaments au Maroc ?
+d: Établissement pharmaceutique, pharmacien responsable, AMM : pourquoi l’importation de médicaments est réservée et ce qu’un logisticien peut faire.
+c: medicaments
+k: importer médicaments Maroc, établissement pharmaceutique, AMM, loi 17-04
+src: loi1704,douane,reforme
+---
+> Au Maroc, l’importation de médicaments à usage humain est réservée aux établissements pharmaceutiques autorisés au titre de la loi n° 17-04 portant code du médicament et de la pharmacie. Chaque médicament doit disposer d’une autorisation de mise sur le marché (AMM) ou d’une autorisation spécifique d’importation. Une société commerciale ordinaire ou un prestataire logistique ne peut pas importer de médicaments en son nom.
+## Le cadre
+La loi n° 17-04, promulguée par le dahir n° 1-06-151 du 22 novembre 2006, organise la fabrication, l’importation, l’exportation et la distribution des médicaments, sous la responsabilité de pharmaciens. L’AMM des médicaments humains est régie par le décret n° 2-14-841. Un projet de loi n° 27.26 modifiant la loi 17-04 a été adopté en commission le 1er juin 2026.
+## Les documents acceptés en douane
+|Document|Cas|
+|AMM d’un médicament à l’importation|Cas général|
+|Attestation de dépôt de réactualisation d’AMM|AMM en cours de mise à jour|
+|Autorisation spécifique|Médicament non commercialisé au Maroc, essais cliniques, en cours d’enregistrement|
+|Autorisation provisoire|Médicament destiné à la fabrication locale|
+|Autorisation d’importation des matières premières ou articles de conditionnement|Fabricants|
+|Facture visée|Matières premières, articles de conditionnement, substances de référence|
+|Visa sanitaire|Selon les cas|
+|Autorisation d’importation de dons|Dons|
+## Ce que peut faire une entreprise non pharmaceutique
+- représenter commercialement un laboratoire étranger, sans importer ni stocker ;
+- fournir des services logistiques dans le cadre fixé par les établissements pharmaceutiques, si l’activité est compatible avec les textes et les bonnes pratiques ;
+- importer d’autres produits de santé (cosmétiques, dispositifs médicaux) relevant d’autres régimes.
+## La position de Tecxodus
+Tecxodus est un prestataire logistique, pas un établissement pharmaceutique : nous ne stockons pas de médicaments sous notre propre responsabilité. Pour des cosmétiques, des dispositifs médicaux enregistrés ou des compléments, nous assurons réception, stockage par lot et préparation.
+? Une société de négoce peut-elle importer des médicaments ?
+= Non, l’importation de médicaments est réservée aux établissements pharmaceutiques autorisés.
+? Un médicament vendu en Europe peut-il être importé sans AMM marocaine ?
+= Seulement avec une autorisation spécifique dans les cas prévus (médicament non commercialisé au Maroc, essais cliniques, en cours d’enregistrement).
+? La loi 17-04 change-t-elle ?
+= Un projet de loi n° 27.26 la modifiant a été adopté en commission le 1er juin 2026 ; suivez sa publication.
+
+@@ amm-importation-medicament-maroc
+t: AMM d’un médicament importé au Maroc : principes et documents
+s: AMM d’un médicament importé au Maroc
+d: L’autorisation de mise sur le marché d’un médicament importé : qui la demande, quels textes s’appliquent, et comment la réactualisation est gérée en douane.
+c: medicaments
+k: AMM, autorisation de mise sur le marché, médicament importé, décret 2-14-841
+src: loi1704,douane,reforme
+---
+> L’autorisation de mise sur le marché (AMM) est le document qui permet de commercialiser un médicament au Maroc. Pour un médicament importé, elle est demandée par un établissement pharmaceutique et instruite par l’autorité sanitaire selon la loi n° 17-04 et le décret n° 2-14-841. En douane, la circulaire n° 6546/311 accepte l’AMM d’un médicament à l’importation et l’attestation de dépôt d’une demande de réactualisation.
+## Les principes
+- une AMM par médicament (forme, dosage, présentation) ;
+- un titulaire marocain, établissement pharmaceutique ;
+- une évaluation de la qualité, de la sécurité et de l’efficacité ;
+- une protection des données cliniques de cinq ans pour une nouvelle entité chimique, à compter de la première AMM au Maroc.
+## La réactualisation
+Lorsque l’AMM doit être mise à jour, l’attestation de dépôt de la demande de réactualisation est acceptée par la douane, ce qui évite d’interrompre les approvisionnements.
+## La réforme en cours
+La presse rapporte que la réforme de la loi 17-04 (projet n° 27.26) et du décret 2-14-841 vise notamment à réduire les délais d’AMM, à créer une AMM dédiée à l’exportation et à préciser le rôle de l’AMMPS. Les entreprises doivent suivre la publication des textes.
+## Le lien avec la logistique
+Le circuit du médicament exige des bonnes pratiques de distribution : température, sécurité, traçabilité des lots, gestion des retours et rappels, sous la responsabilité d’un pharmacien. La libération des lots fait aussi l’objet d’un certificat de libération du lot régi par le décret n° 2-24-729.
+? Combien de temps protège-t-on les données cliniques ?
+= Cinq ans à compter de la première AMM au Maroc pour un médicament contenant une nouvelle entité chimique.
+? L’attestation de réactualisation suffit-elle en douane ?
+= Elle figure dans la liste des documents acceptés pour les médicaments importés.
+? Qui peut être titulaire d’une AMM ?
+= Un établissement pharmaceutique marocain autorisé.
+
+@@ autorisation-specifique-importation-medicament
+t: Autorisation spécifique d’importation d’un médicament : les trois cas
+s: Autorisation spécifique d’import de médicament
+d: Médicament non commercialisé au Maroc, essais cliniques, médicament en cours d’enregistrement : les autorisations spécifiques acceptées par la douane.
+c: medicaments
+k: autorisation spécifique, médicament non commercialisé, essais cliniques
+src: douane,loi1704
+---
+> En dehors de l’AMM, la douane accepte trois autorisations spécifiques d’importation de médicaments : pour un médicament non commercialisé au Maroc, pour des essais cliniques et pour un médicament en cours d’enregistrement. Elles répondent à des besoins précis et sont délivrées à des opérateurs habilités.
+## Les trois autorisations
+|Autorisation|Situation typique|
+|Médicament non commercialisé au Maroc|Traitement indisponible localement, besoin d’un établissement de soins|
+|Essais cliniques|Médicaments expérimentaux d’une étude autorisée|
+|Médicament en cours d’enregistrement|Approvisionnement pendant l’instruction de l’AMM|
+## L’autorisation provisoire pour la fabrication locale
+La liste douanière prévoit aussi une autorisation provisoire d’importation d’un médicament à la fabrication locale, utilisée notamment pendant les transferts de production.
+## Les exigences logistiques
+- respect strict de la chaîne du froid pour les produits concernés ;
+- quantités limitées à l’autorisation ;
+- traçabilité par lot jusqu’au destinataire ;
+- pour les essais cliniques, étiquetage et gestion spécifiques (retours, destruction).
+## Un cadre réservé
+Ces autorisations concernent les établissements pharmaceutiques et les structures habilitées (promoteurs d’essais, établissements de soins). Elles ne sont pas un moyen d’importer des médicaments pour la revente par un circuit non pharmaceutique.
+? Un patient peut-il importer un médicament non commercialisé ?
+= L’importation passe par une autorisation spécifique délivrée dans un cadre encadré ; renseignez-vous auprès de l’AMMPS et de votre médecin.
+? Les médicaments d’essais cliniques ont-ils un document propre ?
+= Oui, une autorisation spécifique pour l’importation d’un médicament destiné aux essais cliniques.
+? L’autorisation pour médicament en cours d’enregistrement est-elle durable ?
+= Elle accompagne l’instruction de l’AMM et porte sur des quantités et une durée limitées.
+
+@@ matieres-premieres-pharmaceutiques-import
+t: Matières premières et articles de conditionnement pharmaceutiques : importer
+s: Matières premières pharmaceutiques : importer au Maroc
+d: Principes actifs, excipients, articles de conditionnement, substances de référence : autorisation d’importation et facture visée pour les fabricants.
+c: medicaments
+k: matières premières pharmaceutiques, principe actif, facture visée, import
+src: douane,loi1704
+---
+> Les fabricants de médicaments importent des principes actifs, des excipients, des articles de conditionnement et des substances de référence. La douane accepte pour ces flux l’autorisation d’importation des matières premières ou articles de conditionnement, ainsi que la facture visée d’une matière première, d’un article de conditionnement ou d’une substance de référence.
+## Deux documents
+|Document|Usage|
+|Autorisation d’importation des matières premières ou articles de conditionnement|Flux réguliers liés à la fabrication|
+|Facture visée|Opération ponctuelle, substance de référence|
+## Les exigences
+- fournisseurs qualifiés et certificats d’analyse par lot ;
+- conformité aux spécifications du dossier d’AMM ;
+- quarantaine jusqu’à la libération par le contrôle qualité du fabricant ;
+- conditions de stockage selon la fiche technique (température, humidité, lumière).
+## Les articles de conditionnement
+Flacons, blisters, notices et étuis imprimés sont des éléments critiques : une erreur d’impression peut entraîner un rappel. Leur réception doit vérifier la version, le texte et le code.
+## Le rôle d’un entrepôt tiers
+Un entrepôt logistique peut stocker des articles de conditionnement non imprimés ou des emballages extérieurs pour un fabricant, selon le cahier des charges et les exigences de bonnes pratiques. Les principes actifs et matières sensibles restent généralement dans le circuit pharmaceutique du fabricant.
+? Un fabricant de cosmétiques utilise-t-il la même autorisation ?
+= Non, les matières premières cosmétiques ont leur propre autorisation d’importation, valable 12 mois.
+? Qu’est-ce qu’une substance de référence ?
+= Un étalon utilisé pour les contrôles analytiques ; il peut être importé sous facture visée.
+? Les articles de conditionnement sont-ils contrôlés ?
+= Oui, leur importation fait partie des documents prévus pour les médicaments.
+
+@@ medicaments-veterinaires-import-onssa
+t: Médicaments vétérinaires : un circuit ONSSA, pas AMMPS
+s: Médicaments vétérinaires au Maroc : circuit ONSSA
+d: Médicaments et intrants vétérinaires relèvent de l’ONSSA. Ce que prévoit la liste douanière et pourquoi ne pas les confondre avec les produits humains.
+c: medicaments
+k: médicaments vétérinaires, ONSSA, AMM vétérinaire, importation
+src: onssa,douane
+---
+> Au Maroc, les médicaments et intrants vétérinaires relèvent de l’ONSSA, qui en assure l’autorisation et le contrôle. La circulaire douanière n° 6546/311 mentionne l’AMM d’un médicament vétérinaire à l’importation et l’autorisation d’importation des matières premières vétérinaires parmi les documents acceptés.
+## Ne pas confondre
+|Produit|Autorité|
+|Médicament humain|AMMPS (loi 17-04)|
+|Médicament vétérinaire|ONSSA|
+|Aliment pour animaux|ONSSA|
+|Produit d’hygiène pour animaux (shampooing pour chien)|Statut à vérifier, pas un cosmétique humain|
+## Les documents à l’import
+- AMM vétérinaire à l’importation ;
+- autorisation d’importation des matières premières.
+## La logistique
+Les médicaments vétérinaires suivent des règles proches de celles des médicaments humains : établissement autorisé, conditions de conservation, traçabilité des lots, séparation des produits soumis à prescription. Les vaccins vétérinaires exigent la chaîne du froid.
+## Le piège des produits pour animaux de compagnie
+Un shampooing ou un spray pour animaux n’est pas un cosmétique au sens de la circulaire, qui vise le corps humain. S’il revendique un effet antiparasitaire, il peut relever du médicament vétérinaire ou d’un autre régime. Vérifiez avant d’importer.
+? Qui délivre l’AMM d’un médicament vétérinaire ?
+= L’ONSSA, compétent pour les médicaments et intrants vétérinaires.
+? Un shampooing pour chien est-il un cosmétique ?
+= Non, la définition du cosmétique vise le corps humain ; vérifiez son statut auprès de l’ONSSA.
+? La douane accepte-t-elle l’AMM vétérinaire ?
+= Oui, elle figure dans la liste de la circulaire n° 6546/311.
+
+@@ dons-produits-sante-importation
+t: Importer des produits de santé en don : médicaments, réactifs, dispositifs
+s: Dons de produits de santé : importer au Maroc
+d: Associations, hôpitaux, ONG : les autorisations prévues pour les dons de médicaments et de réactifs, et les précautions pour les dons de dispositifs médicaux.
+c: medicaments
+k: dons, médicaments, réactifs, importation, associations
+src: douane
+---
+> Un don de produits de santé n’échappe pas au contrôle sanitaire. La douane accepte une autorisation d’importation de médicaments objet d’un don et, pour les réactifs de diagnostic in vitro, une attestation d’importation des dons octroyée pour le compte des établissements de santé publics. Pour les dispositifs médicaux, le don doit respecter les règles d’enregistrement ou d’exemption.
+## Les documents prévus
+|Produit|Document|
+|Médicaments|Autorisation d’importation de médicaments objet d’un don|
+|Réactifs DIV|Attestation d’importation des dons pour les établissements publics de santé|
+|Dispositifs médicaux|Règles générales : enregistrement, autorisation exceptionnelle selon les cas|
+## Les bonnes pratiques d’un don
+1. partir d’un besoin exprimé par l’établissement bénéficiaire ;
+2. vérifier la durée de vie restante, suffisante pour l’usage ;
+3. fournir des notices dans une langue compréhensible ;
+4. éviter les produits inconnus des équipes locales ;
+5. organiser le transport et le stockage dans les conditions requises.
+## Les dispositifs usagés en don
+Un équipement d’occasion offert reste un dispositif usagé : il doit respecter le cadre fixé pour les dispositifs usagés ou remis à neuf. Un don non utilisable crée une charge pour l’établissement.
+## La logistique
+Les dons arrivent souvent groupés et hétérogènes. Un tri à la réception (par catégorie, date, état), un inventaire précis et une livraison planifiée aux bénéficiaires évitent les pertes.
+? Une association peut-elle importer des médicaments en don ?
+= Le don doit être couvert par une autorisation d’importation de médicaments objet d’un don ; renseignez-vous auprès de l’AMMPS sur les conditions.
+? Les réactifs offerts à un hôpital public ont-ils un document spécifique ?
+= Oui, une attestation d’importation des dons octroyée pour le compte des établissements de santé publics.
+? Peut-on donner des dispositifs médicaux d’occasion ?
+= Oui dans le cadre réglementaire des dispositifs usagés ; vérifiez les conditions avant l’expédition.
+
+@@ reforme-code-medicament-projet-27-26
+t: Réforme du code du médicament (projet de loi 27.26) : ce qui se prépare
+s: Réforme loi 17-04 : projet de loi 27.26
+d: AMM export, délais, rôle de l’AMMPS, décrets de mars 2026 : les grandes lignes de la réforme du code du médicament et de la pharmacie au Maroc.
+c: medicaments
+k: réforme loi 17-04, projet de loi 27.26, AMM export, AMMPS
+src: reforme,tarkhiss,loi1704
+---
+> Le projet de loi n° 27.26 modifiant et complétant la loi n° 17-04 a été adopté en commission parlementaire le 1er juin 2026. Selon la presse, il prévoit notamment une AMM dédiée à l’exportation et précise le rôle de l’AMMPS dans le contrôle. Il ouvre aussi la voie à une révision du décret n° 2-14-841 sur les AMM. En mars 2026, le gouvernement avait adopté trois décrets pour moderniser le cadre pharmaceutique.
+## Les grandes lignes rapportées
+|Axe|Objectif|
+|AMM export|Faciliter l’exportation de médicaments fabriqués au Maroc|
+|Délais d’AMM|Réduire les délais, un enjeu pour l’accès aux médicaments et aux génériques|
+|Rôle de l’AMMPS|Transférer et clarifier le contrôle au niveau de l’agence|
+|Standards|Aligner le cadre sur les standards de l’OMS|
+## Le calendrier
+Adoption en commission le 1er juin 2026, puis poursuite de la procédure parlementaire et publication. Les textes d’application suivront. Tant que les nouveaux textes ne sont pas publiés, les règles actuelles s’appliquent.
+## Ce que les entreprises doivent surveiller
+1. la publication au Bulletin officiel ;
+2. les nouveaux formulaires et circuits sur les plateformes de l’AMMPS ;
+3. les dispositions transitoires pour les dossiers en cours ;
+4. l’extension de TARKHISS aux médicaments.
+## Et pour les autres produits de santé ?
+La réforme vise le médicament. Les cosmétiques restent régis par la circulaire de 2023 et les dispositifs médicaux par la loi 84-12, même si la modernisation numérique concerne l’ensemble.
+? La réforme est-elle en vigueur ?
+= Le projet a été adopté en commission le 1er juin 2026 ; il entrera en vigueur après adoption définitive et publication.
+? Qu’est-ce que l’AMM export ?
+= Une autorisation dédiée aux médicaments destinés à l’exportation, prévue par le projet selon la presse.
+? Les cosmétiques sont-ils concernés ?
+= Non directement ; ils restent régis par la circulaire du 25 octobre 2023.
+
+@@ visa-sanitaire-facture-visee-medicament
+t: Visa sanitaire et facture visée : deux documents du circuit du médicament
+s: Visa sanitaire et facture visée (médicaments)
+d: La douane accepte le visa sanitaire et la facture visée pour certains flux pharmaceutiques. À quoi correspondent-ils et quand sont-ils utilisés ?
+c: medicaments
+k: visa sanitaire, facture visée, médicament, douane
+src: douane
+---
+> Dans la liste des documents acceptés pour les médicaments humains, la circulaire douanière n° 6546/311 cite le visa sanitaire et la facture visée d’une matière première, d’un article de conditionnement ou d’une substance de référence. Ce sont des documents liés à une opération, délivrés par l’autorité sanitaire, qui complètent l’AMM et les autorisations d’importation.
+## Les deux documents
+|Document|Objet|
+|Visa sanitaire|Visa de l’autorité sanitaire sur une opération d’importation, selon les cas prévus|
+|Facture visée|Facture d’une matière première, d’un article de conditionnement ou d’une substance de référence visée pour le dédouanement|
+## Quand ils servent
+Ils interviennent dans des situations ponctuelles ou pour des flux ne relevant pas directement d’une AMM : échantillons de matière, étalons de laboratoire, articles de conditionnement. Les conditions de délivrance sont fixées par l’AMMPS.
+## Bien préparer l’opération
+1. facture précise (désignation, quantités, fournisseur) ;
+2. certificat d’analyse ou fiche technique ;
+3. justification de l’usage ;
+4. statut pharmaceutique de l’importateur.
+## Une logique commune aux produits de santé
+On retrouve le visa de facture pour les dispositifs médicaux, les réactifs et les produits non soumis : un document ponctuel pour une facture donnée, distinct des autorisations durables.
+? Le visa sanitaire remplace-t-il l’AMM ?
+= Non, il complète le dispositif pour certaines opérations ; la commercialisation d’un médicament nécessite une AMM ou une autorisation spécifique.
+? Qui peut obtenir une facture visée ?
+= Un opérateur habilité, en pratique un établissement pharmaceutique pour les matières premières et articles de conditionnement.
+? La facture visée vaut-elle pour plusieurs envois ?
+= Elle porte sur une facture ; chaque opération appelle en principe son propre visa.
+
+@@ articles-puericulture-homologation
+t: Articles de puériculture : l’attestation d’homologation à l’import
+s: Articles de puériculture : homologation et import
+d: Pour certains articles de puériculture, la douane exige une attestation d’homologation ; les échantillons destinés à l’enregistrement passent par un visa de facture.
+c: autres
+k: puériculture, homologation, biberon, importation
+src: douane
+---
+> La circulaire douanière n° 6546/311 prévoit une famille « articles de puériculture » parmi les produits de santé : leur importation se fait sur présentation d’une attestation d’homologation, et les échantillons destinés à l’enregistrement passent par un visa de facture. Il s’agit typiquement des articles en contact avec la bouche ou l’alimentation du nourrisson.
+## Quels articles ?
+La liste exacte des articles soumis est fixée par l’autorité sanitaire. Les opérateurs y rattachent habituellement les tétines, sucettes, biberons et articles similaires destinés aux nourrissons. Vérifiez la liste en vigueur auprès de l’AMMPS pour votre produit : poussettes ou jouets relèvent d’autres réglementations de sécurité.
+## Les documents
+|Étape|Document|
+|Échantillons pour l’enregistrement|Visa de facture|
+|Importation commerciale|Attestation d’homologation|
+## Préparer l’homologation
+- fiche technique et matériaux (plastiques, silicone, caoutchouc) ;
+- rapports d’essais (migration, résistance, absence de substances interdites) ;
+- étiquetage et notice d’utilisation ;
+- échantillons importés sous visa de facture.
+## Logistique
+Produits légers et variés : codification par modèle et taille, contrôle de l’intégrité des emballages, stockage propre et à l’abri de la poussière. Voir [biberons et tétines](@biberons-tetines-import-maroc).
+? Tous les articles de puériculture sont-ils concernés ?
+= Non, seuls ceux soumis à homologation selon la liste de l’autorité sanitaire ; vérifiez votre produit.
+? Comment importer des échantillons pour l’homologation ?
+= Sous visa de facture, document prévu par la circulaire pour les échantillons destinés à l’enregistrement.
+? L’homologation remplace-t-elle les autres contrôles ?
+= Non, d’autres règles de sécurité des produits peuvent s’appliquer selon l’article.
+
+@@ biberons-tetines-import-maroc
+t: Biberons, tétines et sucettes : réussir l’import au Maroc
+s: Biberons et tétines : importer au Maroc
+d: Matériaux, essais, homologation, étiquetage et stockage : la checklist pour importer biberons, tétines et sucettes au Maroc.
+c: autres
+k: biberon, tétine, sucette, homologation
+src: douane
+---
+> Biberons, tétines et sucettes sont des articles sensibles, en contact direct avec la bouche des nourrissons. Les opérateurs les traitent comme des articles de puériculture soumis à homologation, avec une attestation exigée à l’importation et un visa de facture pour les échantillons. La préparation du dossier repose sur la preuve de la sécurité des matériaux.
+## La checklist produit
+1. **matériaux identifiés** : silicone, latex, polypropylène, verre ;
+2. **essais** : migration de substances, résistance mécanique, absence de substances interdites dans les plastiques ;
+3. **notice** : usage, nettoyage, stérilisation, remplacement, en arabe et/ou en français ;
+4. **marquage** : âge, taille de tétine, lot ;
+5. **cohérence** entre les modèles importés et ceux homologués.
+## Le dossier et les échantillons
+Importer les échantillons sous visa de facture, faire réaliser ou fournir les essais, déposer la demande d’homologation, puis importer commercialement sur présentation de l’attestation.
+## Le stockage
+|Exigence|Pourquoi|
+|Propreté et protection contre la poussière|Produits destinés à la bouche|
+|Intégrité des emballages|Hygiène|
+|Codification par modèle et taille|Éviter les erreurs de préparation|
+|Traçabilité par lot|Rappel possible|
+## Le canal de vente
+Pharmacies, parapharmacies, grande distribution, e-commerce : chaque canal demande un étiquetage complet et une traçabilité. Les retours e-commerce de produits pour bébés ne doivent pas être remis en vente sans contrôle d’intégrité.
+? Une sucette en silicone doit-elle être homologuée ?
+= Les sucettes sont couramment traitées comme des articles de puériculture soumis à homologation ; vérifiez la liste de l’AMMPS.
+? Peut-on réutiliser un essai européen ?
+= Un rapport d’essai d’un laboratoire reconnu est utile au dossier ; faites confirmer son acceptation.
+? Les biberons en verre sont-ils concernés ?
+= Vérifiez la liste des articles soumis ; la matière ne change pas à elle seule le statut.
+
+@@ vendre-produits-sante-ecommerce-maroc
+t: Vendre des produits de santé et cosmétiques en ligne au Maroc
+s: Produits de santé et cosmétiques en e-commerce au Maroc
+d: Cosmétiques, compléments, dispositifs : ce qu’il faut avant de vendre en ligne au Maroc, et comment organiser stockage, préparation, COD et retours.
+c: autres
+k: e-commerce, cosmétiques en ligne, produits de santé, Maroc
+src: circcosm,loi8412,complements
+---
+> Vendre en ligne ne change pas le statut d’un produit : un cosmétique doit être enregistré et étiqueté, un dispositif médical enregistré par un établissement déclaré, un complément enregistré avant sa mise sur le marché. Les médicaments ne se vendent pas en dehors du circuit pharmaceutique. Côté logistique, l’e-commerce ajoute la traçabilité commande par commande, le paiement à la livraison et la gestion des retours.
+## Avant d’ouvrir la boutique
+|Produit|Prérequis|
+|Cosmétique|Établissement déclaré, certificat d’enregistrement, étiquette conforme|
+|Dispositif médical|Établissement déclaré (distribution), certificat, notice en français|
+|Complément alimentaire|Enregistrement préalable, circuit de vente à vérifier|
+|Médicament|Circuit pharmaceutique uniquement|
+## Les contenus en ligne
+Fiches produit, publications et vidéos d’influenceurs doivent respecter les mêmes règles que l’étiquette : pas d’allégation thérapeutique pour un cosmétique ou un complément, informations cohérentes avec le dossier.
+## La logistique e-commerce d’un produit de santé
+1. **réception par lot** et contrôle de l’étiquetage ;
+2. **stockage** dans les conditions annoncées ;
+3. **préparation FEFO** et saisie du lot dans la commande ;
+4. **livraison** avec emballage protecteur, encaissement COD ;
+5. **retours** en quarantaine, contrôle avant remise en stock.
+## Pourquoi la traçabilité par commande compte
+En cas d’effet indésirable ou de rappel, il faut retrouver les clients ayant reçu un lot. Un WMS qui associe le lot à chaque commande permet de cibler le rappel au lieu d’arrêter toutes les ventes.
+Voir l’offre [logistique e-commerce au Maroc](https://www.tecxodus.com/logistique-ecommerce-maroc/).
+? Peut-on vendre des cosmétiques en ligne sans enregistrement ?
+= Non, la mise sur le marché d’un cosmétique est subordonnée au certificat d’enregistrement, quel que soit le canal.
+? Les retours peuvent-ils être remis en vente ?
+= Après contrôle de l’intégrité, de la date et du lot ; un produit ouvert ou douteux doit être écarté.
+? Peut-on vendre des médicaments en ligne ?
+= Non en dehors du circuit pharmaceutique prévu par la loi 17-04.
+
+@@ salon-exposition-produits-sante-import
+t: Exposer des produits de santé dans un salon au Maroc : importation temporaire
+s: Salons au Maroc : exposer des produits de santé
+d: Cosmétiques, dispositifs médicaux, compléments : quels documents pour exposer des produits non encore enregistrés dans un salon et quoi faire après.
+c: autres
+k: salon professionnel, exposition, échantillons, produits de santé
+src: loi8412,douane
+---
+> Exposer des produits de santé dans un salon au Maroc demande d’anticiper le statut des échantillons. Pour les dispositifs médicaux, la loi n° 84-12 prévoit une autorisation spécifique et un panneau visible indiquant que le produit ne peut être ni mis sur le marché ni en service avant son enregistrement. Pour les cosmétiques, la douane accepte une autorisation d’importation des échantillons.
+## Les documents selon le produit
+|Produit|Document à prévoir|
+|Dispositif médical|Autorisation spécifique (échantillon d’exposition) + panneau|
+|Cosmétique|Autorisation d’importation des échantillons|
+|Complément alimentaire|Autorisation spécifique d’échantillons, selon les consignes|
+|Produit déjà enregistré|Certificat d’enregistrement|
+## Le calendrier
+- J-90 : liste des produits, statut de chacun, demandes d’autorisation ;
+- J-30 : transport et dédouanement ;
+- J-7 : livraison au stand ;
+- J+7 : retour en entrepôt, inventaire, décision (réexport, destruction, conservation).
+## Les règles sur le stand
+1. ne rien vendre ni remettre d’échantillons non enregistrés aux visiteurs ;
+2. afficher le panneau prévu pour les dispositifs ;
+3. tenir la liste des produits exposés.
+## Le retour du salon
+Les produits exposés reviennent souvent abîmés ou incomplets. Réintégrez-les sous statut bloqué, inventoriez-les et décidez de leur sort par écrit. Un entrepôt proche du lieu de l’événement facilite les allers-retours.
+? Peut-on vendre sur un salon un cosmétique non enregistré ?
+= Non, la vente est une mise sur le marché qui suppose le certificat d’enregistrement.
+? Le panneau est-il obligatoire pour les dispositifs médicaux ?
+= Oui, la loi 84-12 conditionne l’exemption des échantillons d’exposition à un panneau visible.
+? Que faire des échantillons après le salon ?
+= Les garder sous statut bloqué, les réexporter ou les détruire de façon tracée.

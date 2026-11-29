@@ -1,0 +1,244 @@
+@@ produits-hygiene-corporelle-definition
+t: Produits d’hygiène corporelle : définition et démarches au Maroc
+s: Produits d’hygiène corporelle : démarches au Maroc
+d: Savons, gels douche, dentifrices, déodorants : les produits d’hygiène corporelle suivent le même circuit que les cosmétiques. Ce qu’il faut savoir.
+c: hygiene
+k: hygiène corporelle, savon, dentifrice, enregistrement
+src: circcosm,tarkhiss
+---
+> Au Maroc, les produits d’hygiène corporelle sont encadrés avec les cosmétiques par la circulaire du 25 octobre 2023 : même déclaration d’établissement, même enregistrement par référence, même étiquetage. La fiche signalétique demande seulement de préciser la nature du produit, « cosmétique » ou « hygiène corporelle ».
+## Ce qui entre dans l’hygiène corporelle
+L’annexe E de la circulaire range dans ses catégories de nombreux produits d’usage quotidien : savons de toilette et savons liquides, gels douche et bains moussants, déodorants et antitranspirants, produits de rasage, shampooings, dentifrices et bains de bouche, lingettes, produits de bain. La frontière entre « cosmétique » et « hygiène » n’a donc pas d’effet sur le dossier : les deux sont traités ensemble.
+## Pourquoi ces produits sont souvent négligés
+Parce qu’ils sont banals, beaucoup d’importateurs supposent qu’un savon ou un gel douche n’a pas besoin d’enregistrement. C’est faux : la mise sur le marché est subordonnée au certificat d’enregistrement, et la douane exige l’un des documents cosmétiques listés. Les produits d’hygiène sont d’ailleurs concernés par la première phase de TARKHISS, lancée le 31 mars 2026.
+## Les particularités par famille
+|Famille|Point d’attention|Guide|
+|Dentifrices et bains de bouche|Fluor, allégations dentaires|[Dentifrices](@dentifrices-bains-bouche-import)|
+|Savons et gels douche|Gros volumes, nombreuses références|[Savons et gels](@savons-gels-douche-import)|
+|Déodorants|Aérosols, sels d’aluminium|[Déodorants](@deodorants-antitranspirants-import)|
+|Lingettes|Conservateurs, matériau|[Lingettes](@lingettes-cosmetiques-import)|
+|Antiseptiques peau|Frontière avec le médicament|[Antiseptiques](@antiseptiques-desinfectants-peau-statut)|
+## Volume et logistique
+Les produits d’hygiène se vendent en volume, souvent en grande distribution. Cela pèse sur la logistique : palettes complètes, rotation rapide, multiples formats par référence, opérations promotionnelles (lots, coffrets). Chaque format différent est une référence ; un lot promotionnel « 2 + 1 » doit être analysé pour savoir s’il crée une présentation nouvelle.
+? Un savon artisanal est-il concerné ?
+= Oui dès qu’il est mis sur le marché comme produit d’hygiène corporelle : le fabricant doit être déclaré et le produit enregistré.
+? Le shampooing est-il un cosmétique ou un produit d’hygiène ?
+= La circulaire le classe parmi les produits capillaires ; peu importe, les deux natures suivent le même circuit.
+? Faut-il un dossier différent pour l’hygiène corporelle ?
+= Non, c’est le même dossier ; la fiche signalétique précise seulement la nature du produit.
+
+@@ dentifrices-bains-bouche-import
+t: Importer des dentifrices et bains de bouche au Maroc
+s: Dentifrices et bains de bouche : importer au Maroc
+d: Dentifrices, bains de bouche, produits de blanchiment, adhésifs pour dentiers : la catégorie « soins dentaires » et les allégations à surveiller.
+c: hygiene
+k: dentifrice, bain de bouche, blanchiment dentaire, importation
+src: circcosm,ue1223
+---
+> Les dentifrices, bains de bouche, sprays pour l’haleine, produits de blanchiment des dents, adhésifs et nettoyants pour dentiers sont classés dans la catégorie « produits de soins dentaires » de la circulaire de 2023. Ils suivent donc le circuit cosmétique. Les points sensibles sont la teneur en fluor, les agents de blanchiment et les allégations médicales.
+## Ce que dit la définition
+Le cosmétique inclut les produits destinés aux dents et aux muqueuses buccales pour les nettoyer, les parfumer, les protéger ou les maintenir en bon état. Un dentifrice nettoyant et protecteur entre donc dans le champ cosmétique.
+## Les points sensibles
+|Sujet|Pourquoi|
+|Fluor|Concentrations encadrées par les annexes européennes, avertissements pour les enfants|
+|Blanchiment (peroxyde)|Ingrédient restreint ; certains produits réservés aux professionnels|
+|« Soigne les gencives »|Allégation thérapeutique qui fait basculer vers le médicament|
+|Produits pour enfants|Évaluation de sécurité adaptée, mentions d’usage|
+## Les produits frontière
+Un bain de bouche « antiseptique » destiné à traiter une infection, un gel gingival anesthésiant ou un dentifrice médicamenteux ne sont plus des cosmétiques. Vérifiez le statut dans le pays d’origine et l’étiquette : voir [qualifier son produit](@qualifier-produit-cosmetique-medicament-dispositif).
+## Les adhésifs pour dentiers
+La circulaire les classe en soins dentaires. Selon leur présentation et le statut chez le fabricant, certains produits pour prothèses peuvent relever des dispositifs médicaux : demandez le statut exact avant de constituer le dossier.
+## Logistique
+Tubes et flacons supportent mal la chaleur prolongée ; les bains de bouche alcoolisés demandent les mêmes précautions que les produits inflammables. Le FEFO s’impose : ces produits portent souvent une date de durabilité.
+? Un dentifrice au fluor est-il un médicament ?
+= Non, s’il respecte les limites de concentration et ne revendique pas de traiter une maladie, il reste un cosmétique de soins dentaires.
+? Les produits de blanchiment dentaire sont-ils autorisés ?
+= Ils figurent dans la catégorie soins dentaires, sous réserve du respect des restrictions applicables aux agents blanchissants.
+? Les adhésifs pour dentiers sont-ils des cosmétiques ?
+= La circulaire les cite en soins dentaires ; vérifiez néanmoins le statut chez le fabricant, certains produits pour prothèses étant des dispositifs médicaux.
+
+@@ savons-gels-douche-import
+t: Importer des savons et gels douche au Maroc : enregistrement et volumes
+s: Savons et gels douche : importer au Maroc
+d: Savons, savons liquides, gels douche et bains moussants : comment enregistrer des gammes à nombreuses références et organiser des flux de volume.
+c: hygiene
+k: savon, gel douche, bain moussant, importation Maroc
+src: circcosm
+---
+> Savons de toilette, savons liquides, gels douche et bains moussants sont des produits « pour la peau » au sens de l’annexe E de la circulaire. Ils exigent un certificat d’enregistrement par référence. Le défi pour l’importateur est surtout la multiplicité des références (parfums, contenances, recharges) et la gestion de volumes importants.
+## Compter ses références
+|Variable|Effet|
+|Parfum différent|Nouvelle référence|
+|Contenance différente (250 ml, 500 ml, 1 l)|Nouvelle référence|
+|Recharge (éco-recharge)|Présentation distincte à enregistrer|
+|Pack promotionnel de deux flacons identiques|À vérifier : présentation commerciale ou nouvelle référence|
+Une gamme de 8 parfums en 3 formats représente 24 références. Construisez le tableau dès le départ ; il servira à la fiche signalétique, aux étiquettes et au paramétrage du WMS.
+## Savon solide ou liquide : même circuit
+La forme ne change rien au statut. Un savon « surgras » ou « au lait d’ânesse » reste un cosmétique s’il nettoie et entretient la peau. Un savon revendiquant de traiter l’eczéma ou l’acné sort du champ.
+## Les savons antibactériens
+Les mentions « antibactérien » ou « désinfectant » rapprochent le produit de la catégorie « antiseptiques et désinfectants peau ». Voir [antiseptiques et désinfectants](@antiseptiques-desinfectants-peau-statut).
+## Logistique de volume
+- palettes homogènes par référence pour accélérer la réception ;
+- contrôle du lot et de l’étiquetage par échantillonnage à chaque arrivage ;
+- préparation en colis mixtes pour la grande distribution ;
+- FEFO même sur des produits à longue durée.
+Voir [l’entrepôt pour produits cosmétiques](@entrepot-3pl-produits-sante-cosmetiques).
+? Un savon noir traditionnel doit-il être enregistré ?
+= Oui dès qu’il est mis sur le marché comme produit d’hygiène, par un fabricant ou un importateur déclaré.
+? Une recharge doit-elle être enregistrée à part ?
+= Une contenance ou une présentation différente constitue une référence distincte ; vérifiez le traitement des recharges avec l’AMMPS.
+? Peut-on regrouper tous les parfums dans un certificat ?
+= Oui, un certificat peut couvrir plusieurs références d’une même gamme, mais chaque référence doit être listée.
+
+@@ deodorants-antitranspirants-import
+t: Déodorants et antitranspirants : importer au Maroc
+s: Déodorants et antitranspirants : importer au Maroc
+d: Sprays, sticks, roll-on : catégorie « correction des odeurs corporelles », ingrédients restreints et contraintes des aérosols à l’import et en stock.
+c: hygiene
+k: déodorant, antitranspirant, aérosol, importation
+src: circcosm,ue1223
+---
+> Les déodorants, antitranspirants et antisudorifiques forment la catégorie « produits de correction des odeurs corporelles et/ou de transpiration » de la circulaire de 2023. Ils suivent le circuit cosmétique. Les aérosols ajoutent des contraintes de transport et de stockage liées aux gaz propulseurs inflammables.
+## Déodorant ou antitranspirant ?
+|Produit|Action|Point de vigilance|
+|Déodorant|Masque ou neutralise l’odeur|Parfum, allergènes|
+|Antitranspirant|Réduit la transpiration|Sels d’aluminium, concentrations encadrées|
+Les deux sont des cosmétiques. Un produit revendiquant de traiter l’hyperhidrose, une maladie, sort du champ.
+## Les aérosols
+Un déodorant en spray contient un gaz propulseur généralement inflammable et un contenant sous pression. Conséquences :
+- transport classé selon les règles des marchandises dangereuses ;
+- stockage à l’abri de la chaleur, loin des sources d’ignition, en quantités compatibles avec la sécurité du bâtiment ;
+- palettes bien filmées et protégées contre les chocs ;
+- jamais en plein soleil sur un quai ou dans un conteneur.
+## Les mentions de l’étiquette
+En plus des mentions cosmétiques, les aérosols portent des avertissements de sécurité (récipient sous pression, ne pas exposer à la chaleur, ne pas percer). Ils doivent être compréhensibles en arabe et/ou en français. La date de durabilité n’est pas obligatoire si la durabilité dépasse 30 mois ; pour un aérosol, la durée après ouverture n’est généralement pas pertinente.
+## Les références
+Chaque parfum et chaque format (spray 150 ml, stick, roll-on) constitue une référence. Les versions « homme » et « femme » sont des références distinctes.
+? Un antitranspirant est-il un médicament ?
+= Non, s’il réduit la transpiration dans les limites des ingrédients autorisés et ne revendique pas de traiter une maladie.
+? Les aérosols posent-ils un problème en douane ?
+= Pas sur le plan sanitaire s’ils sont enregistrés, mais leur transport doit respecter les règles des marchandises dangereuses.
+? Faut-il une PAO sur un spray ?
+= La durée après ouverture n’est indiquée que si le concept est pertinent ; pour un aérosol, il ne l’est généralement pas.
+
+@@ lingettes-cosmetiques-import
+t: Lingettes cosmétiques et d’hygiène : importer au Maroc
+s: Lingettes cosmétiques : importer au Maroc
+d: Lingettes démaquillantes, pour bébé ou intimes : un cosmétique sur support textile, avec conservateurs, lotion et allégations à vérifier.
+c: hygiene
+k: lingettes, bébé, démaquillant, importation
+src: circcosm,ue1223
+---
+> Les lingettes imprégnées d’une lotion cosmétique (démaquillantes, nettoyantes, pour bébé, intimes) figurent dans la catégorie « produits pour la peau » de la circulaire de 2023. C’est la lotion qui fait le cosmétique : sa formule, ses conservateurs et ses allégations sont évalués comme pour une crème. Les lingettes désinfectantes pour surfaces, elles, ne sont pas des cosmétiques.
+## Bien classer la lingette
+|Lingette|Statut probable|
+|Démaquillante, nettoyante visage|Cosmétique|
+|Bébé (change)|Cosmétique, public sensible|
+|Hygiène intime|Cosmétique (organes génitaux externes)|
+|Antiseptique pour la peau|Catégorie désinfectants peau, voire médicament selon l’allégation|
+|Désinfectante pour surfaces|Hors cosmétique (biocide / produit d’entretien)|
+## Les points d’évaluation
+- **conservateurs** : la lotion aqueuse sur un support humide est sensible aux contaminations ; seuls les conservateurs admis s’appliquent ;
+- **public** : pour les bébés, l’évaluation de sécurité doit tenir compte de l’exposition prolongée ;
+- **allégations** : « hypoallergénique », « testée sous contrôle pédiatrique » demandent des preuves.
+## L’étiquetage
+Le paquet porte toutes les mentions obligatoires, dont la liste des ingrédients de la lotion, le lot et la durée après ouverture, souvent courte une fois le paquet entamé.
+## Logistique
+Paquets volumineux mais légers : la palette se remplit vite. Évitez la chaleur qui assèche les lingettes, contrôlez l’étanchéité des opercules à la réception et appliquez le FEFO.
+? Les lingettes désinfectantes pour surfaces relèvent-elles de l’AMMPS ?
+= Non comme cosmétiques, puisqu’elles ne s’appliquent pas sur le corps. Vérifiez la réglementation des produits d’entretien ou biocides.
+? Chaque taille de paquet est-elle une référence ?
+= Oui, la contenance (nombre de lingettes) distingue la référence.
+? Les lingettes bébé ont-elles des exigences particulières ?
+= Elles suivent le même circuit, avec une évaluation de sécurité adaptée au public visé.
+
+@@ maquillage-import-maroc
+t: Importer du maquillage au Maroc : références, teintes et contrôle
+s: Importer du maquillage au Maroc : démarches
+d: Fond de teint, rouge à lèvres, mascara, vernis : la catégorie maquillage, la multiplication des références par teinte et les risques de contrefaçon.
+c: hygiene
+k: maquillage, rouge à lèvres, fond de teint, importation
+src: circcosm,ue1223
+---
+> Le maquillage (fond de teint, poudre, blush, fard à paupières, eye-liner, mascara, crayons, rouges et baumes à lèvres) forme une catégorie de l’annexe E ; les vernis et dissolvants relèvent des produits pour les ongles. Tous sont des cosmétiques à enregistrer par référence. Comme la nuance distingue la référence, une gamme de maquillage compte vite des dizaines de références.
+## Le défi des teintes
+Un fond de teint en 20 teintes et deux contenances représente 40 références. Pour une marque de maquillage, l’enregistrement est d’abord un travail de données : un tableau propre, des noms de teintes identiques sur l’étiquette, la facture et le dossier, et des codes article cohérents dans l’entrepôt.
+## Les colorants
+Les colorants admis sont ceux de l’annexe IV du règlement européen, dans leurs conditions (certains sont interdits près des yeux ou sur les lèvres). Les produits pour les yeux et les lèvres doivent donc être vérifiés colorant par colorant.
+## Les mentions sur les petits produits
+Crayons, rouges à lèvres et mascaras sont trop petits pour toutes les mentions. La circulaire permet de porter la liste des ingrédients et les précautions sur l’emballage, une notice ou une carte jointe, et le numéro de lot sur l’emballage seul si nécessaire.
+## La contrefaçon
+Le maquillage de marque est très contrefait. Protégez votre circuit :
+1. attestation du fabricant autorisant votre société ;
+2. achats uniquement auprès du fabricant ou de son distributeur officiel ;
+3. contrôle des lots à la réception (codes, emballages, cohérence des dates) ;
+4. traçabilité lot par client.
+## Coffrets et palettes
+Une palette de fards ou un coffret de fêtes associant plusieurs produits doit être analysé : si les composants ne sont pas vendus séparément, le coffret peut constituer une référence ; sinon, chaque produit doit être enregistré.
+? Chaque teinte doit-elle être enregistrée ?
+= Oui, la nuance distingue la référence ; un certificat peut toutefois couvrir plusieurs références d’une même gamme.
+? Où mettre les ingrédients sur un crayon ?
+= Sur l’emballage, ou sur une notice ou carte jointe en cas d’impossibilité pratique, avec un renvoi.
+? Un coffret de Noël doit-il être enregistré ?
+= Analysez sa composition : un ensemble indissociable peut être une référence, sinon chaque produit doit déjà être enregistré.
+
+@@ cosmetiques-naturels-argan-export
+t: Cosmétiques naturels marocains et huile d’argan : enregistrer et exporter
+s: Huile d’argan et cosmétiques naturels : export
+d: Coopératives et marques d’argan, de savon noir ou de ghassoul : déclaration, enregistrement au Maroc et certificat de vente libre pour l’export.
+c: hygiene
+k: huile d’argan, cosmétique naturel, coopérative, export
+src: circcosm,tarkhiss
+---
+> Les cosmétiques naturels d’origine végétale, minérale ou animale ont leur catégorie dans la circulaire de 2023. Une coopérative ou une marque qui vend de l’huile d’argan cosmétique, du savon noir ou du ghassoul doit déclarer son établissement et enregistrer ses produits. Pour exporter, le certificat de vente libre (CVL) est délivré sur la base du certificat d’enregistrement marocain.
+## Qui est concerné
+- coopératives productrices (pièces spécifiques : arrêté de création, statut, dépôt au tribunal, dernier PV d’AG) ;
+- sociétés qui conditionnent et commercialisent sous leur marque ;
+- exportateurs qui achètent auprès de coopératives et vendent à l’étranger.
+## Huile d’argan alimentaire ou cosmétique ?
+|Usage|Circuit|
+|Huile cosmétique (peau, cheveux)|Cosmétique, AMMPS|
+|Huile alimentaire (torréfiée)|Denrée alimentaire, ONSSA|
+L’étiquette et la présentation doivent être cohérentes avec le circuit choisi. Un même flacon ne peut pas être présenté à la fois comme alimentaire et cosmétique sans avoir les deux statuts.
+## L’enregistrement
+Pour un produit fabriqué au Maroc : certificat OMPIC de la marque, BPF ISO 22716 ou équivalent, fiche de sécurité au Centre antipoison, étiquetage complet. Le CVL n’existe pas encore à ce stade : il est délivré après l’enregistrement.
+## L’export
+Le CVL d’export est demandé avec la liste des pays, la copie du certificat d’enregistrement et l’engagement d’absence de modification. Il fait partie des démarches cosmétiques ouvertes sur TARKHISS. Le pays de destination peut avoir ses propres règles (notification, étiquetage, personne responsable) : préparez-les en parallèle.
+## Qualité et traçabilité
+Huiles pures : date de durabilité, conditionnement à l’abri de la lumière, numéro de lot relié au lot de production. Les acheteurs internationaux demandent souvent les bulletins d’analyse par lot : conservez-les.
+? Une coopérative doit-elle enregistrer son huile d’argan cosmétique ?
+= Oui, elle doit être déclarée comme établissement de fabrication et enregistrer ses produits cosmétiques.
+? Le CVL peut-il être obtenu avant l’enregistrement ?
+= Non, pour un produit fabriqué au Maroc, il est délivré après l’octroi du certificat d’enregistrement.
+? L’huile d’argan alimentaire passe-t-elle par l’AMMPS ?
+= Non, elle relève du circuit des denrées alimentaires et de l’ONSSA.
+
+@@ antiseptiques-desinfectants-peau-statut
+t: Gels hydroalcooliques et antiseptiques peau : cosmétique ou médicament ?
+s: Gel hydroalcoolique et antiseptique : quel statut ?
+d: La circulaire prévoit une catégorie « antiseptiques et désinfectants peau ». Comment le statut bascule selon l’allégation et ce que cela change à l’import.
+c: hygiene
+k: gel hydroalcoolique, antiseptique, désinfectant peau, statut
+src: circcosm,loi1704
+---
+> La circulaire de 2023 classe parmi les cosmétiques une catégorie « produits cosmétiques désinfectants » (antiseptiques peau, désinfectants peau). Un gel hydroalcoolique présenté pour l’hygiène des mains peut donc suivre le circuit cosmétique. Dès qu’il revendique de prévenir ou traiter une maladie, ou qu’il est destiné à un usage médical, il bascule vers le médicament ou un autre statut : la présentation décide.
+## Les trois statuts possibles
+|Présentation|Statut probable|
+|« Gel nettoyant mains sans rinçage »|Cosmétique|
+|« Antiseptique peau, hygiène des mains »|Cosmétique désinfectant (annexe E)|
+|« Désinfection préopératoire », « traite les infections »|Médicament ou autre statut, hors cosmétique|
+## Pourquoi la frontière compte
+Un cosmétique s’enregistre auprès de l’AMMPS selon la circulaire ; un médicament exige une AMM et un établissement pharmaceutique. Importer un produit présenté comme médicament avec un dossier cosmétique expose à un refus et à un blocage en douane.
+## Les points à vérifier
+1. le statut dans le pays d’origine ;
+2. la notice et l’étiquette (aucune promesse de prévention de maladie) ;
+3. la teneur en alcool et son incidence sur le transport et le stockage (produit inflammable) ;
+4. le public visé : grand public ou établissements de santé.
+## Logistique d’un produit inflammable
+Gels et solutions alcooliques se stockent comme des liquides inflammables : zone ventilée, éloignée des sources de chaleur, quantités maîtrisées, extincteurs adaptés. Après la période de forte demande, beaucoup de stocks ont vieilli : vérifiez les dates avant de les remettre en vente.
+? Un gel hydroalcoolique doit-il être enregistré ?
+= Oui, sous le statut correspondant à sa présentation : cosmétique désinfectant s’il est présenté pour l’hygiène de la peau, autre statut s’il revendique un effet médical.
+? Le pourcentage d’alcool change-t-il le statut ?
+= Le statut dépend surtout de la fonction et des allégations ; la teneur en alcool pèse sur la sécurité, le transport et le stockage.
+? Qui confirme le statut en cas de doute ?
+= L’AMMPS. Interrogez-la avant de commander si la présentation est ambiguë.

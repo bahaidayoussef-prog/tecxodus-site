@@ -293,3 +293,116 @@ Les articles du site statique sont publiés comme guides éditoriaux. Un export 
 - [Réceptionner une livraison fournisseur partielle sans fausser le stock](https://blog.tecxodus.com/reception-fournisseur-livraison-partielle/) — Rapprocher quantités attendues et reçues, enregistrer le reliquat et traiter séparément les écarts ou dommages.
 - [Rapprocher les composants et les kits après une opération de copacking](https://blog.tecxodus.com/reconcilier-composants-apres-copacking/) — Comparer composants consommés, kits produits et reliquats afin de fermer une opération de conditionnement avec des quantités cohérentes.
 - [Traiter un colis retourné après échec de livraison](https://blog.tecxodus.com/retour-livraison-echec-transporteur-entrepot/) — Relier l’avis de retour du transporteur à la commande, contrôler le colis à son retour et décider du statut du produit.
+
+<!-- ammps -->
+## Importation de produits de santé au Maroc (AMMPS) — 100 guides FR + 100 AR
+- Dossier : https://blog.tecxodus.com/importation-produits-sante-ammps/ · https://blog.tecxodus.com/ar/importation-produits-sante-ammps/
+### Comprendre l’AMMPS
+- AMMPS : quel rôle pour les importateurs au Maroc ? : https://blog.tecxodus.com/ammps-role-importateurs-maroc/
+- DMP ou AMMPS : ce qui a changé pour les opérateurs : https://blog.tecxodus.com/dmp-ammps-ce-qui-a-change/
+- Plateforme TARKHISS de l’AMMPS : ce qu’elle permet : https://blog.tecxodus.com/plateforme-tarkhiss-ammps-guide/
+- Préparer son dossier numérique avant un dépôt TARKHISS : https://blog.tecxodus.com/preparer-dossier-numerique-tarkhiss/
+- Quels produits relèvent de l’AMMPS à l’importation ? : https://blog.tecxodus.com/produits-relevant-ammps-liste/
+- Cosmétique, médicament ou dispositif médical : bien qualifier son produit : https://blog.tecxodus.com/qualifier-produit-cosmetique-medicament-dispositif/
+- Attestation de négativité : prouver qu’un produit n’est pas soumis à enregistrement : https://blog.tecxodus.com/attestation-negativite-produit-non-soumis/
+- Documents AMMPS acceptés au dédouanement : la liste par famille de produits : https://blog.tecxodus.com/documents-ammps-dedouanement-liste/
+- Loi 10-22 créant l’AMMPS : l’essentiel pour les entreprises : https://blog.tecxodus.com/loi-10-22-ammps-resume/
+- Rétroplanning : combien de temps pour importer un produit de santé au Maroc ? : https://blog.tecxodus.com/retroplanning-importation-produit-sante/
+### Importer des cosmétiques
+- Importer des cosmétiques au Maroc : le guide complet des démarches AMMPS : https://blog.tecxodus.com/importer-cosmetiques-maroc-guide/
+- Déclarer son établissement cosmétique auprès de l’AMMPS : https://blog.tecxodus.com/declaration-etablissement-cosmetique-ammps/
+- Déclaration d’une société cosmétique : la liste des pièces à fournir : https://blog.tecxodus.com/pieces-declaration-societe-cosmetique/
+- Enregistrer un produit cosmétique au Maroc : les étapes : https://blog.tecxodus.com/enregistrement-produit-cosmetique-etapes/
+- Dossier administratif d’enregistrement d’un cosmétique : les pièces : https://blog.tecxodus.com/dossier-administratif-cosmetique-pieces/
+- Dossier technique d’un cosmétique : contenu et conservation 10 ans : https://blog.tecxodus.com/dossier-technique-cosmetique-contenu/
+- Certificat d’enregistrement cosmétique : validité de 5 ans et ce qu’il couvre : https://blog.tecxodus.com/certificat-enregistrement-cosmetique-5-ans/
+- Renouveler un certificat cosmétique : la règle des 90 jours : https://blog.tecxodus.com/renouvellement-certificat-cosmetique-90-jours/
+- Variation majeure d’un cosmétique : mettre à jour son certificat : https://blog.tecxodus.com/mise-a-jour-certificat-cosmetique-variation/
+- Changer d’importateur : le transfert de titularité d’un certificat cosmétique : https://blog.tecxodus.com/transfert-titularite-certificat-cosmetique/
+- Étiquetage des cosmétiques au Maroc : les 9 mentions obligatoires : https://blog.tecxodus.com/etiquetage-cosmetique-mentions-obligatoires/
+- Étiquette cosmétique en arabe ou en français : ce qu’exige le Maroc : https://blog.tecxodus.com/etiquetage-cosmetique-arabe-francais/
+- Date de durabilité minimale et PAO : dater correctement un cosmétique : https://blog.tecxodus.com/date-durabilite-pao-cosmetique/
+- Certificat de vente libre d’un cosmétique : import et export : https://blog.tecxodus.com/certificat-vente-libre-cosmetique/
+- Importer un cosmétique en vrac et le conditionner au Maroc : https://blog.tecxodus.com/cosmetique-vrac-conditionne-maroc/
+- Cosmétique façonné à l’étranger pour une marque marocaine : le dossier : https://blog.tecxodus.com/cosmetique-faconne-etranger-sous-traitance/
+- Marque déposée à l’OMPIC : quand l’exige-t-on pour un cosmétique ? : https://blog.tecxodus.com/marque-ompic-produit-cosmetique/
+- BPF et ISO 22716 : la preuve de bonne fabrication d’un cosmétique : https://blog.tecxodus.com/bpf-iso-22716-cosmetique/
+- Évaluation de la sécurité d’un cosmétique : ce qu’attend le dossier : https://blog.tecxodus.com/evaluation-securite-cosmetique/
+- Fiche de sécurité au Centre antipoison : une pièce clé du dossier cosmétique : https://blog.tecxodus.com/fiche-securite-centre-antipoison-cosmetique/
+- Cosmétovigilance : désigner un responsable et traiter les effets indésirables : https://blog.tecxodus.com/cosmetovigilance-responsable-entreprise/
+- Importer des matières premières cosmétiques : l’autorisation de 12 mois : https://blog.tecxodus.com/autorisation-import-matieres-premieres-cosmetiques/
+- Importer des échantillons de cosmétiques : l’autorisation spécifique : https://blog.tecxodus.com/echantillons-cosmetiques-autorisation-import/
+- Autorisation temporaire de commercialisation d’un cosmétique : à quoi sert-elle ? : https://blog.tecxodus.com/autorisation-temporaire-commercialisation-cosmetique/
+- Attestation de dépôt d’un dossier cosmétique : utilisation en douane : https://blog.tecxodus.com/attestation-depot-cosmetique-douane/
+- Cosmétiques au CBD et au cannabis au Maroc : ANRAC, THC zéro et enregistrement : https://blog.tecxodus.com/cosmetiques-cannabis-cbd-anrac/
+- Substances interdites et restreintes dans les cosmétiques au Maroc : https://blog.tecxodus.com/substances-interdites-cosmetiques-annexes/
+- Importer des parfums au Maroc : statut, enregistrement et stockage : https://blog.tecxodus.com/importer-parfums-maroc/
+- Importer des produits solaires au Maroc : filtres UV et allégations : https://blog.tecxodus.com/produits-solaires-filtres-uv-import/
+- Importer des teintures capillaires au Maroc : règles et précautions : https://blog.tecxodus.com/teintures-capillaires-import-maroc/
+### Hygiène corporelle et catégories
+- Produits d’hygiène corporelle : définition et démarches au Maroc : https://blog.tecxodus.com/produits-hygiene-corporelle-definition/
+- Importer des dentifrices et bains de bouche au Maroc : https://blog.tecxodus.com/dentifrices-bains-bouche-import/
+- Importer des savons et gels douche au Maroc : enregistrement et volumes : https://blog.tecxodus.com/savons-gels-douche-import/
+- Déodorants et antitranspirants : importer au Maroc : https://blog.tecxodus.com/deodorants-antitranspirants-import/
+- Lingettes cosmétiques et d’hygiène : importer au Maroc : https://blog.tecxodus.com/lingettes-cosmetiques-import/
+- Importer du maquillage au Maroc : références, teintes et contrôle : https://blog.tecxodus.com/maquillage-import-maroc/
+- Cosmétiques naturels marocains et huile d’argan : enregistrer et exporter : https://blog.tecxodus.com/cosmetiques-naturels-argan-export/
+- Gels hydroalcooliques et antiseptiques peau : cosmétique ou médicament ? : https://blog.tecxodus.com/antiseptiques-desinfectants-peau-statut/
+### Dispositifs médicaux
+- Importer des dispositifs médicaux au Maroc : le guide des démarches : https://blog.tecxodus.com/importer-dispositifs-medicaux-maroc-guide/
+- Loi 84-12 sur les dispositifs médicaux : l’essentiel en 10 points : https://blog.tecxodus.com/loi-84-12-dispositifs-medicaux-resume/
+- Classes de dispositifs médicaux I, IIa, IIb et III : comment classer : https://blog.tecxodus.com/classes-dispositifs-medicaux-risque/
+- Déclarer un établissement de dispositifs médicaux au Maroc : https://blog.tecxodus.com/declaration-etablissement-dispositifs-medicaux/
+- Dossier d’enregistrement d’un dispositif médical : les pièces clés : https://blog.tecxodus.com/dossier-enregistrement-dispositif-medical/
+- Certificat d’enregistrement d’un dispositif médical : délais et validité : https://blog.tecxodus.com/certificat-enregistrement-dm-delais-validite/
+- Échantillons de dispositifs médicaux : évaluation et salons professionnels : https://blog.tecxodus.com/echantillons-dispositifs-medicaux-salon/
+- Autorisation exceptionnelle d’importation d’un dispositif médical : https://blog.tecxodus.com/autorisation-exceptionnelle-dispositif-medical/
+- Dispositifs médicaux usagés ou remis à neuf : ce que permet la loi 84-12 : https://blog.tecxodus.com/dispositifs-medicaux-usages-remis-neuf/
+- Matériovigilance au Maroc : signaler un incident dans les 48 heures : https://blog.tecxodus.com/materiovigilance-signalement-48-heures/
+- Sous-traiter la distribution de dispositifs médicaux : le cahier des charges : https://blog.tecxodus.com/distribution-dispositifs-medicaux-sous-traitance/
+- Stocker et transporter des dispositifs médicaux : bonnes pratiques : https://blog.tecxodus.com/stockage-transport-dispositifs-medicaux/
+- Sanctions de la loi 84-12 : ce que risque un importateur de dispositifs médicaux : https://blog.tecxodus.com/sanctions-loi-84-12-dispositifs-medicaux/
+- Visa de facture : quand l’utiliser pour un dispositif médical : https://blog.tecxodus.com/visa-facture-dispositif-medical/
+- Renouveler le certificat d’un dispositif médical sans bloquer les importations : https://blog.tecxodus.com/renouvellement-certificat-dispositif-medical/
+- Importer des réactifs de diagnostic in vitro au Maroc : https://blog.tecxodus.com/reactifs-diagnostic-in-vitro-import/
+- Importer des équipements biomédicaux : enregistrement, installation, maintenance : https://blog.tecxodus.com/equipements-biomedicaux-import-maintenance/
+- Gants, masques, seringues : importer des consommables médicaux au Maroc : https://blog.tecxodus.com/consommables-medicaux-gants-masques-import/
+- Appels d’offres publics de dispositifs médicaux : sécuriser l’importation : https://blog.tecxodus.com/appels-offres-dispositifs-medicaux-import/
+- Logiciel dispositif médical au Maroc : quand une application est-elle concernée ? : https://blog.tecxodus.com/logiciel-dispositif-medical-maroc/
+### Compléments alimentaires
+- Importer des compléments alimentaires au Maroc : ce qu’il faut savoir : https://blog.tecxodus.com/importer-complements-alimentaires-maroc/
+- Compléments alimentaires : AMMPS ou ONSSA, qui fait quoi ? : https://blog.tecxodus.com/complements-alimentaires-ammps-onssa/
+- Dossier d’enregistrement d’un complément alimentaire : les pièces courantes : https://blog.tecxodus.com/dossier-enregistrement-complement-alimentaire/
+- Teneurs affichées des compléments : la tolérance de -10 % / +20 % : https://blog.tecxodus.com/teneurs-etiquette-complements-tolerances/
+- Importer des échantillons de compléments alimentaires : https://blog.tecxodus.com/echantillons-complements-alimentaires-import/
+- Vendre des compléments alimentaires en ligne au Maroc : les limites : https://blog.tecxodus.com/complements-alimentaires-vente-en-ligne/
+- Denrées destinées à une alimentation particulière : un statut à vérifier : https://blog.tecxodus.com/denrees-alimentation-particuliere-import/
+- Compléments alimentaires au CBD au Maroc : le rôle de l’ANRAC : https://blog.tecxodus.com/complements-alimentaires-cannabis-cbd/
+### Médicaments
+- Qui peut importer des médicaments au Maroc ? : https://blog.tecxodus.com/importer-medicaments-maroc-qui-peut/
+- AMM d’un médicament importé au Maroc : principes et documents : https://blog.tecxodus.com/amm-importation-medicament-maroc/
+- Autorisation spécifique d’importation d’un médicament : les trois cas : https://blog.tecxodus.com/autorisation-specifique-importation-medicament/
+- Matières premières et articles de conditionnement pharmaceutiques : importer : https://blog.tecxodus.com/matieres-premieres-pharmaceutiques-import/
+- Médicaments vétérinaires : un circuit ONSSA, pas AMMPS : https://blog.tecxodus.com/medicaments-veterinaires-import-onssa/
+- Importer des produits de santé en don : médicaments, réactifs, dispositifs : https://blog.tecxodus.com/dons-produits-sante-importation/
+- Réforme du code du médicament (projet de loi 27.26) : ce qui se prépare : https://blog.tecxodus.com/reforme-code-medicament-projet-27-26/
+- Visa sanitaire et facture visée : deux documents du circuit du médicament : https://blog.tecxodus.com/visa-sanitaire-facture-visee-medicament/
+### Puériculture et cas particuliers
+- Articles de puériculture : l’attestation d’homologation à l’import : https://blog.tecxodus.com/articles-puericulture-homologation/
+- Biberons, tétines et sucettes : réussir l’import au Maroc : https://blog.tecxodus.com/biberons-tetines-import-maroc/
+- Vendre des produits de santé et cosmétiques en ligne au Maroc : https://blog.tecxodus.com/vendre-produits-sante-ecommerce-maroc/
+- Exposer des produits de santé dans un salon au Maroc : importation temporaire : https://blog.tecxodus.com/salon-exposition-produits-sante-import/
+### Douane, stockage et logistique
+- Dédouaner des produits de santé au Maroc : les étapes pas à pas : https://blog.tecxodus.com/dedouanement-produits-sante-etapes/
+- PortNet et systèmes douaniers : le circuit numérique d’un import de produits de santé : https://blog.tecxodus.com/portnet-badr-produits-sante/
+- Entrepôt 3PL pour cosmétiques et produits de santé : ce qu’il faut exiger : https://blog.tecxodus.com/entrepot-3pl-produits-sante-cosmetiques/
+- Quarantaine et libération des lots : le statut « en contrôle » en entrepôt : https://blog.tecxodus.com/quarantaine-lots-cosmetiques-entrepot/
+- Traçabilité par lot et FEFO pour cosmétiques et produits de santé : https://blog.tecxodus.com/tracabilite-lots-fefo-cosmetiques/
+- Rappel ou retrait d’un lot de produit de santé : le plan logistique : https://blog.tecxodus.com/rappel-lot-produit-sante-logistique/
+- Chaleur et stockage des cosmétiques au Maroc : protéger les produits en été : https://blog.tecxodus.com/temperature-stockage-cosmetiques-ete/
+- Préparer une inspection de l’AMMPS : les documents à avoir sous la main : https://blog.tecxodus.com/inspection-ammps-entrepot-preparer/
+- Externaliser le stockage quand on importe des cosmétiques : avantages et clauses : https://blog.tecxodus.com/externaliser-stockage-importateur-cosmetiques/
+- Réétiqueter des cosmétiques en entrepôt : ce qui est permis et comment l’encadrer : https://blog.tecxodus.com/reetiquetage-cosmetiques-entrepot-regles/
+- Checklist de l’importateur de cosmétiques : 25 points avant la première commande : https://blog.tecxodus.com/checklist-importateur-cosmetiques/
+- Les 12 erreurs qui bloquent un dossier ou un import auprès de l’AMMPS : https://blog.tecxodus.com/erreurs-frequentes-dossier-ammps/
+<!-- /ammps -->

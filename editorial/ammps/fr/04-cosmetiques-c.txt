@@ -1,0 +1,256 @@
+@@ echantillons-cosmetiques-autorisation-import
+t: Importer des échantillons de cosmétiques : l’autorisation spécifique
+s: Échantillons de cosmétiques : autorisation d’import
+d: Échantillons pour l’enregistrement, un salon ou des tests : quand une autorisation d’importation des échantillons est nécessaire et comment s’organiser.
+c: cosmetiques
+k: échantillons cosmétiques, autorisation d’importation, salon, enregistrement
+src: douane,circcosm
+---
+> La douane accepte, pour les cosmétiques, une « autorisation d’importation des échantillons ». Elle permet de faire entrer des unités destinées au dossier d’enregistrement, à l’évaluation ou à la présentation, sans certificat d’enregistrement. Ces échantillons ne doivent pas être vendus : la mise sur le marché reste subordonnée à l’enregistrement.
+## Pourquoi importer des échantillons
+- fournir la photographie et la maquette du modèle vente demandées dans le dossier ;
+- tester l’étiquette, la compatibilité avec le climat, la réaction des distributeurs ;
+- présenter la gamme dans un salon professionnel ou à des acheteurs.
+## Ce que dit la liste douanière
+La circulaire ADII n° 6546/311 du 1er mars 2024 cite parmi les documents cosmétiques acceptés l’« autorisation d’importation des échantillons ». Les conditions de délivrance (quantités, justification, pièces) sont fixées par l’AMMPS : décrivez précisément l’usage et limitez les quantités à ce qui est nécessaire.
+## Préparer la demande
+|Élément|Conseil|
+|Liste des références|Désignation, contenance, nuance, quantité par référence|
+|Usage prévu|Dossier d’enregistrement, évaluation, exposition|
+|Facture pro forma|Mention « échantillons sans valeur commerciale » si c’est le cas|
+|Destinataire|Établissement déclaré|
+## Les règles de bon sens
+1. Ne mélangez pas échantillons et marchandise commerciale dans le même envoi.
+2. Gardez une trace de la destination de chaque unité (dossier, salon, destruction).
+3. Signalez clairement en salon que les produits ne sont pas encore enregistrés.
+4. Ne vendez pas les échantillons restants : détruisez-les ou conservez-les sous contrôle.
+Pour les dispositifs médicaux, la loi 84-12 prévoit un régime proche : voir [échantillons de dispositifs médicaux](@echantillons-dispositifs-medicaux-salon).
+? Un échantillon gratuit pour les clients est-il un « échantillon » au sens de l’autorisation ?
+= Non. Les miniatures distribuées aux consommateurs sont des produits mis sur le marché : elles relèvent de l’enregistrement du produit. L’autorisation d’échantillons vise l’évaluation et l’enregistrement.
+? Peut-on importer des échantillons par colis express ?
+= Oui, mais le colis reste soumis au contrôle sanitaire : joignez l’autorisation et une facture claire pour éviter un blocage.
+? Combien d’unités peut-on importer ?
+= La quantité est appréciée par l’AMMPS selon l’usage déclaré. Limitez-la au strict nécessaire.
+
+@@ autorisation-temporaire-commercialisation-cosmetique
+t: Autorisation temporaire de commercialisation d’un cosmétique : à quoi sert-elle ?
+s: Autorisation temporaire de commercialisation cosmétique
+d: Pendant l’instruction de l’enregistrement, certains documents temporaires permettent d’importer ou de vendre un cosmétique. Ce qu’ils couvrent et leurs limites.
+c: cosmetiques
+k: autorisation temporaire, commercialisation, cosmétique, ATC
+src: douane,circcosm
+---
+> La liste douanière des documents cosmétiques comprend une autorisation temporaire d’importation et une autorisation temporaire de commercialisation. Ces documents permettent d’importer ou de commercialiser un produit pendant une période limitée, en attendant la décision finale sur l’enregistrement. Leur durée et leurs conditions sont fixées par l’AMMPS : vérifiez-les sur chaque document.
+## Deux documents distincts
+|Document|Ce qu’il permet en principe|
+|Autorisation temporaire d’importation|Faire entrer une marchandise pour une durée ou une quantité limitée|
+|Autorisation temporaire de commercialisation|Mettre le produit sur le marché pendant une période limitée|
+Des praticiens indiquent que l’autorisation temporaire de commercialisation est délivrée après validation du paiement et vaut un an, période pendant laquelle l’instruction se poursuit. Cette durée doit être lue sur le document lui-même.
+## Ce que l’instruction peut encore changer
+Pendant la validité du document temporaire, l’administration peut formuler des remarques ou demander des compléments. Si le dossier est finalement refusé, le produit ne peut plus être importé, et le stock déjà importé pose question. Ne surdimensionnez donc pas les commandes sur la base d’un document temporaire.
+## La gestion du stock
+1. Marquez dans le système les lots importés sous document temporaire.
+2. Suivez la date de fin de validité au même titre qu’une date de péremption.
+3. Répondez vite aux demandes de compléments : la circulaire laisse trois mois avant archivage.
+4. Prévoyez un plan si le certificat définitif tarde : réduire les commandes, prioriser les références clés.
+## Les erreurs à éviter
+- considérer le document temporaire comme définitif ;
+- importer une référence non listée sur le document ;
+- oublier que l’étiquetage doit déjà être conforme.
+? L’autorisation temporaire remplace-t-elle le certificat d’enregistrement ?
+= Non, elle permet d’agir pendant une période limitée en attendant le certificat. La décision finale peut encore être défavorable.
+? Combien de temps vaut l’autorisation temporaire de commercialisation ?
+= La durée figure sur le document délivré. Des praticiens citent un an ; fiez-vous au document et aux consignes de l’AMMPS.
+? Peut-on renouveler une autorisation temporaire ?
+= Interrogez l’AMMPS : l’objectif est d’obtenir le certificat définitif pendant la validité du document.
+
+@@ attestation-depot-cosmetique-douane
+t: Attestation de dépôt d’un dossier cosmétique : utilisation en douane
+s: Attestation de dépôt cosmétique et dédouanement
+d: L’attestation de dépôt prouve qu’un dossier a été déposé. Elle fait partie des documents cosmétiques acceptés par la douane : quand et comment l’utiliser.
+c: cosmetiques
+k: attestation de dépôt, cosmétique, douane, dossier
+src: douane,tarkhiss
+---
+> L’attestation de dépôt est la preuve qu’un dossier d’enregistrement ou de renouvellement a été déposé auprès de l’autorité sanitaire. La circulaire douanière n° 6546/311 la cite parmi les documents acceptés pour les cosmétiques. Elle n’est utile que si elle couvre exactement les références importées et si son usage en douane est admis pour votre situation.
+## Une preuve, pas une autorisation définitive
+L’attestation de dépôt montre que la démarche est en cours. Elle ne préjuge pas de la décision. Son intérêt principal est d’éviter une rupture d’importation pendant l’instruction, notamment lors d’un renouvellement déposé dans les délais.
+## Les conditions pratiques
+|Point|À vérifier|
+|Références|Toutes les références de la facture figurent dans l’attestation|
+|Titulaire|L’importateur est le déposant|
+|Date|Dépôt antérieur à l’importation|
+|Usage|Situation admise par l’AMMPS et la douane (nouvel enregistrement, renouvellement)|
+## Avec TARKHISS
+Le dépôt en ligne et le suivi en temps réel facilitent l’obtention de la preuve de dépôt. Conservez le document téléchargé et la référence du dossier dans le dossier d’importation transmis au transitaire.
+## Le bon usage
+1. Déposez le renouvellement au moins 90 jours avant l’échéance pour disposer de l’attestation à temps.
+2. Informez le transitaire avant l’arrivée de la marchandise.
+3. Ne comptez pas sur l’attestation pour une référence modifiée : la variation doit être déclarée.
+Voir aussi [la liste des documents au dédouanement](@documents-ammps-dedouanement-liste).
+? L’attestation de dépôt suffit-elle toujours ?
+= Elle figure dans la liste acceptée, mais son utilisation dépend du type de démarche et des consignes en vigueur. Confirmez avec l’AMMPS et votre transitaire.
+? Où obtient-on l’attestation de dépôt ?
+= Auprès de l’autorité sanitaire lors du dépôt ; pour les cosmétiques, via la plateforme TARKHISS.
+? L’attestation a-t-elle une durée de validité ?
+= Vérifiez les mentions du document : elle accompagne une instruction en cours et ne remplace pas le certificat final.
+
+@@ cosmetiques-cannabis-cbd-anrac
+t: Cosmétiques au CBD et au cannabis au Maroc : ANRAC, THC zéro et enregistrement
+s: Cosmétiques au CBD au Maroc : ANRAC et enregistrement
+d: Fabriquer, importer ou exporter un cosmétique à base de cannabis : autorisation ANRAC, analyses CBD et THC, étiquetage et restrictions publicitaires.
+c: cosmetiques
+k: cosmétique CBD, cannabis, ANRAC, THC
+src: circcosm,anrac
+---
+> Un cosmétique à base d’extraits de cannabis est admis au Maroc dans le cadre de la loi n° 13-21 sur les usages licites du cannabis. Il faut une autorisation de l’ANRAC pour l’activité, des analyses d’un laboratoire reconnu par l’ANRAC montrant l’absence totale de THC, des mentions d’étiquetage spécifiques, et l’avis d’un comité technique réunissant l’autorité sanitaire et l’ANRAC.
+## Les conditions de fond
+La circulaire de 2023 pose trois restrictions :
+- le produit ne peut pas avoir de propriétés thérapeutiques ou prophylactiques ;
+- la présence de delta 9-tétrahydrocannabinol (THC) est interdite : aucune trace dans le produit fini, preuve par bulletins d’un laboratoire reconnu par l’ANRAC ;
+- la publicité ne doit pas entretenir de confusion avec le cannabis récréatif.
+## Les pièces supplémentaires du dossier
+|Pièce|Détail|
+|Autorisation ANRAC|Précisant l’activité : fabrication, transformation, commercialisation|
+|Fiche technique et fiche de sécurité de la matière première|Dérivé de cannabis utilisé|
+|Bulletin d’analyse du produit fini|Dosage du CBD et du THC, laboratoire reconnu ANRAC|
+|Bulletin d’analyse de l’extrait|Dosage du CBD|
+|Déclaration sur l’honneur légalisée|THC fixé à zéro pour tous les lots|
+|Étude de stabilité|Protocole, spécifications, méthodes, résultats, conclusion|
+## Le comité technique consultatif
+Les demandes sont instruites par l’autorité sanitaire puis examinées par un comité réunissant ses représentants et ceux de l’ANRAC, qui peut demander tout document complémentaire. Le certificat est délivré pour cinq ans sur la base de son avis.
+## L’étiquetage spécifique
+En plus des mentions habituelles : numéro(s) d’autorisation ANRAC, nom et quantité de la matière utilisée, expéditeur et destinataire, mention « produit de cannabis » ou logo, et emplacement du futur numéro d’enregistrement. L’usage de la mention ou du logo est interdit pour un produit non obtenu conformément à la loi 13-21.
+## Transfert et export
+Le transfert d’un certificat exige l’autorisation de transformation ANRAC du bénéficiaire ; le CVL d’export, l’autorisation d’exportation ANRAC.
+? Un cosmétique au CBD importé d’Europe peut-il être vendu au Maroc ?
+= Il doit être enregistré avec les pièces propres aux produits de cannabis, dont l’autorisation ANRAC et des analyses d’un laboratoire reconnu par l’ANRAC montrant l’absence de THC.
+? Une trace de THC est-elle tolérée ?
+= Non, la circulaire interdit toute trace de THC dans le produit fini.
+? Peut-on revendiquer un effet apaisant contre une maladie de peau ?
+= Non, un cosmétique au cannabis ne peut pas avoir de propriétés thérapeutiques ou prophylactiques.
+
+@@ substances-interdites-cosmetiques-annexes
+t: Substances interdites et restreintes dans les cosmétiques au Maroc
+s: Substances interdites dans les cosmétiques au Maroc
+d: La circulaire marocaine renvoie aux annexes du règlement européen 1223/2009 : substances interdites, restreintes, colorants, conservateurs et filtres UV.
+c: cosmetiques
+k: substances interdites, annexes 1223/2009, conservateurs, colorants
+src: circcosm,ue1223
+---
+> Au Maroc, la composition des cosmétiques est appréciée au regard des annexes du règlement européen (CE) n° 1223/2009, avec leurs mises à jour : substances interdites, substances restreintes, colorants, conservateurs et filtres UV admis. Les substances cancérogènes, mutagènes ou toxiques pour la reproduction sont interdites. Un produit conforme au droit européen à jour part donc avec une base solide.
+## Les listes de référence
+|Annexe du règlement 1223/2009|Contenu|
+|Annexe II|Substances interdites|
+|Annexe III|Substances soumises à restrictions (concentration, usage, avertissements)|
+|Annexe IV|Colorants admis|
+|Annexe V|Conservateurs admis|
+|Annexe VI|Filtres ultraviolets admis|
+La circulaire marocaine cite ces annexes « avec les modifications et les mises à jour apportées au fur et à mesure » : c’est la version à jour qui compte, pas celle de l’année de formulation du produit.
+## Les règles qui en découlent
+- aucun ingrédient de l’annexe II ;
+- les ingrédients de l’annexe III dans les limites et conditions prévues, avec les avertissements requis sur l’étiquette ;
+- seuls les colorants, conservateurs et filtres listés, utilisés comme tels et dans les conditions prévues ;
+- règles particulières pour les colorations capillaires.
+La circulaire cite aussi la norme marocaine NM 03.5.150.
+## Le risque des formules anciennes
+Les annexes européennes évoluent régulièrement : des substances sont interdites ou plafonnées. Un produit stocké ou formulé il y a plusieurs années peut ne plus être conforme. À chaque renouvellement, demandez au fabricant une confirmation de conformité aux annexes à jour.
+## Les produits à risque
+Produits éclaircissants, teintures, produits pour enfants, cosmétiques achetés hors circuits contrôlés : ce sont les familles où les écarts de composition sont les plus fréquents. Pour ces produits, exigez la formule complète et vérifiez chaque ingrédient.
+? Un produit conforme au droit européen est-il automatiquement accepté ?
+= C’est une base solide puisque la circulaire renvoie aux annexes européennes, mais le produit doit aussi respecter les autres exigences marocaines : enregistrement, étiquetage, pièces du dossier.
+? Qui vérifie la conformité des ingrédients ?
+= Le fabricant et l’évaluateur de sécurité en premier lieu ; l’importateur doit s’assurer que cette vérification existe pour la formule exacte.
+? Les annexes changent-elles ?
+= Oui, la circulaire vise les annexes avec leurs mises à jour successives.
+
+@@ importer-parfums-maroc
+t: Importer des parfums au Maroc : statut, enregistrement et stockage
+s: Importer des parfums au Maroc : démarches AMMPS
+d: Eaux de parfum, eaux de Cologne, huiles parfumées : les parfums sont des cosmétiques. Enregistrement, étiquetage, transport et stockage d’un produit inflammable.
+c: cosmetiques
+k: importer parfum Maroc, eau de parfum, cosmétique, inflammable
+src: circcosm
+---
+> Les parfums sont des produits cosmétiques : la circulaire de 2023 les classe dans la catégorie « produits de parfums » (parfum, eau de Cologne, parfum solide, pâte, poudre, huile parfumée pour le corps). Leur importation suit donc le circuit cosmétique : établissement déclaré, enregistrement par référence, étiquetage conforme. Leur forte teneur en alcool impose en plus des précautions de transport et de stockage.
+## Le découpage en références
+Chaque combinaison de fragrance et de contenance est une référence : une eau de parfum en 30, 50 et 100 ml représente trois références. Les coffrets associant plusieurs produits vendus séparément ailleurs doivent être analysés au cas par cas.
+## L’étiquetage
+Toutes les mentions obligatoires s’appliquent, en arabe et/ou en français. La date de durabilité n’est pas obligatoire si la durabilité dépasse 30 mois, mais la durée après ouverture doit alors être indiquée lorsque le concept est pertinent. Les allergènes de parfum soumis à mention dans les annexes européennes doivent apparaître dans la liste des ingrédients.
+## Transport : un produit inflammable
+|Mode|Point d’attention|
+|Maritime|Classement marchandises dangereuses selon la teneur en alcool et le conditionnement|
+|Aérien|Restrictions fortes, quantités limitées|
+|Routier et dernier kilomètre|Information du transporteur, emballage adapté|
+## Stockage
+- zone ventilée, à l’abri de la chaleur et de la lumière directe ;
+- éloignement des sources d’ignition, extincteurs adaptés ;
+- hauteur de stockage et quantités compatibles avec les règles de sécurité du bâtiment ;
+- produit de forte valeur : zone sécurisée, inventaires tournants fréquents.
+Voir [la température de stockage en été](@temperature-stockage-cosmetiques-ete).
+## Le piège de la contrefaçon
+Le parfum est une catégorie très contrefaite. L’attestation du fabricant autorisant votre société et la traçabilité par lot protègent votre circuit ; refusez tout lot sans documents cohérents.
+? Un parfum d’intérieur relève-t-il de l’AMMPS ?
+= Un parfum d’ambiance n’est pas appliqué sur le corps, il ne répond donc pas à la définition du cosmétique. Vérifiez son statut et les règles de sécurité chimique applicables.
+? Les testeurs de parfum doivent-ils être enregistrés ?
+= Ils correspondent à la référence vendue ; vérifiez avec l’AMMPS le traitement des testeurs et échantillons distribués en magasin.
+? Faut-il une date de péremption sur un parfum ?
+= Pas si sa durabilité minimale dépasse 30 mois ; la durée après ouverture est alors indiquée quand elle est pertinente.
+
+@@ produits-solaires-filtres-uv-import
+t: Importer des produits solaires au Maroc : filtres UV et allégations
+s: Produits solaires : importer au Maroc (filtres UV)
+d: Crèmes, laits et sticks solaires sont des cosmétiques. Filtres UV admis, allégations de protection et stockage d’un produit sensible à la chaleur.
+c: cosmetiques
+k: produit solaire, filtre UV, crème solaire, importation Maroc
+src: circcosm,ue1223
+---
+> Les produits solaires (lait, huile, gel, lotion, stick, crème) figurent dans la catégorie « produits pour la peau » de la circulaire de 2023. Ils suivent le circuit cosmétique, avec deux exigences fortes : n’utiliser que les filtres ultraviolets admis par l’annexe VI du règlement européen 1223/2009, dans les conditions prévues, et pouvoir prouver le niveau de protection revendiqué.
+## Les filtres UV
+La circulaire n’admet que les filtres UV listés et utilisés comme tels, aux concentrations prévues. Un filtre absent de la liste ou utilisé au-delà de la limite rend le produit non conforme. Les filtres « naturels » ou minéraux suivent la même règle.
+## Les allégations de protection
+|Allégation|Ce qu’il faut pouvoir prouver|
+|Indice SPF|Résultats de tests selon une méthode reconnue|
+|Protection UVA|Test spécifique|
+|« Résistant à l’eau »|Test après immersion|
+|« Pour bébé », « peaux sensibles »|Évaluation de sécurité adaptée au public|
+La circulaire exige les preuves de l’effet revendiqué quand la nature du produit le justifie : c’est typiquement le cas d’un solaire.
+## Le calendrier saisonnier
+Les solaires se vendent sur une saison courte. Un enregistrement qui arrive en juillet fait perdre l’année. Déposez le dossier à l’automne ou en hiver pour importer au printemps.
+## Stockage et dates
+Les filtres et les émulsions se dégradent à la chaleur. Évitez les conteneurs qui stationnent au soleil, stockez dans un local tempéré, appliquez le FEFO et suivez les invendus de fin de saison : leur date doit couvrir la saison suivante s’ils sont conservés. Voir [la température de stockage](@temperature-stockage-cosmetiques-ete).
+? Un SPF calculé par le fabricant suffit-il ?
+= Le niveau de protection est une allégation qui doit être prouvée par des tests ; demandez les rapports au fabricant.
+? Les écrans solaires pour enfants ont-ils des règles particulières ?
+= Ils suivent le même circuit, mais l’évaluation de la sécurité doit tenir compte de ce public.
+? Peut-on vendre les invendus l’année suivante ?
+= Oui si la date et les conditions de conservation le permettent et si le certificat est toujours valide.
+
+@@ teintures-capillaires-import-maroc
+t: Importer des teintures capillaires au Maroc : règles et précautions
+s: Teintures capillaires : importer au Maroc
+d: Colorations, décolorants, défrisants : des cosmétiques à risque, avec colorants listés, avertissements obligatoires et kits enregistrés sous une seule référence.
+c: cosmetiques
+k: teinture capillaire, coloration, défrisant, importation
+src: circcosm,ue1223
+---
+> Les teintures capillaires (décolorant, éclaircissant, crème ou shampooing colorant, décapant, neutralisant) et les produits coiffants techniques (permanente, défrisant) sont des cosmétiques. La circulaire leur consacre une règle spécifique : seuls les colorants capillaires admis par les annexes européennes, dans leurs conditions, sont autorisés. Un kit de teinture dont les composants ne se vendent pas séparément est enregistré sous une seule référence.
+## Les colorants capillaires
+La circulaire interdit les colorants destinés aux cheveux ou au système pileux du visage (hors cils) qui ne figurent pas dans la liste admise, ou qui ne sont pas utilisés dans les conditions prévues. Plusieurs ingrédients de coloration sont soumis à des concentrations maximales et à des avertissements obligatoires, notamment sur le risque allergique.
+## Les avertissements sur l’étiquette
+Les annexes européennes prévoient des mentions comme la recommandation de test préalable, l’interdiction d’usage sur les sourcils et cils, les précautions de rinçage. Ces avertissements font partie des « précautions particulières d’emploi » et doivent être rédigés en arabe et/ou en français. Une traduction imprécise est un risque réel pour le consommateur.
+## Les kits
+|Produit|Enregistrement|
+|Kit oxydant + colorant + soin, non vendus séparément|Une seule référence|
+|Gamme de 20 nuances|20 références|
+|Oxydant vendu seul en salon|Référence distincte|
+## Usage professionnel
+Les produits réservés aux coiffeurs portent la mention adaptée et suivent un circuit de distribution professionnel. Ils restent des cosmétiques à enregistrer.
+## Stockage
+Les oxydants (eau oxygénée) sont incompatibles avec certains produits : séparez-les, protégez-les de la chaleur et suivez les fiches de données de sécurité.
+? Un défrisant est-il un cosmétique ?
+= Oui, la circulaire le classe parmi les produits coiffants.
+? Chaque nuance doit-elle être enregistrée ?
+= Oui, la nuance distingue la référence ; chaque teinte est une référence.
+? Le kit de teinture est-il une référence ou plusieurs ?
+= Un produit composé d’éléments qui ne peuvent être commercialisés séparément peut être enregistré sous une même référence.

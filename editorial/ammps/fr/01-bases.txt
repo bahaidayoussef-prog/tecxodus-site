@@ -1,0 +1,384 @@
+@@ ammps-role-importateurs-maroc
+t: AMMPS : quel rôle pour les importateurs au Maroc ?
+s: AMMPS : son rôle pour les importateurs au Maroc
+d: Ce que l’Agence marocaine du médicament et des produits de santé contrôle à l’import : produits concernés, documents délivrés et points à vérifier.
+c: bases
+k: AMMPS, importateur, produits de santé, Maroc
+src: loi1022,tarkhiss,douane,portail
+---
+> L’AMMPS est l’autorité qui enregistre et autorise les médicaments et produits de santé au Maroc. Pour un importateur, elle délivre les documents sans lesquels la douane ne libère pas la marchandise : certificat d’enregistrement, attestation de dépôt, autorisation d’importation ou attestation de négativité selon le produit.
+## Une agence qui a repris les missions de la DMP
+L’Agence marocaine du médicament et des produits de santé (AMMPS) a été créée par la loi n° 10-22, promulguée par le dahir n° 1-23-54 du 12 juillet 2023. Elle reprend les missions de l’ancienne Direction du médicament et de la pharmacie (DMP) du ministère de la Santé. Dans les échanges avec les fournisseurs, les transitaires ou les douaniers, on entend encore souvent « certificat DMP » : il s’agit des mêmes démarches, traitées aujourd’hui par l’agence. Nous détaillons ce changement dans [DMP ou AMMPS : ce qui a changé](@dmp-ammps-ce-qui-a-change).
+## Les produits qui passent par l’AMMPS
+Pour un importateur, l’AMMPS intervient sur plusieurs familles de produits, chacune avec son propre circuit :
+- **médicaments** à usage humain, matières premières et articles de conditionnement pharmaceutiques ;
+- **dispositifs médicaux**, régis par la loi n° 84-12 ;
+- **réactifs de diagnostic in vitro** ;
+- **produits cosmétiques et d’hygiène corporelle**, encadrés par la circulaire du 25 octobre 2023 ;
+- **articles de puériculture** soumis à homologation ;
+- **compléments alimentaires**, enregistrés selon une circulaire conjointe avec le ministère de l’Agriculture.
+Les denrées alimentaires ordinaires et les médicaments vétérinaires relèvent de l’ONSSA, pas de l’AMMPS. Le premier travail consiste donc à [qualifier correctement le produit](@qualifier-produit-cosmetique-medicament-dispositif).
+## Ce que l’AMMPS délivre à l’importateur
+La circulaire douanière n° 6546/311 du 1er mars 2024 liste les documents que la douane accepte pour libérer un produit de santé. Pour les cosmétiques, par exemple : certificat d’enregistrement, attestation de dépôt, autorisation temporaire d’importation, autorisation d’importation des échantillons, certificat de vente libre, attestation de déclaration des matières premières et autorisation temporaire de commercialisation. Pour les dispositifs médicaux : certificat d’enregistrement, attestation de dépôt, attestation de dépôt de renouvellement, autorisation exceptionnelle d’importation et visa de facture. La liste complète est reprise dans [notre guide des documents AMMPS au dédouanement](@documents-ammps-dedouanement-liste).
+## Deux niveaux de contrôle : l’entreprise et le produit
+L’AMMPS contrôle d’abord l’entreprise, puis chaque produit.
+|Niveau|Ce qui est demandé|Exemple|
+|L’établissement|Déclaration ou autorisation préalable de l’activité|Déclaration d’un établissement d’importation de cosmétiques|
+|Le produit|Enregistrement, AMM ou homologation|Certificat d’enregistrement d’une gamme de shampooings|
+|L’expédition|Document présenté à la douane|Certificat valide, attestation de dépôt ou autorisation d’importation|
+Un importateur qui n’a pas déclaré son établissement ne peut pas enregistrer de produit. Et un produit enregistré au nom d’une autre société ne peut pas être importé par vous sans transfert ou accord prévu par les textes.
+## TARKHISS, le guichet numérique
+Depuis le 31 mars 2026, la plateforme TARKHISS dématérialise les démarches, en commençant par les cosmétiques et l’hygiène corporelle : déclaration d’activité, enregistrement, renouvellement, autorisations d’importation et certificats de libre vente. L’extension aux autres produits de santé, dont les médicaments, est progressive. Voir [notre guide TARKHISS](@plateforme-tarkhiss-ammps-guide).
+## Ce que l’importateur doit organiser de son côté
+L’AMMPS délivre des documents, mais c’est l’importateur qui en porte la cohérence : la référence importée doit correspondre exactement à la référence enregistrée (nom, contenance, nuance, fabricant), le certificat doit être valide à la date de dédouanement et le stock doit rester traçable par lot pour répondre à un rappel. Ces points se jouent autant dans l’entrepôt que dans le dossier réglementaire.
+? L’AMMPS remplace-t-elle la Direction du médicament et de la pharmacie ?
+= Oui. La loi n° 10-22 a créé l’AMMPS, qui reprend les missions de la DMP. Les anciennes appellations restent courantes dans les documents et chez les opérateurs.
+? Faut-il passer par l’AMMPS pour importer des cosmétiques ?
+= Oui. L’établissement importateur doit être déclaré et chaque produit cosmétique doit disposer d’un certificat d’enregistrement, ou d’un document temporaire accepté par la douane, avant sa mise sur le marché.
+? Les compléments alimentaires relèvent-ils de l’AMMPS ou de l’ONSSA ?
+= Leur enregistrement repose sur une circulaire conjointe des ministères de la Santé et de l’Agriculture, avec un comité réunissant la Santé et l’ONSSA. Faites confirmer le circuit applicable à votre produit avant de commander.
+
+@@ dmp-ammps-ce-qui-a-change
+t: DMP ou AMMPS : ce qui a changé pour les opérateurs
+s: DMP ou AMMPS : ce qui a changé pour les opérateurs
+d: Certificat DMP, enregistrement AMMPS : pourquoi les deux noms coexistent, ce qui change dans les démarches et comment lire vos anciens documents.
+c: bases
+k: DMP, AMMPS, Direction du médicament, certificat
+src: loi1022,tarkhiss,douane
+---
+> La DMP était une direction du ministère de la Santé ; l’AMMPS est une agence créée par la loi n° 10-22 qui en a repris les missions. Pour l’opérateur, les familles de produits et la logique des dossiers restent les mêmes, mais le guichet change et les démarches passent progressivement sur la plateforme TARKHISS.
+## Pourquoi on parle encore de « certificat DMP »
+Pendant des années, les produits de santé étaient enregistrés par la Direction du médicament et de la pharmacie. Les circulaires, les modèles de formulaires et les certificats portent son nom, par exemple la circulaire du 25 octobre 2023 sur les cosmétiques, signée « D/DMP ». Les fournisseurs étrangers, les transitaires et les clients continuent donc à demander un « certificat DMP » ou un « enregistrement DMP ». Dans la pratique, il s’agit des démarches traitées aujourd’hui par l’AMMPS.
+## Ce que la loi 10-22 a changé
+La loi n° 10-22, promulguée par le dahir n° 1-23-54 du 12 juillet 2023, crée l’Agence marocaine du médicament et des produits de santé, un établissement public doté de l’autonomie financière. L’objectif affiché est de regrouper l’enregistrement, l’autorisation, le contrôle et la vigilance des produits de santé dans une structure dédiée.
+|Avant|Aujourd’hui|
+|Direction du médicament et de la pharmacie (DMP), direction du ministère|AMMPS, agence publique dédiée|
+|Dépôts papier et électroniques|Dématérialisation via TARKHISS, en commençant par les cosmétiques|
+|« Certificat DMP »|Certificat d’enregistrement délivré dans le cadre de l’AMMPS|
+## Vos anciens certificats restent-ils valables ?
+Un certificat d’enregistrement reste lié à sa date de validité, pas au nom de l’administration qui l’a signé. Un certificat cosmétique est valable cinq ans ; un certificat de dispositif médical aussi, selon le décret n° 2-14-607. Ce qui compte au dédouanement, c’est que le document figure dans la liste acceptée par la douane et qu’il soit en cours de validité. La circulaire douanière n° 6546/311 rappelle d’ailleurs que la tolérance accordée aux documents expirés a pris fin le 31 décembre 2023.
+## Ce qui change dans votre organisation
+1. **Mettre à jour vos modèles** : courriers et attestations adressés à l’agence plutôt qu’à l’ancienne direction, sauf consigne contraire du formulaire en vigueur.
+2. **Créer vos accès numériques** : la plateforme TARKHISS centralise les demandes cosmétiques depuis le 31 mars 2026. Voir [préparer son dossier numérique](@preparer-dossier-numerique-tarkhiss).
+3. **Recenser vos certificats** : date d’expiration, références couvertes, titulaire. Le renouvellement cosmétique se dépose au moins 90 jours avant l’échéance.
+4. **Former vos interlocuteurs** : vos commerciaux et votre transitaire doivent savoir que « DMP » et « AMMPS » désignent le même circuit.
+## Les textes de fond n’ont pas disparu
+La création de l’agence ne réécrit pas les règles produits. La loi n° 17-04 encadre toujours les médicaments, la loi n° 84-12 les dispositifs médicaux, et la circulaire de 2023 l’enregistrement des cosmétiques. Une réforme du code du médicament est par ailleurs en cours d’examen : voir [la réforme de la loi 17-04](@reforme-code-medicament-projet-27-26).
+? Un certificat signé par la DMP est-il encore accepté en douane ?
+= Oui s’il est en cours de validité et qu’il correspond au produit importé. C’est la validité et la conformité de la référence qui comptent, pas le nom de la direction signataire.
+? Dois-je réenregistrer mes produits auprès de l’AMMPS ?
+= Non, la création de l’agence n’impose pas à elle seule un nouvel enregistrement. Le renouvellement intervient à l’échéance du certificat ou en cas de modification majeure.
+? Où se font les démarches aujourd’hui ?
+= Pour les cosmétiques et l’hygiène corporelle, sur la plateforme TARKHISS depuis le 31 mars 2026. Pour les autres produits, vérifiez sur le portail de l’AMMPS le canal ouvert à la date de votre dépôt.
+
+@@ plateforme-tarkhiss-ammps-guide
+t: Plateforme TARKHISS de l’AMMPS : ce qu’elle permet
+s: TARKHISS (AMMPS) : démarches en ligne et calendrier
+d: Lancée le 31 mars 2026, TARKHISS dématérialise les démarches des cosmétiques puis des autres produits de santé. Ce qu’on peut y faire et comment s’y préparer.
+c: bases
+k: TARKHISS, AMMPS, démarches en ligne, cosmétiques
+src: tarkhiss,santeactu,portail
+---
+> TARKHISS est la plateforme numérique de l’AMMPS lancée le 31 mars 2026. Sa première phase couvre les cosmétiques et produits d’hygiène corporelle : déclaration d’activité, enregistrement et renouvellement des certificats, demandes d’autorisation d’importation et certificats de libre vente. Les autres produits de santé doivent suivre progressivement.
+## Pourquoi TARKHISS
+L’AMMPS a lancé TARKHISS (« autorisation » en arabe) à Rabat, sous la présidence du ministre de la Santé et de la Protection sociale. L’objectif annoncé : harmoniser et standardiser les démarches, réduire les délais, renforcer la traçabilité des dossiers et permettre aux opérateurs de suivre l’avancement en temps réel. Le segment cosmétique et hygiène corporelle, choisi pour démarrer, concerne près de 3 500 opérateurs.
+## Ce qu’on peut faire dans la première phase
+|Démarche|Pour qui|Article détaillé|
+|Déclaration d’activité de l’établissement|Fabricant, importateur, exportateur|[Déclarer son établissement](@declaration-etablissement-cosmetique-ammps)|
+|Enregistrement d’un produit|Titulaire marocain du produit|[Enregistrer un cosmétique](@enregistrement-produit-cosmetique-etapes)|
+|Renouvellement du certificat|Titulaire du certificat|[Renouveler à temps](@renouvellement-certificat-cosmetique-90-jours)|
+|Autorisation d’importation de matières premières|Fabricant local|[Importer des matières premières](@autorisation-import-matieres-premieres-cosmetiques)|
+|Certificat de libre vente|Fabricant exportateur|[Obtenir un CVL](@certificat-vente-libre-cosmetique)|
+## Ce que la plateforme ne change pas
+TARKHISS change le canal, pas le fond. Les pièces demandées restent celles des textes : pour un cosmétique importé, l’attestation de déclaration de la société, la fiche signalétique, l’autorisation de mise en vente dans le pays d’origine, l’accusé de réception de la fiche de sécurité du Centre antipoison, le certificat BPF ISO 22716 ou équivalent, la photo et la maquette, etc. Un dossier incomplet en ligne reste incomplet. La circulaire de 2023 prévoit d’ailleurs un délai de trois mois pour compléter un dossier après courrier de l’administration, faute de quoi il est archivé.
+## Comment se préparer avant la connexion
+1. Rassembler les documents de la société (statuts, registre de commerce, ICE, CNSS le cas échéant) en PDF lisibles et certifiés lorsque c’est demandé.
+2. Désigner la personne qui déposera et suivra les dossiers, et celle chargée de la cosmétovigilance.
+3. Numériser les documents des fournisseurs étrangers avec leurs visas ou légalisations.
+4. Construire un tableau des références : marque, désignation, fonction, contenance, nuance ou parfum. C’est la base de l’enregistrement « par référence ».
+Nous détaillons cette préparation dans [préparer son dossier numérique TARKHISS](@preparer-dossier-numerique-tarkhiss).
+## Et pour les autres produits ?
+Le déploiement doit être étendu à l’ensemble des produits de santé, médicaments compris, par étapes. Tant que votre famille de produits n’est pas ouverte sur la plateforme, suivez le canal indiqué par l’AMMPS sur son portail et conservez les preuves de dépôt : l’attestation de dépôt fait partie des documents que la douane peut accepter.
+? Quelle est la date de lancement de TARKHISS ?
+= La plateforme a été lancée par l’AMMPS le 31 mars 2026 à Rabat.
+? TARKHISS concerne-t-elle les dispositifs médicaux ?
+= La première phase couvre les cosmétiques et l’hygiène corporelle. L’extension aux autres produits de santé est annoncée de façon progressive : vérifiez le périmètre ouvert à la date de votre démarche.
+? Peut-on suivre un dossier en ligne ?
+= Oui, le suivi en temps réel de l’avancement des dossiers fait partie des objectifs annoncés de la plateforme.
+
+@@ preparer-dossier-numerique-tarkhiss
+t: Préparer son dossier numérique avant un dépôt TARKHISS
+s: Préparer son dossier numérique pour TARKHISS
+d: Formats, nommage, certifications, tableau des références : la préparation qui évite les allers-retours sur la plateforme TARKHISS de l’AMMPS.
+c: bases
+k: TARKHISS, dossier numérique, AMMPS, préparation
+src: tarkhiss,circcosm
+---
+> Un dépôt en ligne réussi se prépare hors ligne : documents de la société à jour, pièces des fournisseurs visées, un fichier par pièce clairement nommé, et un tableau des références identique à l’étiquette. La plateforme accélère le traitement, mais ne corrige pas un dossier incohérent.
+## 1. Le socle société
+La circulaire cosmétiques du 25 octobre 2023 fixe les pièces de la déclaration d’établissement : copie certifiée conforme des statuts, copie certifiée conforme de l’extrait du registre de commerce, Identifiant commun de l’entreprise (ICE), attestation d’affiliation CNSS le cas échéant, liste des moyens humains et matériels, liste de tous les produits importés ou fabriqués, et déclaration sur l’honneur de signaler toute modification. Préparez ces pièces une fois, en version récente : un extrait de registre de commerce trop ancien est une cause classique de demande de complément.
+## 2. Les pièces fournisseurs
+Pour un produit importé, plusieurs pièces viennent de l’étranger : autorisation de mise en vente dans le pays d’origine visée par l’autorité compétente, attestation du fabricant autorisant votre société à commercialiser le produit, certificat BPF ISO 22716 ou équivalent. Demandez-les dès la négociation commerciale, avec les visas requis. Un fournisseur qui ne peut pas fournir ces documents n’est pas un fournisseur exploitable pour le marché marocain.
+## 3. Le tableau des références
+L’enregistrement cosmétique se fait par référence : un nom de marque, une désignation, une fonction, une contenance et une nuance ou un parfum. Construisez un tableau avec une ligne par référence :
+|Marque|Désignation|Fonction|Contenance|Nuance / parfum|Catégorie (annexe E)|
+|Exemple|Shampooing|Nettoyant cheveux|250 ml|Amande|Produits capillaires|
+|Exemple|Shampooing|Nettoyant cheveux|500 ml|Amande|Produits capillaires|
+Deux contenances = deux références. Ce tableau sert ensuite à la fiche signalétique, au contrôle des étiquettes et au paramétrage du stock dans l’entrepôt.
+## 4. Le nommage et le format des fichiers
+- un fichier PDF par pièce, lisible, non protégé par mot de passe ;
+- un nom explicite : « 03_attestation-fabricant_marque_2026.pdf » plutôt que « scan001.pdf » ;
+- les pièces signées, datées et cachetées par le représentant légal quand le texte l’exige ;
+- les traductions en français ou en arabe lorsque l’original est dans une autre langue, si le formulaire le demande.
+## 5. La quittance et le suivi
+La demande d’enregistrement comprend la copie de la quittance de paiement de la rémunération du service rendu. Gardez la preuve de paiement et les accusés de dépôt dans le même dossier que les pièces : l’attestation de dépôt peut être demandée par la douane pendant l’instruction.
+## 6. Le calendrier
+Comptez le temps de collecte des pièces étrangères, souvent plus long que l’instruction elle-même. Voir [notre rétroplanning d’importation](@retroplanning-importation-produit-sante).
+? Faut-il encore déposer en papier ?
+= La circulaire de 2023 prévoyait un dépôt papier et électronique. Avec TARKHISS, la démarche cosmétique est dématérialisée : suivez les consignes affichées sur la plateforme à la date du dépôt.
+? Une fiche signalétique peut-elle couvrir plusieurs références ?
+= Oui, la fiche signalétique peut contenir toutes les références d’une même gamme objet de la demande.
+? Que se passe-t-il si une pièce manque ?
+= L’administration demande un complément. La circulaire de 2023 accorde trois mois à compter du courrier pour compléter, faute de quoi le dossier est archivé et doit être redéposé.
+
+@@ produits-relevant-ammps-liste
+t: Quels produits relèvent de l’AMMPS à l’importation ?
+s: Quels produits relèvent de l’AMMPS à l’import ?
+d: Médicaments, dispositifs médicaux, réactifs, cosmétiques, puériculture, compléments : les produits contrôlés par l’AMMPS et ceux des autres autorités.
+c: bases
+k: produits de santé, AMMPS, champ d’application, importation
+src: douane,circcosm,loi8412,onssa
+---
+> Relèvent de l’AMMPS à l’importation : les médicaments humains et leurs matières premières, les dispositifs médicaux, les réactifs de diagnostic in vitro, les cosmétiques et produits d’hygiène corporelle, les articles de puériculture soumis à homologation et, dans un cadre conjoint, les compléments alimentaires. Les aliments courants et les médicaments vétérinaires relèvent de l’ONSSA.
+## La carte des familles de produits
+La circulaire douanière n° 6546/311 du 1er mars 2024 organise ses documents par famille. C’est la meilleure carte disponible du périmètre vu par la douane.
+|Famille|Texte de référence|Document type à l’import|
+|Médicaments humains|Loi n° 17-04|AMM à l’importation, autorisation spécifique, visa sanitaire|
+|Dispositifs médicaux|Loi n° 84-12|Certificat d’enregistrement, attestation de dépôt|
+|Réactifs de diagnostic in vitro|Textes produits de santé|Certificat d’enregistrement, visa de facture|
+|Cosmétiques et hygiène corporelle|Circulaire du 25 octobre 2023|Certificat d’enregistrement, autorisation temporaire|
+|Articles de puériculture|Homologation|Attestation d’homologation|
+|Produits non soumis à enregistrement|—|Attestation de négativité|
+## Les produits qui n’y relèvent pas
+- **Denrées alimentaires ordinaires** : sécurité sanitaire gérée par l’ONSSA.
+- **Médicaments et intrants vétérinaires** : circuit ONSSA, même si la douane mentionne l’AMM vétérinaire dans sa liste de documents.
+- **Produits industriels** (électroménager, jouets, textiles…) : contrôle de conformité du ministère de l’Industrie, sauf s’ils ont une finalité médicale.
+## Les cas « frontière »
+Certains produits hésitent entre deux familles : un gel antiseptique (cosmétique désinfectant ou médicament ?), une crème revendiquant de soigner (cosmétique ou médicament ?), une bande de maintien (dispositif médical ou article de sport ?), un complément aux allégations thérapeutiques. La qualification dépend de la composition, de la fonction et surtout des allégations. Nous détaillons la méthode dans [qualifier un produit](@qualifier-produit-cosmetique-medicament-dispositif). Quand un produit n’est soumis à aucun enregistrement mais reste contrôlé à la frontière, l’[attestation de négativité](@attestation-negativite-produit-non-soumis) sert à le démontrer.
+## Pourquoi la qualification commande tout
+La famille détermine qui peut importer, quel dossier préparer, combien de temps prévoir et quelles règles de stockage appliquer. Un dispositif médical impose une déclaration d’établissement et la matériovigilance ; un cosmétique, une personne chargée de la cosmétovigilance et un étiquetage précis en arabe et/ou en français ; un médicament, un établissement pharmaceutique. Se tromper de famille, c’est préparer le mauvais dossier.
+? Les produits d’hygiène corporelle sont-ils traités comme les cosmétiques ?
+= Oui, la circulaire de 2023 encadre ensemble les produits cosmétiques et d’hygiène corporelle : même déclaration d’établissement et même logique d’enregistrement.
+? Un produit vétérinaire passe-t-il par l’AMMPS ?
+= Non, les médicaments et intrants vétérinaires relèvent de l’ONSSA.
+? Qui tranche quand le statut d’un produit est douteux ?
+= C’est l’AMMPS qui qualifie le produit. Pour un produit non soumis à enregistrement mais contrôlé à la frontière, elle peut délivrer une attestation de négativité.
+
+@@ qualifier-produit-cosmetique-medicament-dispositif
+t: Cosmétique, médicament ou dispositif médical : bien qualifier son produit
+s: Cosmétique, médicament ou dispositif médical ?
+d: La méthode pour qualifier un produit avant import au Maroc : définitions légales, rôle des allégations et exemples de produits frontière.
+c: bases
+k: qualification produit, cosmétique, médicament, dispositif médical
+src: circcosm,loi8412,loi1704
+---
+> On qualifie un produit en trois questions : où est-il appliqué, comment agit-il et que revendique-t-il ? Un cosmétique agit en surface pour nettoyer, parfumer, protéger ou embellir ; un dispositif médical a une finalité médicale sans action pharmacologique principale ; un produit présenté comme soignant ou prévenant une maladie tombe dans le champ du médicament.
+## Les définitions qui font foi
+**Cosmétique** (circulaire du 25 octobre 2023) : toute substance ou mélange destiné à être mis en contact avec les parties superficielles du corps (épiderme, systèmes pileux et capillaire, ongles, lèvres, organes génitaux externes) ou avec les dents et les muqueuses buccales, en vue, exclusivement ou principalement, de les nettoyer, parfumer, modifier leur aspect, protéger, maintenir en bon état ou corriger les odeurs corporelles. La circulaire exclut expressément les produits définis comme médicaments par la loi n° 17-04.
+**Dispositif médical** (loi n° 84-12, art. 1) : instrument, appareil, équipement, matière, produit ou article, y compris accessoires et logiciels, destiné à être utilisé chez l’homme à des fins médicales ou chirurgicales, dont l’action principale n’est obtenue ni par des moyens pharmacologiques ou immunologiques ni par métabolisme.
+**Médicament** (loi n° 17-04) : notamment tout produit présenté comme possédant des propriétés curatives ou préventives à l’égard des maladies humaines.
+## Les trois questions de tri
+1. **Où ?** Surface du corps ou cavité buccale : piste cosmétique. Intérieur du corps, plaie, usage invasif : piste dispositif ou médicament.
+2. **Comment ?** Action mécanique ou physique : piste dispositif. Action pharmacologique, immunologique ou métabolique : piste médicament.
+3. **Pour quoi ?** Embellir, nettoyer, parfumer : cosmétique. Diagnostiquer, traiter, compenser un handicap : dispositif ou médicament.
+## Exemples de produits frontière
+|Produit|Point de bascule|
+|Dentifrice|Cosmétique (soins dentaires) tant qu’il ne revendique pas de traiter une maladie|
+|Gel hydroalcoolique pour les mains|La circulaire prévoit une catégorie « antiseptiques et désinfectants peau » ; une revendication thérapeutique change la donne|
+|Crème « anti-acné »|Cosmétique si elle nettoie et améliore l’aspect ; médicament si elle prétend traiter la maladie|
+|Sérum physiologique nasal|Souvent dispositif médical : vérifier la classe et le statut chez le fabricant|
+|Shampooing antipoux|Selon le mode d’action : dispositif ou médicament|
+## Les allégations, piège numéro un
+La circulaire de 2023 interdit une dénomination qui crée une confusion avec un médicament ou une maladie. Un produit légitimement cosmétique peut donc devenir non conforme à cause de son packaging, de sa notice ou de sa publicité en ligne. Avant d’importer, relisez chaque mention : « soigne », « guérit », « traite », « cicatrise » sont des signaux d’alerte.
+## Comment sécuriser la qualification
+- demandez au fabricant le statut du produit dans son pays (cosmétique notifié, dispositif marqué avec sa classe, médicament autorisé) ;
+- alignez étiquette, notice et site web sur ce statut ;
+- en cas de doute, interrogez l’AMMPS avant la commande ; si le produit ne relève d’aucun enregistrement, demandez une [attestation de négativité](@attestation-negativite-produit-non-soumis).
+? Un produit naturel est-il forcément cosmétique ?
+= Non. L’origine des ingrédients ne détermine pas le statut : c’est l’usage, le mode d’action et les allégations qui comptent.
+? Le statut dans le pays d’origine suffit-il ?
+= C’est un indice important mais pas une garantie : la qualification marocaine s’apprécie au regard des textes marocains et de la présentation du produit sur le marché local.
+? Que risque-t-on avec une mauvaise qualification ?
+= Un dossier refusé, une marchandise bloquée en douane, voire des sanctions si le produit est mis sur le marché sans le bon enregistrement.
+
+@@ attestation-negativite-produit-non-soumis
+t: Attestation de négativité : prouver qu’un produit n’est pas soumis à enregistrement
+s: Attestation de négativité AMMPS : à quoi elle sert
+d: Pour un produit contrôlé à la frontière mais non soumis à enregistrement, l’attestation de négativité permet le dédouanement. Usage, limites et préparation.
+c: bases
+k: attestation de négativité, AMMPS, douane, produit non soumis
+src: douane
+---
+> L’attestation de négativité est le document par lequel l’autorité sanitaire atteste qu’un produit n’est pas soumis à l’enregistrement des produits de santé. Elle figure, avec l’attestation exceptionnelle de négativité et le visa de facture, dans la liste des documents acceptés par la douane pour les « produits non soumis à l’enregistrement ».
+## Pourquoi ce document existe
+À l’importation, certains produits ressemblent à des produits de santé par leur code douanier, leur emballage ou leur usage : un appareil de massage, un gel de contact, des gants, un produit d’entretien, un accessoire de soin. La douane peut alors exiger la preuve que le produit ne relève pas des circuits de l’AMMPS. L’attestation de négativité apporte cette preuve et évite que la marchandise reste bloquée faute de certificat d’enregistrement.
+## Ce que dit la circulaire douanière
+La circulaire ADII n° 6546/311 du 1er mars 2024 liste, pour les produits non soumis à l’enregistrement, trois documents recevables :
+- l’attestation de négativité ;
+- l’attestation exceptionnelle de négativité ;
+- le visa de facture.
+## Quand la demander
+|Situation|Document à envisager|
+|Produit d’usage général pouvant être confondu avec un dispositif médical|Attestation de négativité|
+|Expédition ponctuelle à régulariser rapidement|Attestation exceptionnelle de négativité, selon les conditions de l’AMMPS|
+|Quantité limitée liée à une facture précise|Visa de facture|
+## Comment préparer la demande
+Les pièces exactes sont fixées par l’AMMPS et peuvent évoluer. En pratique, préparez un dossier qui permette de juger le statut du produit :
+1. fiche technique et notice du fabricant ;
+2. photos du produit et de son emballage ;
+3. composition ou description du fonctionnement ;
+4. revendications figurant sur l’étiquette et la documentation commerciale ;
+5. facture pro forma ou commerciale et code douanier envisagé ;
+6. le cas échéant, le statut du produit dans le pays d’origine.
+## Les limites à connaître
+L’attestation porte sur un produit précis, dans une présentation précise. Si vous changez la notice, ajoutez une allégation santé ou modifiez la composition, la conclusion peut changer. Elle n’exonère pas non plus des autres contrôles : conformité industrielle, étiquetage commercial, normes de sécurité.
+## Notre conseil logistique
+Conservez l’attestation avec les documents d’importation de chaque lot. Si un contrôle intervient en entrepôt ou chez un client, vous pourrez démontrer rapidement le statut du produit. Voir aussi [les documents AMMPS au dédouanement](@documents-ammps-dedouanement-liste).
+? L’attestation de négativité est-elle obligatoire pour tous les produits ?
+= Non. Elle n’est utile que pour un produit susceptible d’être confondu avec un produit de santé et contrôlé comme tel à la frontière.
+? Qui délivre l’attestation de négativité ?
+= L’autorité chargée des produits de santé, aujourd’hui l’AMMPS, qui a repris les missions de la DMP.
+? Une attestation obtenue pour un produit couvre-t-elle toute une gamme ?
+= Elle couvre les produits décrits dans la demande. Une nouvelle référence, une nouvelle notice ou une nouvelle allégation peut nécessiter une nouvelle vérification.
+
+@@ documents-ammps-dedouanement-liste
+t: Documents AMMPS acceptés au dédouanement : la liste par famille de produits
+s: Documents AMMPS acceptés en douane : la liste complète
+d: AMM, certificat d’enregistrement, attestation de dépôt, visa de facture : les documents que la douane accepte pour chaque famille de produits de santé.
+c: bases
+k: dédouanement, documents AMMPS, circulaire 6546/311, douane
+src: douane
+---
+> La circulaire douanière n° 6546/311 du 1er mars 2024 fixe la liste des documents sanitaires que la douane accepte pour libérer un produit de santé. Chaque famille a sa liste : un importateur doit présenter l’un d’eux, en cours de validité et correspondant exactement au produit déclaré.
+## Médicaments à usage humain
+- autorisation de mise sur le marché (AMM) d’un médicament à l’importation ;
+- attestation de dépôt de demande de réactualisation d’une AMM ;
+- autorisation spécifique pour l’importation d’un médicament non commercialisé au Maroc, pour essais cliniques ou en cours d’enregistrement ;
+- autorisation provisoire d’importation d’un médicament à la fabrication locale ;
+- autorisation d’importation des matières premières ou articles de conditionnement ;
+- facture visée d’une matière première, d’un article de conditionnement ou d’une substance de référence ;
+- visa sanitaire ;
+- autorisation d’importation de médicaments objet d’un don.
+## Dispositifs médicaux
+- certificat d’enregistrement ;
+- attestation de dépôt ;
+- attestation de dépôt des demandes de renouvellement ;
+- autorisation exceptionnelle d’importation ;
+- visa de facture.
+## Cosmétiques et hygiène corporelle
+- certificat d’enregistrement ;
+- attestation de dépôt ;
+- autorisation temporaire d’importation ;
+- autorisation d’importation des échantillons ;
+- certificat de vente libre ;
+- attestation de déclaration des matières premières ;
+- autorisation temporaire de commercialisation.
+## Réactifs de diagnostic in vitro
+- certificat d’enregistrement ;
+- attestation de dépôt des demandes de renouvellement et d’actualisation ;
+- attestation d’importation des dons pour les établissements de santé publics ;
+- visa de facture.
+## Articles de puériculture et produits non soumis
+- puériculture : attestation d’homologation ; visa de facture pour les échantillons destinés à l’enregistrement ;
+- produits non soumis à l’enregistrement : attestation de négativité, attestation exceptionnelle de négativité, visa de facture.
+## Les règles de validité à retenir
+La circulaire rappelle que la tolérance accordée aux documents arrivés à échéance a pris fin le 31 décembre 2023 : un document expiré n’est plus recevable. Une exception a été prévue pour les dispositifs médicaux des appels d’offres publics notifiés en 2023 et exécutés en 2024, dans la limite des quantités du marché. Pour ne pas être pris de court, suivez vos échéances : voir [renouveler un certificat cosmétique](@renouvellement-certificat-cosmetique-90-jours) et [renouveler un certificat de dispositif médical](@renouvellement-certificat-dispositif-medical).
+## La concordance, cause n° 1 de blocage
+Le document doit couvrir exactement ce qui arrive : même dénomination, même contenance, même fabricant, même titulaire. Une contenance non enregistrée ou une nouvelle nuance suffit à bloquer un conteneur entier. Contrôlez la facture et la liste de colisage contre les certificats avant l’embarquement.
+? Une attestation de dépôt suffit-elle pour dédouaner ?
+= Elle figure dans la liste acceptée pour les dispositifs médicaux et les cosmétiques. Vérifiez qu’elle couvre bien les références importées et qu’elle est utilisable pour votre cas au moment du dédouanement.
+? Que faire si mon certificat expire pendant le transport ?
+= Le document doit être valide au dédouanement. Déposez le renouvellement suffisamment tôt : l’attestation de dépôt de renouvellement est recevable pour les dispositifs médicaux et les réactifs.
+? Où trouver la liste officielle ?
+= Dans l’annexe de la circulaire ADII n° 6546/311 du 1er mars 2024, publiée sur le site de la douane.
+
+@@ loi-10-22-ammps-resume
+t: Loi 10-22 créant l’AMMPS : l’essentiel pour les entreprises
+s: Loi 10-22 et AMMPS : l’essentiel pour les entreprises
+d: Ce que la loi n° 10-22 change pour les fabricants, importateurs et distributeurs de produits de santé au Maroc, et ce qu’elle ne change pas.
+c: bases
+k: loi 10-22, AMMPS, dahir 1-23-54, réglementation
+src: loi1022,tarkhiss,reforme
+---
+> La loi n° 10-22, promulguée par le dahir n° 1-23-54 du 12 juillet 2023, crée l’Agence marocaine du médicament et des produits de santé. Elle transfère à une agence dédiée les missions d’autorisation, d’enregistrement, de contrôle et de vigilance jusque-là exercées par la DMP, sans réécrire les règles propres à chaque produit.
+## Ce que crée la loi
+La loi institue un établissement public doté de la personnalité morale et de l’autonomie financière, placé sous la tutelle de l’État et chargé des médicaments et produits de santé. L’agence réunit les fonctions qui intéressent directement les entreprises :
+- l’enregistrement et l’autorisation de mise sur le marché ;
+- les autorisations liées à l’importation et à l’exportation ;
+- le contrôle de la qualité et l’inspection ;
+- la vigilance (pharmacovigilance, matériovigilance, cosmétovigilance) ;
+- la contribution à la disponibilité des produits de santé.
+## Ce qu’elle ne change pas
+Les règles de fond restent dans leurs textes :
+|Produit|Texte|
+|Médicaments|Loi n° 17-04, en cours de réforme|
+|Dispositifs médicaux|Loi n° 84-12 et décret n° 2-14-607|
+|Cosmétiques|Circulaire du 25 octobre 2023|
+|Compléments alimentaires|Circulaire conjointe Santé / Agriculture|
+Un importateur de cosmétiques continue donc à déclarer son établissement, enregistrer ses références et étiqueter selon la circulaire de 2023.
+## Ce que l’opérateur voit concrètement
+1. **Un interlocuteur unique** pour les produits de santé, avec ses propres services.
+2. **La dématérialisation** : TARKHISS depuis le 31 mars 2026, d’abord pour les cosmétiques.
+3. **Une montée en puissance de l’inspection et de la vigilance**, qui suppose des entreprises capables de produire rapidement leurs registres, leurs dossiers et la traçabilité de leurs lots.
+## Le lien avec la réforme du code du médicament
+En parallèle, le projet de loi n° 27.26 modifiant la loi n° 17-04 a été adopté en commission le 1er juin 2026. Il prévoit notamment une AMM dédiée à l’exportation et précise le rôle de l’AMMPS. Voir [la réforme du code du médicament](@reforme-code-medicament-projet-27-26).
+## Comment s’y adapter
+- tenir un registre des certificats et de leurs échéances ;
+- nommer un responsable des relations avec l’agence et un responsable de la vigilance ;
+- documenter les conditions de stockage et la traçabilité par lot, chez vous comme chez votre prestataire logistique.
+? Quand la loi 10-22 a-t-elle été promulguée ?
+= Par le dahir n° 1-23-54 du 12 juillet 2023.
+? La loi 10-22 modifie-t-elle les règles d’enregistrement des cosmétiques ?
+= Non, elle crée l’agence. Les règles d’enregistrement des cosmétiques restent celles de la circulaire du 25 octobre 2023, dont les démarches passent désormais par TARKHISS.
+? L’AMMPS contrôle-t-elle aussi les entrepôts ?
+= L’inspection fait partie de ses missions. Les conditions de stockage et la traçabilité doivent donc pouvoir être démontrées, y compris lorsque le stockage est confié à un prestataire.
+
+@@ retroplanning-importation-produit-sante
+t: Rétroplanning : combien de temps pour importer un produit de santé au Maroc ?
+s: Rétroplanning d’importation d’un produit de santé
+d: De la sélection du fournisseur à la mise en vente : les étapes, les délais connus par les textes et les points qui rallongent réellement un premier import.
+c: bases
+k: délai, rétroplanning, importation, enregistrement
+src: circcosm,dec214607,douane
+---
+> Pour un premier import, comptez trois blocs successifs : la déclaration de votre établissement, l’enregistrement du produit, puis la logistique et le dédouanement. Les textes fixent quelques délais (120 jours maximum d’instruction pour un dispositif médical, 90 jours d’avance pour un renouvellement cosmétique) ; le reste dépend surtout de la rapidité à réunir les pièces du fournisseur.
+## Les délais fixés par les textes
+|Étape|Délai connu|Texte|
+|Instruction d’un enregistrement de dispositif médical|120 jours maximum après dossier complet|Décret n° 2-14-607, art. 4|
+|Déclaration d’une modification d’établissement|Moins d’un mois après la modification|Circulaire 2023 ; décret 2-14-607|
+|Renouvellement d’un certificat cosmétique|Dépôt au moins 90 jours avant expiration|Circulaire 2023, art. 8|
+|Complément d’un dossier cosmétique|3 mois après le courrier, sinon archivage|Circulaire 2023, art. 13|
+|Autorisation d’importation de matières premières cosmétiques|Valable 12 mois|Circulaire 2023, art. 11|
+|Certificat d’enregistrement cosmétique ou DM|Valable 5 ans|Circulaire 2023 ; décret 2-14-607|
+## Le rétroplanning type d’un premier import cosmétique
+1. **Semaine 0 à 4 – qualification et fournisseur** : confirmer le statut du produit, obtenir la liste des documents du fabricant.
+2. **Semaine 2 à 8 – pièces étrangères** : autorisation de mise en vente au pays d’origine visée, attestation du fabricant, certificat ISO 22716, fiche de sécurité de la formule.
+3. **En parallèle – déclaration d’établissement** sur TARKHISS.
+4. **Dépôt de l’enregistrement** avec la quittance, puis suivi de l’instruction.
+5. **Étiquetage** : maquettes validées en arabe et/ou en français avant la production du lot destiné au Maroc.
+6. **Commande et transport** une fois le document d’importation obtenu.
+7. **Dédouanement** avec le document sanitaire, puis réception en entrepôt et contrôle du lot.
+## Ce qui rallonge vraiment les délais
+- un fournisseur qui découvre les exigences au moment du dépôt ;
+- des légalisations ou visas consulaires oubliés ;
+- un étiquetage à refaire après la production ;
+- une gamme mal découpée en références ;
+- une commande expédiée avant l’obtention du document, qui finit en magasin sous douane avec des frais de stationnement.
+## Le bon réflexe : ne pas faire partir la marchandise trop tôt
+Faites coïncider l’embarquement avec l’obtention du document accepté par la douane. Si l’arrivée est imminente, prévoyez un lieu de stockage sous douane et un budget de magasinage. Une fois dédouané, le stock doit être réceptionné par lot, avec contrôle de l’étiquetage, avant toute mise en vente. Voir [les étapes du dédouanement](@dedouanement-produits-sante-etapes).
+? Combien de temps faut-il pour enregistrer un dispositif médical ?
+= Le décret n° 2-14-607 fixe un délai maximum d’instruction de 120 jours à compter du dépôt d’un dossier complet.
+? Peut-on commander pendant l’instruction ?
+= On peut négocier et planifier, mais la marchandise ne doit arriver qu’avec un document accepté par la douane : certificat, attestation de dépôt ou autorisation temporaire selon le produit.
+? Le délai de renouvellement est-il le même pour tous les produits ?
+= Non. Pour les cosmétiques, la circulaire impose un dépôt au moins 90 jours avant l’expiration. Pour les autres produits, vérifiez le texte applicable.

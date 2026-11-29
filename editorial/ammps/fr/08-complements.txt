@@ -1,0 +1,261 @@
+@@ importer-complements-alimentaires-maroc
+t: Importer des compléments alimentaires au Maroc : ce qu’il faut savoir
+s: Importer des compléments alimentaires au Maroc
+d: Enregistrement préalable, circulaire conjointe Santé-Agriculture, tolérances d’étiquetage, circuit de vente : le cadre de l’import de compléments au Maroc.
+c: complements
+k: compléments alimentaires, importation Maroc, enregistrement, AMMPS
+src: complements,complcirc,onssa
+---
+> Au Maroc, un complément alimentaire doit être enregistré avant sa mise sur le marché. Le cadre repose sur une circulaire conjointe des ministères de la Santé et de l’Agriculture, avec un comité technique réunissant la Santé et l’ONSSA. Une loi spécifique est en préparation depuis plusieurs années ; en attendant, les règles pratiques sont celles de la circulaire et des consignes de l’AMMPS.
+## Un marché important et encore peu régulé
+La presse estime le marché marocain des compléments à environ 3 milliards de dirhams. Une enquête de Médias24 d’avril 2026 rappelle que ces produits sont soumis à un enregistrement préalable obligatoire auprès de l’AMMPS avant toute mise sur le marché, tout en soulignant un contrôle encore insuffisant des ventes en ligne.
+## Le circuit d’enregistrement
+|Élément|Ce qu’on sait|
+|Texte|Circulaire conjointe Santé / Agriculture|
+|Instruction|Comité technique consultatif : Santé et ONSSA (et ANRAC pour les produits au cannabis)|
+|Composition|Doses journalières de référence et maximales des vitamines et minéraux fixées en tableau|
+|Étiquetage|Teneur réelle ni plus de 10 % en dessous, ni plus de 20 % au-dessus de la valeur annoncée|
+|Décision|Refus motivé possible ; suspension ou retrait du certificat|
+## Les étapes pratiques
+1. vérifier que le produit est bien un complément et non un médicament (allégations, dosages) : voir [AMMPS ou ONSSA](@complements-alimentaires-ammps-onssa) ;
+2. constituer le dossier : composition intégrale, analyses, stabilité, certificat de vente libre : voir [le dossier](@dossier-enregistrement-complement-alimentaire) ;
+3. adapter l’étiquette ;
+4. importer avec le document admis et stocker par lot.
+## Les points à faire confirmer
+Le cadre est en évolution (projet de loi, déploiement de TARKHISS). Avant de commander, faites confirmer par l’AMMPS : le formulaire en vigueur, la liste des pièces, le document présenté en douane et la durée de validité du certificat.
+? Un complément alimentaire doit-il être enregistré au Maroc ?
+= Oui, il est soumis à un enregistrement préalable avant sa mise sur le marché.
+? Existe-t-il une loi sur les compléments alimentaires ?
+= Un projet de loi spécifique est en préparation ; le cadre actuel repose sur une circulaire conjointe Santé / Agriculture.
+? Quelle tolérance sur la teneur affichée ?
+= La teneur réelle ne doit pas être inférieure de plus de 10 % ni supérieure de plus de 20 % à celle indiquée sur l’étiquette.
+
+@@ complements-alimentaires-ammps-onssa
+t: Compléments alimentaires : AMMPS ou ONSSA, qui fait quoi ?
+s: Compléments alimentaires : AMMPS ou ONSSA ?
+d: La frontière entre complément, aliment et médicament, le rôle du comité technique Santé-ONSSA et les questions à poser avant de constituer un dossier.
+c: complements
+k: AMMPS, ONSSA, compléments alimentaires, frontière
+src: complcirc,complements,onssa,loi1704
+---
+> Les compléments alimentaires se situent entre l’aliment et le médicament. Leur enregistrement associe la Santé et l’Agriculture : la circulaire conjointe crée un comité technique consultatif réunissant des représentants du ministère de la Santé et de l’ONSSA. La presse rapporte que l’ONSSA indique que l’enregistrement préalable se fait auprès de l’AMMPS. Les aliments courants restent du seul ressort de l’ONSSA, et les produits présentés comme soignant une maladie relèvent du médicament.
+## Trois statuts voisins
+|Statut|Exemple|Autorité|
+|Denrée alimentaire courante|Jus, céréales enrichies|ONSSA|
+|Complément alimentaire|Gélules de vitamine D à dose nutritionnelle|Enregistrement conjoint Santé / ONSSA|
+|Médicament|Vitamine D à dose thérapeutique revendiquant de traiter une carence|AMMPS, loi 17-04|
+## Ce qui fait basculer vers le médicament
+- une allégation de traitement ou de prévention d’une maladie ;
+- un dosage dépassant les doses maximales fixées ;
+- une substance à effet pharmacologique ;
+- une présentation qui imite un médicament.
+## Les questions à poser avant le dossier
+1. Le produit est-il présenté sous forme dosée (gélules, comprimés, ampoules, sachets) ?
+2. Les dosages respectent-ils les doses maximales du tableau de la circulaire ?
+3. Les allégations sont-elles nutritionnelles ou thérapeutiques ?
+4. Contient-il une plante ou un extrait susceptible d’être qualifié de médicament ?
+5. Contient-il un dérivé de cannabis (comité élargi à l’ANRAC) ?
+## Pourquoi c’est important pour la logistique
+Le statut détermine les conditions de stockage, le circuit de vente et les documents de dédouanement. Un même entrepôt peut stocker des denrées, des compléments et des cosmétiques, mais les lots doivent être identifiés selon leur statut et leurs exigences de conservation.
+? L’ONSSA intervient-il dans l’enregistrement des compléments ?
+= Oui, il est représenté dans le comité technique consultatif prévu par la circulaire conjointe.
+? Une vitamine peut-elle être un médicament ?
+= Oui, selon le dosage et les allégations. Un produit présenté comme traitant une maladie relève du médicament.
+? Qui confirme le statut d’un produit ?
+= Interrogez l’AMMPS avant le dépôt ; c’est elle qui instruit l’enregistrement préalable.
+
+@@ dossier-enregistrement-complement-alimentaire
+t: Dossier d’enregistrement d’un complément alimentaire : les pièces courantes
+s: Dossier d’enregistrement d’un complément alimentaire
+d: Composition intégrale, analyses, stabilité, certificat de vente libre, étiquette : les pièces généralement demandées pour enregistrer un complément au Maroc.
+c: complements
+k: dossier complément alimentaire, composition, stabilité, CVL
+src: complcirc,complements
+---
+> Le dossier d’enregistrement d’un complément alimentaire repose sur la composition intégrale du produit, les bulletins d’analyse, l’étude de stabilité, le certificat de vente libre du pays d’origine pour un produit importé, la maquette de l’étiquette et les pièces administratives de la société. La liste officielle est fixée par l’autorité : vérifiez le formulaire en vigueur avant le dépôt.
+## Les pièces généralement demandées
+|Pièce|Pourquoi|
+|Lettre de demande et documents de la société|Identifier le demandeur (registre de commerce, etc.)|
+|Composition intégrale qualitative et quantitative|Vérifier les doses et les ingrédients|
+|Bulletins d’analyse|Prouver la conformité aux teneurs annoncées|
+|Étude de stabilité|Justifier la durée de conservation|
+|Certificat de vente libre ou d’exportation|Prouver la commercialisation légale au pays d’origine|
+|Maquette et échantillons|Contrôler l’étiquette et la présentation|
+|Notice ou mode d’emploi|Doses, précautions, public|
+## La composition, cœur du dossier
+La circulaire conjointe fixe un tableau des doses journalières de référence et des doses maximales pour les vitamines et minéraux. Calculez la dose journalière recommandée de votre produit et comparez-la au maximum. Listez aussi les excipients, les arômes, les colorants et les plantes avec leur partie utilisée et leur forme d’extrait.
+## Les analyses et la tolérance
+Les teneurs mesurées ne doivent pas être inférieures de plus de 10 % ni supérieures de plus de 20 % aux teneurs affichées. Les bulletins d’analyse doivent donc démontrer cette conformité, et la stabilité doit montrer qu’elle tient jusqu’à la fin de la durée de conservation. Voir [tolérances d’étiquetage](@teneurs-etiquette-complements-tolerances).
+## Les erreurs fréquentes
+- traduction incomplète du certificat de vente libre ;
+- allégations thérapeutiques sur l’étiquette ou le site du fabricant ;
+- stabilité réalisée dans un climat tempéré seulement ;
+- dosage d’une vitamine supérieur au maximum fixé.
+? Le certificat d’enregistrement d’un complément a-t-il une durée ?
+= Une source de presse cite une validité de cinq ans renouvelable ; vérifiez la durée mentionnée sur le certificat et dans les consignes de l’AMMPS.
+? Faut-il des échantillons ?
+= Prévoyez-en : ils servent au contrôle de l’étiquette et, le cas échéant, aux analyses. Leur importation peut nécessiter une autorisation spécifique.
+? Le dossier doit-il être en français ?
+= Prévoyez le français ou l’arabe pour les pièces et les traductions des documents étrangers, selon le formulaire.
+
+@@ teneurs-etiquette-complements-tolerances
+t: Teneurs affichées des compléments : la tolérance de -10 % / +20 %
+s: Compléments : tolérance -10 % / +20 % sur l’étiquette
+d: La circulaire conjointe interdit les compléments dont la teneur réelle s’écarte de plus de 10 % en dessous ou 20 % au-dessus de l’étiquette. Comment s’en assurer.
+c: complements
+k: tolérance étiquetage, teneur, vitamines, compléments alimentaires
+src: complcirc
+---
+> La circulaire conjointe Santé / Agriculture interdit de commercialiser des compléments alimentaires dont les teneurs en nutriments s’écartent de plus de 10 % en dessous ou de plus de 20 % au-dessus des valeurs indiquées sur l’étiquette. Elle fixe aussi, en tableau, les doses journalières de référence et les doses maximales des vitamines et minéraux.
+## La règle en chiffres
+|Teneur affichée|Minimum toléré|Maximum toléré|
+|100 mg de vitamine C|90 mg|120 mg|
+|10 µg de vitamine D|9 µg|12 µg|
+|15 mg de zinc|13,5 mg|18 mg|
+## Pourquoi c’est délicat
+Certaines vitamines se dégradent avec le temps, la chaleur et la lumière. Les fabricants ajoutent parfois un surdosage initial pour garantir la teneur en fin de vie : ce surdosage doit rester sous le plafond de +20 %, tout en assurant le minimum de -10 % jusqu’à la date limite.
+## Comment s’en assurer
+1. demander au fabricant les analyses à la libération et en fin de stabilité ;
+2. vérifier que l’étude de stabilité couvre les conditions climatiques du Maroc ;
+3. contrôler un lot à réception si l’historique du fournisseur est faible ;
+4. stocker dans les conditions annoncées (à l’abri de la chaleur et de la lumière).
+## Le rôle du stockage
+Un stock exposé à 40 °C en été peut perdre une partie de ses vitamines avant la date. La conformité de l’étiquette dépend donc aussi de l’entrepôt. Voir [la température de stockage](@temperature-stockage-cosmetiques-ete).
+## Les doses maximales
+Au-delà de la tolérance d’étiquetage, la dose journalière recommandée ne doit pas dépasser les maximums du tableau de la circulaire. Un produit dépassant ces maximums risque d’être refusé ou requalifié.
+? La tolérance s’applique-t-elle aux plantes ?
+= La circulaire la formule pour les teneurs en nutriments ; pour les extraits de plantes, vérifiez les exigences avec l’AMMPS.
+? Le surdosage est-il autorisé ?
+= Dans la limite de +20 % par rapport à la valeur affichée, selon la règle de la circulaire.
+? Qui est responsable de la conformité ?
+= Le titulaire marocain du produit, avec les garanties analytiques du fabricant.
+
+@@ echantillons-complements-alimentaires-import
+t: Importer des échantillons de compléments alimentaires
+s: Échantillons de compléments alimentaires : import
+d: Une autorisation spécifique existe pour importer des échantillons de compléments ou de denrées pour alimentation particulière. Usage, quantité et précautions.
+c: complements
+k: échantillons, compléments alimentaires, autorisation spécifique, import
+src: complements
+---
+> Les opérateurs utilisent une autorisation spécifique pour importer des échantillons de compléments alimentaires ou de denrées destinées à une alimentation particulière, notamment pour constituer le dossier d’enregistrement. Ces échantillons servent au contrôle et à l’évaluation : ils ne doivent pas être vendus.
+## À quoi servent les échantillons
+- fournir la présentation finale du produit au dossier ;
+- permettre d’éventuelles analyses de contrôle ;
+- vérifier l’étiquette et la notice avant la production du lot destiné au Maroc.
+## Préparer la demande
+|Élément|Conseil|
+|Liste des produits|Nom, forme, dosage, quantité|
+|Objet|Dossier d’enregistrement, analyses|
+|Facture|Mention claire de l’absence de valeur commerciale si c’est le cas|
+|Demandeur|Société qui déposera l’enregistrement|
+## Les bonnes pratiques
+1. importer séparément des flux commerciaux ;
+2. conserver un registre de l’usage de chaque unité ;
+3. stocker les échantillons restants sous statut bloqué ;
+4. détruire de façon tracée les échantillons inutilisés.
+## Les erreurs à éviter
+Distribuer des échantillons à des pharmacies ou à des influenceurs avant l’enregistrement revient à mettre le produit sur le marché. Attendez le certificat.
+? Faut-il une autorisation pour des échantillons de compléments ?
+= Les opérateurs utilisent une autorisation spécifique d’importation d’échantillons ; vérifiez auprès de l’AMMPS les conditions en vigueur.
+? Peut-on offrir des échantillons à des clients ?
+= Pas avant l’enregistrement : ce serait une mise sur le marché.
+? Les échantillons peuvent-ils servir aux analyses ?
+= Oui, c’est l’un de leurs usages dans le cadre du dossier.
+
+@@ complements-alimentaires-vente-en-ligne
+t: Vendre des compléments alimentaires en ligne au Maroc : les limites
+s: Compléments alimentaires en ligne au Maroc
+d: Vente sur réseaux sociaux et e-commerce : enregistrement préalable, allégations, circuit de vente et traçabilité des compléments vendus en ligne au Maroc.
+c: complements
+k: vente en ligne, compléments alimentaires, e-commerce, Maroc
+src: complements
+---
+> La vente en ligne ne dispense pas un complément alimentaire de l’enregistrement préalable. Le contrôle des ventes par réseaux sociaux reste un point faible souligné par la presse, ce qui expose les vendeurs non conformes à des saisies et à des risques pour les consommateurs. Les pharmaciens contestent par ailleurs la vente de compléments hors officine : vérifiez le circuit autorisé pour votre produit.
+## Ce qui ne change pas en ligne
+|Exigence|En ligne aussi|
+|Enregistrement préalable|Oui|
+|Étiquette conforme|Oui, et photos fidèles au produit|
+|Allégations nutritionnelles uniquement|Oui, y compris dans les publications et vidéos|
+|Traçabilité par lot|Oui, commande par commande|
+## Le piège des allégations
+Une publication qui promet de « guérir », « faire maigrir de 10 kg » ou « traiter le diabète » transforme le produit, aux yeux de l’autorité, en produit à visée thérapeutique. Le contenu des influenceurs engage aussi la marque.
+## La logistique e-commerce d’un complément
+- stockage dans les conditions annoncées, à l’abri de la chaleur ;
+- FEFO strict, car les dates sont souvent courtes ;
+- saisie du lot à l’expédition pour pouvoir rappeler ;
+- gestion des retours en quarantaine : un produit retourné n’est pas remis en stock sans contrôle ;
+- emballage protégeant de la chaleur pendant la livraison.
+Voir [vendre des produits de santé en ligne](@vendre-produits-sante-ecommerce-maroc).
+## La question du circuit de vente
+La presse rapporte que la commercialisation des compléments est réservée aux pharmacies et parapharmacies, et les pharmaciens dénoncent les ventes hors officine. Faites confirmer par l’AMMPS les circuits autorisés pour votre produit avant de construire votre canal de vente.
+? Peut-on vendre un complément non enregistré sur Instagram ?
+= Non, l’enregistrement préalable est obligatoire avant toute mise sur le marché, quel que soit le canal.
+? Les retours e-commerce peuvent-ils être remis en vente ?
+= Seulement après contrôle de l’intégrité, de la date et du lot ; sinon, ils doivent être écartés.
+? Le circuit pharmacie est-il obligatoire ?
+= La question est débattue ; vérifiez auprès de l’AMMPS le circuit autorisé pour votre produit.
+
+@@ denrees-alimentation-particuliere-import
+t: Denrées destinées à une alimentation particulière : un statut à vérifier
+s: Alimentation particulière : importer au Maroc
+d: Aliments pour sportifs, substituts de repas, produits diététiques : leur proximité avec les compléments et les questions à poser avant l’importation.
+c: complements
+k: alimentation particulière, diététique, sportifs, importation
+src: complements,onssa
+---
+> Les denrées destinées à une alimentation particulière (produits pour sportifs, substituts de repas, aliments diététiques) sont citées avec les compléments alimentaires dans les autorisations d’importation d’échantillons utilisées par les opérateurs. Leur statut dépend de leur forme, de leur composition et de leurs allégations : certains relèvent du circuit des denrées (ONSSA), d’autres de l’enregistrement des compléments.
+## Des produits frontière
+|Produit|Question clé|
+|Poudre protéinée en pot de 1 kg|Aliment pour sportifs ou complément ?|
+|Gélules de créatine|Forme dosée : piste complément|
+|Barres de substitution de repas|Denrée alimentaire|
+|Lait infantile|Régime spécifique ; ne pas assimiler à un complément|
+## Les critères
+- **forme** : gélules, comprimés, ampoules, sachets dosés orientent vers le complément ;
+- **composition** : nutriments concentrés à effet nutritionnel ou physiologique ;
+- **allégations** : performance, minceur, santé ;
+- **public** : sportifs, enfants, personnes malades.
+## La démarche prudente
+1. demander au fabricant le statut du produit dans son pays ;
+2. comparer avec les catégories marocaines ;
+3. interroger l’AMMPS ou l’ONSSA avant la commande ;
+4. préparer le dossier correspondant au statut retenu.
+## Le stockage
+Poudres et barres sont sensibles à l’humidité et à la chaleur. Stockez au sec, à température maîtrisée, et suivez les dates. Les produits pour enfants demandent une vigilance particulière sur l’intégrité des emballages.
+? Une whey protéine est-elle un complément ?
+= Cela dépend de sa présentation et de ses allégations ; faites confirmer le statut avant l’import.
+? Le lait infantile relève-t-il de ces règles ?
+= Il obéit à un régime spécifique ; ne l’assimilez pas à un complément et vérifiez les règles applicables.
+? Qui contacter en cas de doute ?
+= L’AMMPS pour le circuit d’enregistrement des compléments, l’ONSSA pour les denrées alimentaires.
+
+@@ complements-alimentaires-cannabis-cbd
+t: Compléments alimentaires au CBD au Maroc : le rôle de l’ANRAC
+s: Compléments au CBD au Maroc : ANRAC et enregistrement
+d: Pour un complément contenant un dérivé de cannabis, le comité d’enregistrement inclut un représentant de l’ANRAC. Ce qu’il faut prévoir.
+c: complements
+k: CBD, cannabis, compléments alimentaires, ANRAC
+src: complcirc,anrac
+---
+> Lorsqu’un complément alimentaire contient des extraits de cannabis, la circulaire conjointe prévoit qu’un représentant de l’ANRAC siège au comité technique consultatif, aux côtés de la Santé et de l’ONSSA. Le produit doit s’inscrire dans le cadre de la loi n° 13-21 sur les usages licites du cannabis, avec des autorisations ANRAC pour les activités concernées.
+## Un cadre en trois couches
+|Couche|Autorité|
+|Usage licite du cannabis|ANRAC, loi 13-21|
+|Enregistrement du complément|Comité Santé + ONSSA + ANRAC|
+|Mise sur le marché et contrôle|AMMPS et autorités compétentes|
+## Ce qu’il faut prévoir
+- l’autorisation ANRAC de l’opérateur pour l’activité exercée ;
+- l’origine et l’analyse de l’extrait utilisé ;
+- des analyses du produit fini par un laboratoire compétent, notamment sur le THC ;
+- un étiquetage sans confusion avec un usage récréatif ;
+- l’absence d’allégation thérapeutique.
+Pour les cosmétiques, la circulaire de 2023 exige l’absence totale de THC ; demandez à l’AMMPS et à l’ANRAC les exigences applicables aux compléments.
+## La logistique
+Les produits à base de cannabis exigent une traçabilité renforcée : quantités, lots, mouvements. Stockez-les dans une zone identifiée, avec inventaires fréquents et accès restreint.
+? Un complément au CBD importé peut-il être vendu au Maroc ?
+= Il doit être enregistré et s’inscrire dans le cadre de la loi 13-21, avec l’implication de l’ANRAC dans l’instruction.
+? L’ANRAC participe-t-elle à l’enregistrement ?
+= Oui, un représentant de l’ANRAC siège au comité technique pour les compléments contenant des extraits de cannabis.
+? Le THC est-il toléré dans un complément ?
+= Faites confirmer les seuils par l’AMMPS et l’ANRAC ; pour les cosmétiques, toute trace de THC est interdite.
