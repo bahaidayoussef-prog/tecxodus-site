@@ -130,7 +130,9 @@ function renderBody(a, lang) {
   return { html: html.join('\n'), faq, answerBox };
 }
 
+let dupSeen = false;
 const STYLE = fs.readFileSync(path.join(BLOG, 'prix-fulfillment-maroc-dh', 'index.html'), 'utf8').match(/<style>[\s\S]*?<\/style>/)[0]
+  .replace(/\.kpis\{display:grid[\s\S]*?@media\(max-width:480px\)\{\.photos\{grid-template-columns:1fr\}\}/g, (m) => (dupSeen ? '' : ((dupSeen = true), m)))
   .replace('</style>', '.answer{font-size:18px}.warn{font-size:14px;background:#fff7e0;border:1px solid #f0dfa8;border-radius:12px;padding:14px 18px;margin:28px 0;color:#4d4120}.srcs li{margin-bottom:6px}.hubgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;padding:0;list-style:none}.hubgrid li{border-bottom:1px solid #e0e6df;padding:8px 0}[dir=rtl] .steps li{padding:10px 44px 10px 0}[dir=rtl] .steps li:before{left:auto;right:0}[dir=rtl] table.bench th,[dir=rtl] table.bench td{text-align:right}[dir=rtl] body,[dir=rtl] .article{font-family:Tahoma,"Noto Naskh Arabic",Arial,sans-serif}@media(max-width:700px){.hubgrid{grid-template-columns:1fr}}</style>');
 
 const GTAG = `<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>\n<script async src="https://www.googletagmanager.com/gtag/js?id=G-YE0XFCRWNY"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-YE0XFCRWNY');</script>`;
