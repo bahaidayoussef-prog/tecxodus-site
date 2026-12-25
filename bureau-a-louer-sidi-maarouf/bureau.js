@@ -66,7 +66,7 @@ form.addEventListener('submit', (event) => {
     `Créneau souhaité : ${creneau} (heure de Casablanca)`,
     '', `Référence : ${ref}`
   ].join('\n');
-  const url = new URL('https://wa.me/212788369298');
+  const url = new URL('https://wa.me/212663449200');
   url.searchParams.set('text', message);
   if (isNew) {
     gtag('event', 'bureau_whatsapp_open', {

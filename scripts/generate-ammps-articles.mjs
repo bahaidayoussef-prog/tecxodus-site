@@ -69,6 +69,7 @@ const T = {
   },
 };
 
+const privacy = (lang) => `<a href="https://www.tecxodus.com/politique-de-confidentialite/"${lang === 'fr' ? '' : ' lang="fr"'}>Politique de confidentialité</a>`;
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const url = (lang, slug) => `${HOST}/${lang === 'ar' ? 'ar/' : ''}${slug}/`;
 
@@ -192,7 +193,7 @@ function renderArticle(a, lang, all) {
 ${html}
 ${faqHtml}
 ${srcHtml}
-<p class="warn">${t.warn}</p></div><aside class="related"><h2>${t.related}</h2><ul>${relHtml}</ul></aside>${cta(t)}</article></main><footer class="footer"><div class="wrap">${t.footer} · <a href="https://www.tecxodus.com/#contact">contact</a></div></footer></body></html>
+<p class="warn">${t.warn}</p></div><aside class="related"><h2>${t.related}</h2><ul>${relHtml}</ul></aside>${cta(t)}</article></main><footer class="footer"><div class="wrap">${t.footer} · <a href="https://www.tecxodus.com/#contact">contact</a> · ${privacy(t.lang)}</div></footer></body></html>
 `;
 }
 
@@ -218,7 +219,7 @@ function renderHub(lang, all) {
 <html lang="${t.lang}" dir="${t.dir}"><head>${headTags({ t, title: lang === 'fr' ? 'Importation produits de santé et cosmétiques au Maroc : guides AMMPS' : 'استيراد المنتجات الصحية ومستحضرات التجميل إلى المغرب: أدلة الوكالة', desc: t.hubLead.slice(0, 155), canon, fr: url('fr', HUB), ar: url('ar', HUB), ogType: 'website' })}${STYLE}<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })}</script>${GTAG}
 </head><body>${header(t)}<main class="wrap"><article class="article"><div class="crumb"><a href="${HOST}/">${t.blog}</a> / ${esc(t.tag)} · <a href="${url(otherLang, HUB)}" hreflang="${otherLang}" lang="${otherLang}">${t.other}</a></div><div class="tag">${esc(t.tag)}</div><h1>${esc(t.hubName)}</h1><p class="lead">${esc(t.hubLead)}</p><div class="article-content"><p>${esc(t.hubIntro)}</p>${extra}
 ${groups}
-<p class="warn">${t.warn}</p></div>${cta(t)}</article></main><footer class="footer"><div class="wrap">${t.footer}</div></footer></body></html>
+<p class="warn">${t.warn}</p></div>${cta(t)}</article></main><footer class="footer"><div class="wrap">${t.footer} · ${privacy(t.lang)}</div></footer></body></html>
 `;
 }
 

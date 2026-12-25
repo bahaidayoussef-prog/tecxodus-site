@@ -243,6 +243,10 @@ textarea {
     padding-bottom: 88px;
   }
 
+  body:has(.mobile-cta) .footer {
+    padding-bottom: 88px;
+  }
+
   .footer .wrap {
     display: block;
   }

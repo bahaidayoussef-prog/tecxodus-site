@@ -129,6 +129,7 @@ dialog img{width:auto;max-height:72vh;margin:auto;object-fit:contain}
   .video-intro video{width:min(100%,360px);max-height:460px;margin:auto}
   .mobile-visit{position:fixed;z-index:10;right:16px;bottom:16px;left:16px;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:52px;padding:12px 18px;border-radius:999px;background:var(--lime);color:var(--ink);box-shadow:0 12px 34px #07171166;font-weight:850;text-decoration:none}
   .visit{scroll-margin-bottom:78px}
+  .footer:has(~.mobile-visit){padding-bottom:84px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:720px){
