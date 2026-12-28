@@ -1,0 +1,216 @@
+// Generates the "3PL prices" and "AMMPS costs" articles from editorial/prix-3pl/.
+// Every amount written as {{expression}} is computed from tarifs.json.
+// Usage: node scripts/generate-price-articles.mjs && node scripts/move-blog-to-www.mjs && node scripts/check-blog-move.mjs
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+const SRC = path.join(ROOT, 'editorial', 'prix-3pl');
+const BLOG = path.join(ROOT, 'blog');
+const WWW = 'https://www.tecxodus.com/blog/';
+const SUB = 'https://blog.tecxodus.com/';
+const DATE = '2026-12-28';
+const DATE_FR = '28 décembre 2026';
+const HUB = 'tarifs-prestations-3pl-maroc-grille';
+const AMMPS_HUB = 'importation-produits-sante-ammps';
+
+const CLUSTERS = {
+  prix: { tag: 'Contrats et prix 3PL', ctaT: 'Vous voulez un prix sur vos volumes ?', ctaP: 'Envoyez vos palettes en stock, vos réceptions, vos commandes et les opérations souhaitées. Tecxodus revient avec un chiffrage poste par poste.', wa: 'Bonjour Tecxodus, je souhaite un chiffrage pour une prestation logistique.' },
+  ammps: { tag: 'Réglementation AMMPS', ctaT: 'Vous importez des cosmétiques ou des dispositifs médicaux ?', ctaP: 'Tecxodus réceptionne, étiquette et stocke vos produits à Casablanca avec un suivi par lot. Envoyez vos références, vos volumes et vos conditions de conservation.', wa: 'Bonjour Tecxodus, j’importe des cosmétiques ou des dispositifs médicaux et je cherche un chiffrage de stockage.' },
+};
+const SOURCES = {
+  smig: ['https://medias24.com/2026/09/07/smig-a-5-000-dh-jusquou-leconomie-peut-elle-suivre-1750129/', 'Médias24 : SMIG à 17,92 DH par heure depuis le 1er janvier 2026'],
+  cleiss: ['https://www.cleiss.fr/docs/cotisations/maroc.html', 'CLEISS : cotisations sociales au Maroc, part patronale'],
+  maroctl: ['https://maroctl.com/logistique/stocks-et-supply-chain/location-dentrepot-comment-choisir/', 'MarocTL : loyers d’entrepôts au Maroc par classe et par ville'],
+  marsa: ['https://fr.scribd.com/document/862143511/Tarifs-Publics-2024-par-Prestation-TC3-Port-de-Casablanca-0', 'Marsa Maroc : tarifs publics 2025, terminal TC3, port de Casablanca (copie du document)'],
+  jcd: ['https://www.jcd-logistique.fr/tarifs-logistique-e-commerce/', 'JCD Logistique : tarifs publics d’un logisticien français'],
+  hellopro: ['https://conseils.hellopro.fr/combien-coute-un-service-de-conditionnement-3233.html', 'HelloPro : coût d’un service de conditionnement en France'],
+  tarifammps: ['https://www.ammps.gov.ma/pages/tarification', 'AMMPS : tarification officielle des services'],
+  circcosm: ['https://www.anrac.gov.ma/fr/wp-content/uploads/sites/2/2023/11/CIRCULAIRE-N%C2%B0771-du-25.10.2023-relative-aux-produits-cosmetiques-et-dhygiene-corporelle.pdf', 'Circulaire n° 771 du 25 octobre 2023 sur les produits cosmétiques et d’hygiène corporelle (PDF)'],
+  tarkhiss: ['https://lematin.ma/nation/sante-les-demarches-denregistrement-des-produits-desormais-digitalisees/337604', 'Le Matin, 31 mars 2026 : lancement de la plateforme TARKHISS'],
+  loi8412: ['https://www.sante.gov.ma/Reglementation/REGLEMENTATIONAPPLICABLEAUPRODUITSDESANTE/84-12.pdf', 'Loi n° 84-12 relative aux dispositifs médicaux'],
+  matinguide: ['https://lematin.ma/societe/lagence-marocaine-du-medicament-serre-la-vis-sur-le-marche-de-cosmetiques/359451', 'Le Matin, 30 avril 2026 : le guide de l’AMMPS sur les cosmétiques'],
+};
+const IMAGES = {
+  operations: 'Opérations logistiques dans un entrepôt', stockage: 'Palettes stockées sur rayonnage en entrepôt', reception: 'Réception de marchandises à quai',
+  preparation: 'Préparation de commandes dans un entrepôt', expedition: 'Expédition de marchandises depuis un entrepôt',
+};
+// Existing articles that should point to the new ones.
+const BACKLINKS = {
+  'formules-prix-prestation-logistique': [HUB, 'prix-preparation-commandes-b2b-maroc'],
+  'prix-entreposage-casablanca-facteurs': ['prix-stockage-palette-casablanca', HUB],
+  'exemple-prix-complet-prestation-3pl': [HUB], 'exemple-couts-entrepot-postes': [HUB],
+  'prix-fulfillment-maroc-dh': [HUB, 'prix-gestion-retours-maroc'],
+  'prix-entreposage-maroc-villes-regions': ['prix-stockage-palette-casablanca'],
+  'offre-tecxodus-prix-perimetre-transparent': [HUB],
+  'cout-stockage-externalise-logistique': ['entrepot-propre-ou-3pl-cout'], 'externaliser-entreposage-pme': ['entrepot-propre-ou-3pl-cout'],
+  'copacking-definition-entrepot': ['prix-copacking-maroc'], 'conditionnement-a-facon-logistique': ['prix-copacking-maroc'],
+  'etiquetage-reetiquetage-produit-entrepot': ['prix-etiquetage-reetiquetage-maroc'], 'preparer-campagne-plv-entrepot': ['prix-logistique-plv-maroc'],
+  'cross-docking-ou-entreposage': ['prix-cross-docking-casablanca'], 'gestion-retours-ecommerce-entrepot': ['prix-gestion-retours-maroc'],
+  'inventaire-stock-externalise': ['prix-inventaire-externalise-maroc'], 'depotage-conteneur-premier-importateur-maroc': ['prix-depotage-conteneur-casablanca'],
+  'importer-cosmetiques-maroc-guide': ['cout-importation-cosmetiques-budget', 'tarifs-ammps-enregistrement-certificats'],
+  'enregistrement-produit-cosmetique-etapes': ['tarifs-ammps-enregistrement-certificats'], 'dossier-enregistrement-dispositif-medical': ['tarifs-ammps-enregistrement-certificats'],
+  'declaration-etablissement-cosmetique-ammps': ['locaux-cosmetiques-sous-sol-interdit-ammps'], 'entrepot-3pl-produits-sante-cosmetiques': ['prix-stockage-cosmetiques-dispositifs-medicaux', 'locaux-cosmetiques-sous-sol-interdit-ammps'],
+};
+
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const read = (p) => fs.readFileSync(p, 'utf8');
+
+const rates = Object.fromEntries(Object.entries(JSON.parse(read(path.join(SRC, 'tarifs.json')))).filter(([k]) => !k.startsWith('_')));
+const helpers = { approx: (x) => (x >= 5 ? Math.round(x) : x >= 1 ? Math.round(x * 10) / 10 : x), r: (x) => Math.round(x / 10) * 10, f: (x) => Math.round(x / 10) * 10, pct: (a, b) => Math.round((a / b) * 100) };
+const scope = { ...rates, ...helpers };
+const compute = (expr) => {
+  const value = new Function(...Object.keys(scope), `return (${expr});`)(...Object.values(scope));
+  if (!Number.isFinite(value)) throw new Error(`invalid amount: ${expr}`);
+  const rounded = value >= 100 ? Math.round(value) : Math.round(value * 100) / 100;
+  const decimals = Number.isInteger(rounded) ? 0 : 2;
+  return rounded.toLocaleString('fr-FR', { minimumFractionDigits: decimals, maximumFractionDigits: decimals }).replace(/[\u202f\u00a0]/g, ' ');
+};
+
+const articles = read(path.join(SRC, 'articles.txt')).replace(/\r\n/g, '\n')
+  // Price ranges are rounded: they are orders of magnitude.
+  .replace(/\{\{([^}]+)\}\} à \{\{([^}]+)\}\}/g, (_, x, y) => `${compute(`approx(${x})`)} à ${compute(`approx(${y})`)}`)
+  .replace(/\{\{(.+?)\}\}/g, (_, e) => compute(e))
+  .split(/^@@ /m).slice(1).map((chunk) => {
+    const cut = chunk.indexOf('\n---\n');
+    const lines = chunk.slice(0, cut).split('\n');
+    const a = { slug: lines[0].trim(), body: chunk.slice(cut + 5).trim() };
+    for (const l of lines.slice(1)) { const m = l.match(/^(\w+):\s?(.*)$/); if (m) a[m[1]] = m[2].trim(); }
+    return a;
+  });
+
+const slugsPath = path.join(ROOT, 'scripts', 'blog-www-slugs.json');
+const onWww = new Set([...JSON.parse(read(slugsPath)), ...articles.map((a) => a.slug)]);
+const own = new Map(articles.map((a) => [a.slug, a]));
+const url = (slug) => `${onWww.has(slug) ? WWW : SUB}${slug}/`;
+const titleOf = (slug) => {
+  if (own.has(slug)) return own.get(slug).t;
+  const html = read(path.join(BLOG, slug, 'index.html'));
+  return html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)[1].replace(/<[^>]+>/g, '').trim();
+};
+
+const errors = [];
+for (const a of articles) {
+  if (!CLUSTERS[a.c]) errors.push(`${a.slug}: cluster`);
+  if (!IMAGES[a.img]) errors.push(`${a.slug}: image`);
+  if (a.s.length > 62) errors.push(`${a.slug}: title ${a.s.length}`);
+  if (a.d.length > 165) errors.push(`${a.slug}: description ${a.d.length}`);
+  for (const k of a.src.split(',')) if (!SOURCES[k]) errors.push(`${a.slug}: source ${k}`);
+  for (const s of [...a.r.split(','), ...[...a.body.matchAll(/\]\(@([a-z0-9-]+)\)/g)].map((m) => m[1])]) {
+    if (!own.has(s) && !fs.existsSync(path.join(BLOG, s, 'index.html'))) errors.push(`${a.slug}: link ${s}`);
+  }
+  const existing = path.join(BLOG, a.slug, 'index.html');
+  if (fs.existsSync(existing) && !read(existing).includes('name="generator" content="prix-3pl"')) errors.push(`${a.slug}: already exists`);
+}
+if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
+
+const inline = (s) => esc(s)
+  .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+  .replace(/\[([^\]]+)\]\(@([a-z0-9-]+)\)/g, (_, txt, slug) => `<a href="${url(slug)}">${txt}</a>`);
+const plain = (s) => s.replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
+
+function render(body) {
+  const html = []; const faq = []; let answer = ''; let list = null; let table = null; let q = null;
+  const flush = () => {
+    if (list) html.push(`<${list.tag}${list.tag === 'ol' ? ' class="steps"' : ''}>${list.items.map((i) => `<li>${i}</li>`).join('')}</${list.tag}>`);
+    if (table) {
+      const [head, ...rows] = table;
+      const bad = rows.find((r) => r.length !== head.length);
+      if (bad) throw new Error(`table row width: ${bad.join('|')}`);
+      html.push(`<div class="bench-wrap"><table class="bench"><thead><tr>${head.map((c) => `<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
+    }
+    list = null; table = null;
+  };
+  const item = (tag, text) => { if (!list || list.tag !== tag) { flush(); list = { tag, items: [] }; } list.items.push(inline(text)); };
+  for (const l of body.split('\n').map((x) => x.trim())) {
+    if (!l) flush();
+    else if (l.startsWith('> ')) answer = inline(l.slice(2));
+    else if (l.startsWith('## ')) { flush(); html.push(`<h2>${inline(l.slice(3))}</h2>`); }
+    else if (l.startsWith('? ')) { flush(); q = l.slice(2); }
+    else if (l.startsWith('= ')) { faq.push([q, l.slice(2)]); q = null; }
+    else if (l.startsWith('- ')) item('ul', l.slice(2));
+    else if (/^\d+\. /.test(l)) item('ol', l.replace(/^\d+\. /, ''));
+    else if (l.startsWith('|')) { if (list) flush(); (table ||= []).push(l.slice(1, -1).split('|').map((c) => inline(c.trim()))); }
+    else { flush(); html.push(`<p>${inline(l)}</p>`); }
+  }
+  flush();
+  return { html: html.join('\n'), faq, answer };
+}
+
+let seen = false;
+const STYLE = read(path.join(BLOG, 'prix-fulfillment-maroc-dh', 'index.html')).match(/<style>[\s\S]*?<\/style>/)[0]
+  .replace(/\.kpis\{display:grid[\s\S]*?@media\(max-width:480px\)\{\.photos\{grid-template-columns:1fr\}\}/g, (m) => (seen ? '' : ((seen = true), m)))
+  .replace('</style>', '.warn{font-size:14px;background:#fff7e0;border:1px solid #f0dfa8;border-radius:12px;padding:14px 18px;margin:28px 0;color:#4d4120}.srcs li{margin-bottom:6px}</style>');
+const ORG = { '@type': 'Organization', name: 'Tecxodus', url: 'https://www.tecxodus.com/' };
+
+for (const a of articles) {
+  const c = CLUSTERS[a.c]; const canon = url(a.slug); const { html, faq, answer } = render(a.body);
+  const img = `https://www.tecxodus.com/images/tecxodus-${a.img}`;
+  const src = a.src.split(',').map((k) => SOURCES[k]);
+  const crumb = a.c === 'ammps' ? `<a href="${url(AMMPS_HUB)}">${c.tag}</a>` : a.slug === HUB ? c.tag : `<a href="${url(HUB)}">${c.tag}</a>`;
+  const graph = [
+    { '@type': 'BlogPosting', '@id': `${canon}#article`, headline: a.t, description: a.d, inLanguage: 'fr-MA', datePublished: DATE, dateModified: DATE, author: ORG, publisher: ORG, image: `${img}.webp`, mainEntityOfPage: { '@type': 'WebPage', '@id': canon }, isPartOf: { '@type': 'Blog', '@id': `${WWW}#blog`, name: 'Blog Tecxodus', url: WWW }, citation: src.map((s) => s[0]), keywords: a.k },
+    { '@type': 'BreadcrumbList', itemListElement: [['Accueil', 'https://www.tecxodus.com/'], ['Blog', WWW], [a.t, canon]].map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) },
+    { '@type': 'FAQPage', '@id': `${canon}#faq`, mainEntity: faq.map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text: plain(text) } })) },
+  ];
+  const ld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
+  const warn = a.c === 'ammps'
+    ? 'Article d’information. Les tarifs et procédures de l’AMMPS peuvent changer : vérifiez la page officielle et faites confirmer votre cas avant de déposer un dossier. Les prix logistiques sont des estimations hors taxes, confirmées au devis.'
+    : 'Les prix de cet article sont des estimations hors taxes, calculées à partir de cadences et de coûts horaires indiqués. Ils ne constituent pas une offre. Le prix final dépend du produit, des volumes et du périmètre confirmés au devis.';
+  const page = `<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta name="generator" content="prix-3pl"/><title>${esc(a.s)}</title><meta content="${esc(a.d)}" name="description"/><meta content="article" property="og:type"/><meta content="fr_MA" property="og:locale"/><meta content="Tecxodus" property="og:site_name"/><meta content="${esc(a.s)}" property="og:title"/><meta content="${esc(a.d)}" property="og:description"/><meta content="${canon}" property="og:url"/><meta content="https://www.tecxodus.com/images/tecxodus-social.jpg" property="og:image"/><meta content="summary_large_image" name="twitter:card"/><meta content="index,follow,max-snippet:-1,max-image-preview:large" name="robots"/><meta content="${DATE}" property="article:modified_time"/><link href="${canon}" rel="canonical"/>${STYLE}<script type="application/ld+json">${ld}</script><link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YE0XFCRWNY"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-YE0XFCRWNY');</script>
+</head><body><header class="wrap nav"><a class="brand" href="https://www.tecxodus.com/">tec<span style="color:#6c8b38">x</span>odus.</a><nav class="navlinks"><a href="https://www.tecxodus.com/#services">Services</a><a href="https://www.tecxodus.com/logistique-ecommerce-maroc/">E-commerce</a><a href="https://www.tecxodus.com/entreposage-casablanca/">Entreposage</a><a href="${WWW}">Blog</a><a class="btn" href="https://www.tecxodus.com/#contact">Demander un devis ↗</a></nav></header><main class="wrap"><article class="article"><div class="crumb"><a href="${WWW}">Blog</a> / ${crumb}</div><div class="tag">${c.tag}</div><h1>${esc(a.t)}</h1><p class="lead">${esc(a.d)}</p><div class="article-content"><p class="byline">Par la rédaction Tecxodus · Publié le ${DATE_FR}</p><figure class="article-image"><img alt="${IMAGES[a.img]}" fetchpriority="high" sizes="(max-width: 880px) 92vw, 760px" src="${img}.webp" srcset="${img}-480.webp 480w, ${img}.webp 1200w"/></figure><p class="answer"><strong>En bref :</strong> ${answer}</p>
+${html}
+<h2>Questions fréquentes</h2>${faq.map(([x, y]) => `<h3>${inline(x)}</h3><p>${inline(y)}</p>`).join('')}
+<h2>Sources</h2><ul class="srcs">${src.map(([u, n]) => `<li><a href="${u}" rel="noopener" target="_blank">${esc(n)}</a></li>`).join('')}</ul><p>Sources consultées le ${DATE_FR}.</p>
+<p class="warn">${warn}</p></div><aside class="related"><h2>À lire aussi</h2><ul>${a.r.split(',').map((s) => `<li><a href="${url(s)}">${own.has(s) ? esc(titleOf(s)) : titleOf(s)}</a></li>`).join('')}</ul></aside><section class="cta"><strong>${c.ctaT}</strong><p>${c.ctaP}</p><a href="https://www.tecxodus.com/#contact">Demander un devis ↗</a><br/><a href="https://wa.me/212663449200?text=${encodeURIComponent(c.wa)}" rel="noopener" target="_blank">Échanger sur WhatsApp ↗</a></section></article></main><footer class="footer"><div class="wrap">Tecxodus · Softpark, dépôt A9, Bd Al Bina, Aïn Sebaâ · Casablanca · <a href="mailto:youssef@tecxodus.com">youssef@tecxodus.com</a> · <a href="https://www.tecxodus.com/politique-de-confidentialite/">Politique de confidentialité</a></div></footer></body></html>
+`;
+  fs.mkdirSync(path.join(BLOG, a.slug), { recursive: true });
+  fs.writeFileSync(path.join(BLOG, a.slug, 'index.html'), page);
+}
+
+// Links from existing articles.
+for (const [slug, targets] of Object.entries(BACKLINKS)) {
+  const file = path.join(BLOG, slug, 'index.html'); const before = read(file); let html = before;
+  for (const t of targets) {
+    if (html.includes(url(t))) continue;
+    const next = html.replace(/(<aside class="related">[\s\S]*?<ul[^>]*>)/, (m) => `${m}<li><a href="${url(t)}">${esc(own.get(t).t)}</a></li>`);
+    if (next === html) throw new Error(`no related list in ${slug}`);
+    html = next;
+  }
+  if (html !== before) fs.writeFileSync(file, html);
+}
+
+// AMMPS hub.
+const hubFile = path.join(BLOG, AMMPS_HUB, 'index.html');
+const hubBlock = `<!--prix-start--><h2>Coûts, budget et locaux</h2><ul class="hubgrid">${articles.filter((a) => a.c === 'ammps').map((a) => `<li><a href="${url(a.slug)}">${esc(a.t)}</a></li>`).join('')}</ul><!--prix-end-->`;
+const hubHtml = read(hubFile).replace(/<!--prix-start-->[\s\S]*?<!--prix-end-->/, '').replace('<div class="article-content">', '$&@@HUB@@');
+const at = hubHtml.indexOf('<h2>', hubHtml.indexOf('@@HUB@@'));
+fs.writeFileSync(hubFile, (hubHtml.slice(0, at) + hubBlock + hubHtml.slice(at)).replace('@@HUB@@', ''));
+
+// Blog index: button, cards, counter and ItemList.
+const idxPath = path.join(BLOG, 'index.html');
+let idx = read(idxPath).replace(/<!--prix-start-->[\s\S]*?<!--prix-end-->/g, '').replace(/<!--prix-nav-->[\s\S]*?<!--\/prix-nav-->/, '');
+const cards = articles.map((a) => `<article class="card" data-category="${CLUSTERS[a.c].tag}" data-search="${esc(`${a.t} ${a.k} prix tarif dh`.toLowerCase())}"><span class="tag">${CLUSTERS[a.c].tag} · Prix en DH</span><h2><a href="${url(a.slug)}">${esc(a.t)}</a></h2><p>${esc(a.d)}</p><a class="more" href="${url(a.slug)}">Lire l’article ↗</a></article>`).join('');
+idx = idx.replace('<section class="grid" id="articles">', `$&<!--prix-start-->${cards}<!--prix-end-->`);
+idx = idx.replace(/(<nav aria-label="Choisir un parcours par besoin"[^>]*>)/, `$1<!--prix-nav--><a class="btn" href="${url(HUB)}">Prix 3PL en DH</a><!--/prix-nav-->`);
+idx = idx.replace(/(id="count">)\d+ articles/, `$1${(idx.match(/<article class="card"/g) || []).length} articles`);
+idx = idx.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/, (all, json) => {
+  const d = JSON.parse(json); const l = d.mainEntity;
+  l.itemListElement = [...l.itemListElement.filter((e) => !own.has(e.url.split('/').at(-2))), ...articles.map((a) => ({ '@type': 'ListItem', url: url(a.slug), name: a.t }))];
+  l.itemListElement.forEach((e, i) => { e.position = i + 1; });
+  l.numberOfItems = l.itemListElement.length;
+  return `<script type="application/ld+json">${JSON.stringify(d)}</script>`;
+});
+for (const m of ['<!--prix-start-->', '<!--prix-nav-->']) if (!idx.includes(m)) throw new Error(`blog index: ${m} not inserted`);
+fs.writeFileSync(idxPath, idx);
+
+// llms.txt
+const llPath = path.join(ROOT, 'llms.txt');
+const ll = read(llPath).replace(/\n<!-- prix -->[\s\S]*?<!-- \/prix -->\n/, '\n').trimEnd();
+fs.writeFileSync(llPath, `${ll}\n\n<!-- prix -->\n## Prix des prestations 3PL et coûts AMMPS au Maroc (estimations hors taxes)\n${articles.map((a) => `- ${a.t} : ${url(a.slug)}`).join('\n')}\n<!-- /prix -->\n`);
+
+fs.writeFileSync(slugsPath, `${JSON.stringify([...onWww].sort(), null, 2)}\n`);
+console.log({ articles: articles.length, words: articles.map((a) => a.body.split(/\s+/).length).join(' '), www: onWww.size });

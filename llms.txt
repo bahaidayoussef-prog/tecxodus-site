@@ -406,3 +406,22 @@ Les articles du site statique sont publiés comme guides éditoriaux. Un export 
 - Checklist de l’importateur de cosmétiques : 25 points avant la première commande : https://blog.tecxodus.com/checklist-importateur-cosmetiques/
 - Les 12 erreurs qui bloquent un dossier ou un import auprès de l’AMMPS : https://blog.tecxodus.com/erreurs-frequentes-dossier-ammps/
 <!-- /ammps -->
+
+<!-- prix -->
+## Prix des prestations 3PL et coûts AMMPS au Maroc (estimations hors taxes)
+- Grille tarifaire 3PL au Maroc : le prix de chaque prestation logistique : https://www.tecxodus.com/blog/tarifs-prestations-3pl-maroc-grille/
+- Prix du stockage d’une palette à Casablanca : combien par jour et par mois ? : https://www.tecxodus.com/blog/prix-stockage-palette-casablanca/
+- Prix du dépotage d’un conteneur à Casablanca : 20 et 40 pieds : https://www.tecxodus.com/blog/prix-depotage-conteneur-casablanca/
+- Prix du copacking au Maroc : combien coûte un lot, un coffret, un kit ? : https://www.tecxodus.com/blog/prix-copacking-maroc/
+- Prix de l’étiquetage et du réétiquetage de produits au Maroc : https://www.tecxodus.com/blog/prix-etiquetage-reetiquetage-maroc/
+- Prix de la préparation de commandes B2B au Maroc : ligne, carton ou palette : https://www.tecxodus.com/blog/prix-preparation-commandes-b2b-maroc/
+- Prix de la logistique PLV au Maroc : stockage, kits et envoi en magasin : https://www.tecxodus.com/blog/prix-logistique-plv-maroc/
+- Prix du cross-docking à Casablanca : quand est-ce moins cher que stocker ? : https://www.tecxodus.com/blog/prix-cross-docking-casablanca/
+- Prix de la gestion des retours au Maroc : contrôle, remise en stock, tri : https://www.tecxodus.com/blog/prix-gestion-retours-maroc/
+- Prix d’un inventaire externalisé au Maroc : palette, carton ou pièce : https://www.tecxodus.com/blog/prix-inventaire-externalise-maroc/
+- Entrepôt en propre ou 3PL au Maroc : à partir de combien de palettes ? : https://www.tecxodus.com/blog/entrepot-propre-ou-3pl-cout/
+- Tarifs AMMPS : le prix officiel des certificats et enregistrements au Maroc : https://www.tecxodus.com/blog/tarifs-ammps-enregistrement-certificats/
+- Importer des cosmétiques au Maroc : quel budget prévoir hors achat ? : https://www.tecxodus.com/blog/cout-importation-cosmetiques-budget/
+- Prix du stockage de cosmétiques et de dispositifs médicaux au Maroc : https://www.tecxodus.com/blog/prix-stockage-cosmetiques-dispositifs-medicaux/
+- Locaux cosmétiques : le sous-sol interdit et les plans exigés par l’AMMPS : https://www.tecxodus.com/blog/locaux-cosmetiques-sous-sol-interdit-ammps/
+<!-- /prix -->

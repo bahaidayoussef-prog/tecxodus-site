@@ -1,0 +1,767 @@
+@@ tarifs-prestations-3pl-maroc-grille
+t: Grille tarifaire 3PL au Maroc : le prix de chaque prestation logistique
+s: Grille tarifaire 3PL au Maroc : prix en DH par prestation
+d: Stockage, réception, dépotage, préparation, étiquetage, copacking, retours : les prix approximatifs en DH de chaque prestation 3PL et un exemple de facture.
+c: prix
+k: grille tarifaire prestation logistique, tarif 3PL Maroc, prix logistique Casablanca
+img: operations
+src: smig,cleiss,jcd
+r: prix-stockage-palette-casablanca,prix-copacking-maroc,entrepot-propre-ou-3pl-cout,prix-fulfillment-maroc-dh
+---
+> Comptez environ {{S}} DH par palette et par jour de stockage, {{C/12}} à {{C/8}} DH par palette reçue ou expédiée, {{L}} DH par ligne de commande préparée et {{H/400}} à {{H/200}} DH par étiquette posée. Le stockage pèse souvent plus de la moitié de la facture d’un importateur, la livraison plus de 90 % de celle d’un e-commerçant.
+## La grille, prestation par prestation
+|Prestation|Unité|Prix approximatif|Détail|
+|Stockage|palette / jour|{{S}} DH (≈ {{S*30}} DH par mois)|[Prix du stockage](@prix-stockage-palette-casablanca)|
+|Réception et mise en stock|palette|{{C/12}} à {{C/8}} DH|[Dépotage et réception](@prix-depotage-conteneur-casablanca)|
+|Dépotage d’un 20 pieds en vrac|conteneur|{{H*8}} à {{H*12}} DH|[Dépotage et réception](@prix-depotage-conteneur-casablanca)|
+|Dépotage d’un 40 pieds en vrac|conteneur|{{H*14}} à {{H*22}} DH|[Dépotage et réception](@prix-depotage-conteneur-casablanca)|
+|Préparation de commande|ligne|{{L}} DH|[Préparation B2B](@prix-preparation-commandes-b2b-maroc)|
+|Étiquetage simple|unité|{{H/400}} à {{H/200}} DH|[Étiquetage](@prix-etiquetage-reetiquetage-maroc)|
+|Mise en lot, fardelage|lot|{{H/120}} à {{H/60}} DH|[Copacking](@prix-copacking-maroc)|
+|Coffret de 4 à 6 composants|coffret|{{H/40}} à {{H/20}} DH|[Copacking](@prix-copacking-maroc)|
+|Kit PLV|kit|{{H/15}} à {{H/8}} DH|[Logistique PLV](@prix-logistique-plv-maroc)|
+|Cross-docking|palette|{{2*C/12}} à {{2*C/8}} DH|[Cross-docking](@prix-cross-docking-casablanca)|
+|Contrôle d’un retour|colis|{{H/25}} à {{H/12}} DH|[Retours](@prix-gestion-retours-maroc)|
+|Comptage d’inventaire|palette complète|{{H/100}} à {{H/60}} DH|[Inventaire](@prix-inventaire-externalise-maroc)|
+|Livraison d’un colis|colis|{{V}} DH partout au Maroc|[Fulfillment e-commerce](@prix-fulfillment-maroc-dh)|
+## D’où viennent ces chiffres
+Trois tarifs sont des exemples Tecxodus déjà publiés : le stockage, la ligne de commande et la livraison. Les autres sont calculés : un coût horaire divisé par une cadence.
+- **Heure d’opérateur : {{H}} DH**, hypothèse de facturation. Le SMIG est de {{SMIG}} DH par heure en 2026, soit {{SMIG*(1+CH)}} DH avec les charges patronales. Le reste couvre l’encadrement, les congés, les temps morts, le matériel et la marge.
+- **Heure de cariste avec chariot : {{C}} DH**, hypothèse qui ajoute la machine, l’énergie et l’entretien.
+- **Cadence** : elle dépend de votre produit. C’est elle qui fait l’écart entre le bas et le haut de chaque fourchette.
+La même méthode vous sert à contrôler n’importe quel devis : demandez la cadence retenue, puis divisez.
+## Exemple de facture mensuelle pour un importateur
+Hypothèses : un conteneur de 40 pieds en vrac, 40 palettes en stock moyen, 480 lignes préparées, 30 palettes expédiées et 1 000 unités à étiqueter.
+|Poste|Calcul|Montant|
+|Dépotage|17,5 heures × {{H}} DH|{{17.5*H}} DH|
+|Réception|24 palettes × {{C/10}} DH|{{24*C/10}} DH|
+|Stockage|40 palettes × 30 jours × {{S}} DH|{{40*30*S}} DH|
+|Préparation|480 lignes × {{L}} DH|{{480*L}} DH|
+|Sorties|30 palettes × {{C/10}} DH|{{30*C/10}} DH|
+|Étiquetage|1 000 unités × {{H/250}} DH|{{1000*H/250}} DH|
+|**Total hors transport**||**{{17.5*H+24*C/10+40*30*S+480*L+30*C/10+1000*H/250}} DH**|
+Le stockage représente {{pct(40*30*S,17.5*H+24*C/10+40*30*S+480*L+30*C/10+1000*H/250)}} % du total. Pour ce profil, faire tourner le stock plus vite rapporte plus que négocier l’étiquetage.
+## Ce qui n’est pas dans la grille
+- les consommables : cartons, film, étiquettes, calage ;
+- le transport de palettes, chiffré selon la ville et le volume ;
+- les frais de démarrage et le minimum mensuel, s’il y en a un ;
+- l’assurance de la marchandise ;
+- les heures de nuit, les jours fériés et les urgences.
+Demandez que chacun de ces postes apparaisse dans l’offre, même à zéro. Notre article sur [les formules de prix](@formules-prix-prestation-logistique) explique les modes de facturation.
+## Comparer avec la France
+Un logisticien français affiche 8 € par palette et par mois, 3,50 € par palette reçue et 30 € par heure hors devis. La palette stockée coûte donc un prix voisin dans les deux pays. L’écart se fait sur la main-d’œuvre, donc sur le copacking, l’étiquetage et la préparation.
+? Quel est le tarif d’un prestataire 3PL au Maroc ?
+= Il n’y a pas de forfait unique. À titre d’exemple : {{S}} DH par palette et par jour, {{L}} DH par ligne préparée, {{C/12}} à {{C/8}} DH par palette reçue et {{V}} DH par colis livré.
+? Ces prix sont-ils définitifs ?
+= Non. Ce sont des ordres de grandeur hors taxes. Le devis dépend du produit, des volumes, de la durée et des cadences observées.
+? Existe-t-il un minimum de facturation ?
+= Certains prestataires en appliquent un. Posez la question avant de comparer les prix unitaires, surtout sous dix palettes.
+
+@@ prix-stockage-palette-casablanca
+t: Prix du stockage d’une palette à Casablanca : combien par jour et par mois ?
+s: Prix du stockage d’une palette à Casablanca (DH)
+d: Prix du stockage d’une palette à Casablanca en DH, par jour et par mois, exemples pour 10, 50 et 200 palettes, et comparaison avec un loyer au m².
+c: prix
+k: prix stockage palette Casablanca, tarif palette mois Maroc, entreposage palette
+img: stockage
+src: maroctl,jcd
+r: entrepot-propre-ou-3pl-cout,tarifs-prestations-3pl-maroc-grille,prix-entreposage-casablanca-facteurs,calcul-emplacements-palettes-entrepot
+---
+> Une palette stockée à Casablanca coûte environ {{S}} DH par jour, soit {{S*30}} DH par mois, au tarif d’exemple Tecxodus. Dix palettes reviennent à {{10*S*30}} DH par mois et cinquante à {{50*S*30}} DH, hors réception, sorties et préparation.
+## Le coût selon le nombre de palettes
+|Palettes en stock|Par jour|Par mois (30 jours)|Par an (360 jours)|
+|10|{{10*S}} DH|{{10*S*30}} DH|{{10*S*360}} DH|
+|50|{{50*S}} DH|{{50*S*30}} DH|{{50*S*360}} DH|
+|100|{{100*S}} DH|{{100*S*30}} DH|{{100*S*360}} DH|
+|200|{{200*S}} DH|{{200*S*30}} DH|{{200*S*360}} DH|
+Ce tableau applique le même tarif à tous les volumes. En pratique, un gros volume stable se négocie, et un très petit volume peut se heurter à un minimum mensuel.
+## Facturation au jour ou au mois : la différence compte
+Prenons 60 palettes reçues le 1er du mois, dont 20 sortent le 10 et 20 autres le 20.
+|Mode|Calcul|Coût|
+|Au jour|(60 × 10 + 40 × 10 + 20 × 10) × {{S}} DH|{{(600+400+200)*S}} DH|
+|Au mois entamé|60 × {{S*30}} DH|{{60*S*30}} DH|
+Le même stock coûte {{60*S*30-(1200*S)}} DH de plus avec une facturation au mois entamé. Si vos produits tournent vite, exigez le jour ou la quinzaine.
+## Ce qui change le prix d’une palette
+- **La hauteur** : une palette de 2,20 m peut occuper deux emplacements standard.
+- **Le poids** : au-delà de la charge admise par la lisse, la palette reste au sol.
+- **Le gerbage** : une palette non gerbable hors rayonnage bloque toute la hauteur.
+- **Le format** : une 100 × 120 prend plus de place qu’une [palette Europe](@palette-europe-120x80-entrepot).
+- **Le produit** : température, valeur ou suivi par lot ajoutent des contraintes.
+Avant de demander un prix, mesurez dix palettes réelles, film compris. Une moyenne vaut mieux que la dimension du catalogue.
+## Palette ou mètre carré ?
+Un loyer d’entrepôt de classe A se situe entre 55 et 80 DH par m² et par mois à Casablanca, et entre 40 et 60 DH en classe B, avant charges. Ce loyer paie des murs vides : le rayonnage, le chariot, le personnel et les allées restent à votre charge. Le prix à la palette les inclut et suit votre stock. Le calcul complet est dans [entrepôt en propre ou 3PL](@entrepot-propre-ou-3pl-cout).
+## Réduire la facture sans changer de prestataire
+1. Sortez les références qui n’ont pas bougé depuis six mois.
+2. Regroupez les palettes entamées d’un même article.
+3. Étalez les arrivages au lieu de tout recevoir d’un coup.
+4. Montez les palettes jusqu’à la hauteur maximale de l’emplacement.
+Sur 100 palettes, en libérer 15 économise {{15*S*30}} DH par mois.
+? Combien coûte le stockage d’une palette par mois à Casablanca ?
+= Environ {{S*30}} DH par mois, sur la base d’un tarif d’exemple de {{S}} DH par palette et par jour.
+? Peut-on stocker une seule palette ?
+= C’est possible chez certains prestataires, mais le minimum de facturation ou les frais fixes pèsent alors plus que le stockage.
+? La réception est-elle comprise dans le prix de stockage ?
+= Non, en général. L’entrée et la sortie se facturent à part, autour de {{C/12}} à {{C/8}} DH par palette et par mouvement.
+
+@@ prix-depotage-conteneur-casablanca
+t: Prix du dépotage d’un conteneur à Casablanca : 20 et 40 pieds
+s: Prix du dépotage d’un conteneur 20 ou 40 pieds à Casablanca
+d: Prix du dépotage d’un conteneur à Casablanca en DH : 20 et 40 pieds, vrac ou palettes, tarif du port, réception en entrepôt et moyens de payer moins.
+c: prix
+k: prix dépotage conteneur Casablanca, déchargement conteneur, tarif réception palette
+img: reception
+src: marsa,smig
+r: depotage-conteneur-premier-importateur-maroc,cout-importation-cosmetiques-budget,tarifs-prestations-3pl-maroc-grille,reception-colis-vrac-entrepot
+---
+> En entrepôt, le dépotage d’un conteneur chargé en vrac coûte environ {{H*8}} à {{H*12}} DH pour un 20 pieds et {{H*14}} à {{H*22}} DH pour un 40 pieds. Un conteneur déjà palettisé revient bien moins cher : il se décharge au chariot en une heure ou deux.
+## Le prix selon le conteneur
+|Conteneur|Temps estimé|Prix approximatif|
+|20 pieds en vrac|8 à 12 heures-homme|{{H*8}} à {{H*12}} DH|
+|40 pieds en vrac|14 à 22 heures-homme|{{H*14}} à {{H*22}} DH|
+|20 pieds palettisé, environ 10 palettes|sorties au chariot|{{10*C/12}} à {{10*C/8}} DH|
+|40 pieds palettisé, environ 21 palettes|sorties au chariot|{{21*C/12}} à {{21*C/8}} DH|
+Une heure-homme est le travail d’une personne pendant une heure : 16 heures-homme, c’est quatre personnes pendant quatre heures.
+## Au port ou à l’entrepôt ?
+Le tarif public 2025 de Marsa Maroc au terminal TC3 de Casablanca affiche 1 071,20 DH pour le dépotage ou l’empotage d’un conteneur par le concessionnaire. Le magasinage s’ajoute : pour un 20 pieds plein, 35,73 DH par jour les cinq premiers jours, 71,47 DH du sixième au quinzième, puis 285,64 DH par jour au-delà de quinze jours.
+|Durée au port d’un 20 pieds plein|Magasinage estimé|
+|5 jours|{{5*35.73}} DH|
+|15 jours|{{5*35.73+10*71.47}} DH|
+|25 jours|{{5*35.73+10*71.47+10*285.64}} DH|
+Calcul par tranches successives, à faire confirmer par votre transitaire. La leçon est simple : au-delà du quinzième jour, trois ou quatre jours de retard coûtent plus cher que le dépotage lui-même.
+## Ce qui fait monter le temps de dépotage
+- des cartons de tailles différentes, sans plan de chargement ;
+- plusieurs références mélangées dans la même rangée ;
+- des colis de plus de 25 kg à porter à deux ;
+- l’absence de liste de colisage à l’arrivée ;
+- un étiquetage à faire avant la mise en stock.
+Notre [guide du premier dépotage](@depotage-conteneur-premier-importateur-maroc) donne les documents à préparer.
+## Exemple : 40 pieds de 900 cartons, 12 références
+|Étape|Hypothèse|Coût|
+|Déchargement et tri|16 heures-homme|{{16*H}} DH|
+|Mise en stock|24 palettes × {{C/10}} DH|{{24*C/10}} DH|
+|Stockage du premier mois|24 palettes × {{S*30}} DH|{{24*S*30}} DH|
+|**Total du premier mois**||**{{16*H+24*C/10+24*S*30}} DH**|
+Rapporté au carton, le dépotage coûte {{16*H/900}} DH et la mise en stock {{24*C/10/900}} DH, hors palettes et film.
+## Payer moins : agir avant le départ
+1. Demandez au fournisseur de charger référence par référence.
+2. Faites marquer chaque carton avec la référence, la quantité et le lot.
+3. Comparez le chargement palettisé : moins de marchandise par conteneur, mais un déchargement plus rapide.
+4. Envoyez la liste de colisage à l’entrepôt avant l’arrivée du navire.
+? Combien de temps faut-il pour vider un 40 pieds en vrac ?
+= Comptez 14 à 22 heures-homme, soit une demi-journée environ avec quatre personnes et des cartons homogènes.
+? Le transport du port à l’entrepôt est-il compris ?
+= Non. Le transport du conteneur et le retour du vide se facturent à part.
+? Faut-il palettiser au départ ?
+= Cela réduit la manutention mais aussi le volume chargé. Comparez le fret par carton, pas seulement le prix du dépotage.
+
+@@ prix-copacking-maroc
+t: Prix du copacking au Maroc : combien coûte un lot, un coffret, un kit ?
+s: Prix du copacking au Maroc : lot, coffret, kit (DH)
+d: Prix du copacking au Maroc en DH par unité : mise en lot, fardelage, coffrets et kits. Méthode de calcul, cadences et exemple pour 5 000 coffrets.
+c: prix
+k: prix copacking Maroc, tarif conditionnement à façon, coût coffret promotionnel
+img: operations
+src: smig,cleiss,hellopro
+r: copacking-definition-entrepot,preparation-kit-coffret-entrepot,prix-etiquetage-reetiquetage-maroc,conditionnement-a-facon-logistique
+---
+> Au Maroc, la main-d’œuvre de copacking coûte environ {{H/120}} à {{H/60}} DH pour un lot simple, {{H/40}} à {{H/20}} DH pour un coffret de 4 à 6 composants et {{H/15}} à {{H/8}} DH pour un coffret complexe. Les emballages, films et étiquettes s’ajoutent.
+## Les prix par type d’opération
+|Opération|Cadence par personne|Prix approximatif|
+|Lot de 2 à 6 produits, film ou manchon|60 à 120 lots par heure|{{H/120}} à {{H/60}} DH|
+|Ajout d’un cadeau ou d’un échantillon|100 à 200 unités par heure|{{H/200}} à {{H/100}} DH|
+|Coffret de 4 à 6 composants|20 à 40 coffrets par heure|{{H/40}} à {{H/20}} DH|
+|Coffret complexe de 8 à 12 composants|8 à 15 coffrets par heure|{{H/15}} à {{H/8}} DH|
+|Déconditionnement et remise en carton|100 à 200 unités par heure|{{H/200}} à {{H/100}} DH|
+Le calcul est toujours le même : {{H}} DH par heure d’opérateur, divisés par la cadence. À titre de comparaison, un guide d’achat français donne 0,5 à 4 € par unité pour les opérations standards.
+## Exemple : 5 000 coffrets de cinq produits
+|Poste|Calcul|Montant|
+|Assemblage|5 000 ÷ 30 par heure × {{H}} DH|{{5000/30*H}} DH|
+|Mise en place, échantillon validé|6 heures × {{H}} DH|{{6*H}} DH|
+|Réception des composants|20 palettes × {{C/10}} DH|{{20*C/10}} DH|
+|Contrôle final|10 heures × {{H}} DH|{{10*H}} DH|
+|**Total main-d’œuvre**||**{{5000/30*H+16*H+20*C/10}} DH**|
+|**Par coffret**||**{{(5000/30*H+16*H+20*C/10)/5000}} DH**|
+Avec six personnes à 30 coffrets par heure, l’assemblage dure environ 28 heures, soit quatre jours de travail. Prévoyez la marge avant la date de mise en rayon.
+## Pourquoi un petit lot coûte plus cher à l’unité
+La mise en place ne dépend pas de la quantité. Les mêmes 6 heures de préparation pèsent {{6*H/500}} DH par coffret sur 500 unités, et {{6*H/5000}} DH sur 5 000. Regrouper deux petites opérations peut diviser ce poste par deux.
+## Ce qui fait déraper un devis
+- un composant manquant qui arrête la ligne ;
+- une boîte à monter soi-même, alors que le devis prévoyait une boîte prête ;
+- un sens de pose ou une position imposée, découverte après le chiffrage ;
+- un taux de casse non prévu ;
+- un contrôle à 100 % au lieu d’un contrôle par échantillon.
+La parade : [valider un échantillon pilote](@valider-echantillon-pilote-copacking) et chronométrer cinquante unités avant de signer le prix.
+## Les informations à envoyer pour un prix fiable
+1. la liste des composants, avec photo et dimensions ;
+2. la quantité totale et la date de livraison ;
+3. l’emballage prévu et qui le fournit ;
+4. les étiquettes, codes-barres et mentions à poser ;
+5. le format final : carton, palette, destination.
+? Le prix du copacking comprend-il les emballages ?
+= Non, les montants de cet article couvrent la main-d’œuvre. Boîtes, films, calages et étiquettes sont fournis par vous ou chiffrés à part.
+? Quelle quantité minimale faut-il prévoir ?
+= Il n’y a pas de seuil universel. Sous quelques centaines d’unités, la mise en place pèse lourd dans le prix unitaire.
+? Peut-on faire le copacking chez le client ?
+= Oui, quand le matériel et l’espace le permettent. Le devis ajoute alors le déplacement de l’équipe.
+
+@@ prix-etiquetage-reetiquetage-maroc
+t: Prix de l’étiquetage et du réétiquetage de produits au Maroc
+s: Prix de l’étiquetage et du réétiquetage au Maroc (DH)
+d: Prix de l’étiquetage au Maroc en DH par unité : pose simple, produit à sortir du carton, réétiquetage avec retrait. Exemple chiffré pour 20 000 produits.
+c: prix
+k: prix étiquetage Maroc, réétiquetage produit importé, étiquette arabe français
+img: operations
+src: smig,cleiss
+r: etiquetage-reetiquetage-produit-entrepot,reetiquetage-cosmetiques-entrepot-regles,etiquetage-cosmetique-arabe-francais,prix-copacking-maroc
+---
+> Poser une étiquette sur un produit accessible coûte environ {{H/400}} à {{H/200}} DH. S’il faut ouvrir le carton, sortir le produit, étiqueter et remballer, comptez {{H/200}} à {{H/100}} DH par unité. L’impression des étiquettes s’ajoute.
+## Le prix dépend du geste
+|Travail demandé|Cadence par personne|Prix approximatif|
+|Étiquette sur carton ou produit accessible|200 à 400 par heure|{{H/400}} à {{H/200}} DH|
+|Sortir du carton, étiqueter, remballer|100 à 200 par heure|{{H/200}} à {{H/100}} DH|
+|Retirer l’ancienne étiquette puis reposer|50 à 100 par heure|{{H/100}} à {{H/50}} DH|
+|Étiquette avec date ou lot à saisir|100 à 150 par heure|{{H/150}} à {{H/100}} DH|
+L’étiquette elle-même est rarement le poste principal. C’est l’ouverture et la fermeture du carton qui prennent du temps.
+## Exemple : 20 000 produits importés à étiqueter
+Les produits sont dans 500 cartons de 40 unités. L’étiquette est fournie.
+|Poste|Calcul|Montant|
+|Étiquetage avec déballage|20 000 ÷ 150 par heure × {{H}} DH|{{20000/150*H}} DH|
+|Contrôle d’un produit sur cinquante|400 contrôles, 3 heures|{{3*H}} DH|
+|Mouvements de palettes|20 palettes × {{C/10}} DH × 2|{{40*C/10}} DH|
+|**Total**||**{{20000/150*H+3*H+40*C/10}} DH**|
+|**Par produit**||**{{(20000/150*H+3*H+40*C/10)/20000}} DH**|
+Avec huit personnes, il faut environ 17 heures de travail, soit deux à trois jours.
+## Étiqueter à l’usine ou à l’arrivée ?
+|Critère|À l’usine|À Casablanca|
+|Coût unitaire|souvent intégré au produit|{{H/200}} à {{H/100}} DH avec déballage|
+|Risque d’erreur de texte|découvert à l’arrivée|corrigé avant la pose|
+|Souplesse|une version par production|quantité ajustée à la vente|
+|Contrôle|à distance|sur place|
+Si la réglementation impose l’étiquetage avant le dédouanement ou la mise sur le marché, la question du prix passe après. Vérifiez ce point avec votre transitaire.
+## Attention aux produits réglementés
+Réétiqueter un cosmétique ou un dispositif médical n’est pas une simple opération d’entrepôt. Le texte doit correspondre au dossier déposé, et le donneur d’ordre valide la maquette. Les règles sont résumées dans [réétiqueter des cosmétiques en entrepôt](@reetiquetage-cosmetiques-entrepot-regles).
+## Trois moyens de baisser le prix
+1. Choisissez un emplacement d’étiquette visible sans sortir le produit.
+2. Livrez les étiquettes en rouleau, dans le bon sens de pose.
+3. Étiquetez à la réception, avant la mise en stock : vous évitez deux mouvements par palette.
+? Combien coûte la pose d’une étiquette ?
+= Environ {{H/400}} à {{H/200}} DH si le produit est accessible, {{H/200}} à {{H/100}} DH s’il faut le sortir de son carton.
+? L’impression est-elle comprise ?
+= Non. Elle se chiffre selon le format, la matière, la quantité et les données variables.
+? Peut-on étiqueter seulement une partie du stock ?
+= Oui. C’est utile quand une même référence part vers plusieurs marchés ou enseignes.
+
+@@ prix-preparation-commandes-b2b-maroc
+t: Prix de la préparation de commandes B2B au Maroc : ligne, carton ou palette
+s: Prix de la préparation de commandes B2B au Maroc (DH)
+d: Prix de la préparation de commandes B2B au Maroc : tarif à la ligne, au carton et à la palette, avec trois profils chiffrés et le mode le moins cher.
+c: prix
+k: prix préparation commande Maroc, tarif picking, préparation B2B GMS
+img: preparation
+src: smig,jcd
+r: preparation-commandes-gms,picking-entrepot-definition-processus,prix-fulfillment-maroc-dh,tarifs-prestations-3pl-maroc-grille
+---
+> En B2B, la préparation se facture à la ligne (environ {{L}} DH), au carton (environ {{H/200}} à {{H/120}} DH) ou à la palette complète ({{C/12}} à {{C/8}} DH). Le bon mode dépend du nombre de cartons par ligne : à la ligne si vos clients prennent peu de références en quantité, au carton dans le cas inverse.
+## Les trois façons de facturer
+|Mode|Prix approximatif|Adapté à|
+|À la ligne|{{L}} DH par ligne|commandes avec plusieurs unités par référence|
+|Au carton|{{H/200}} à {{H/120}} DH par carton|commandes en cartons complets|
+|À la palette|{{C/12}} à {{C/8}} DH par palette|grossistes, plateformes de distribution|
+Une ligne est une référence demandée dans une commande, quelle que soit la quantité. Dix cartons du même article forment une seule ligne.
+## Trois profils, trois résultats
+|Profil mensuel|À la ligne|Au carton ({{H/160}} DH)|
+|Détaillants : 1 000 lignes, 1 carton par ligne|{{1000*L}} DH|{{1000*H/160}} DH|
+|Demi-gros : 1 000 lignes, 4 cartons par ligne|{{1000*L}} DH|{{4000*H/160}} DH|
+|GMS : 300 lignes, 20 cartons par ligne|{{300*L}} DH|{{6000*H/160}} DH|
+Sur le papier, la ligne gagne dès deux cartons. Aucun prestataire ne tiendra pourtant {{L}} DH pour déplacer vingt cartons : au-delà d’un certain nombre d’unités par ligne, attendez-vous à un complément. Écrivez ce seuil dans le contrat.
+## Les suppléments fréquents en B2B
+- palette hétérogène avec ordre de pose imposé ;
+- étiquette logistique ou bon de livraison au format de l’enseigne ;
+- contrôle de date minimale restante ;
+- préparation urgente après l’heure limite ;
+- filmage : environ {{H/20}} à {{H/12}} DH de main-d’œuvre par palette, film en plus.
+Les exigences des enseignes sont détaillées dans [préparer des commandes GMS](@preparation-commandes-gms).
+## Exemple : un distributeur livré deux fois par semaine
+Chaque mois : 80 commandes, 640 lignes, 45 palettes expédiées.
+|Poste|Calcul|Montant|
+|Préparation|640 lignes × {{L}} DH|{{640*L}} DH|
+|Filmage|45 palettes × {{H/15}} DH|{{45*H/15}} DH|
+|Chargement|45 palettes × {{C/10}} DH|{{45*C/10}} DH|
+|**Total**||**{{640*L+45*H/15+45*C/10}} DH**|
+|**Par commande**||**{{(640*L+45*H/15+45*C/10)/80}} DH**|
+Dans cet exemple, charger les palettes coûte un peu plus que préparer les lignes. Mieux remplir les palettes compte donc autant que négocier la ligne.
+## Les données à sortir avant de demander un prix
+1. commandes et lignes par mois, sur douze mois ;
+2. unités ou cartons par ligne, en moyenne et au maximum ;
+3. part des palettes complètes ;
+4. jours et heures de livraison imposés ;
+5. exigences documentaires de chaque client.
+? Quel est le prix d’une ligne de commande au Maroc ?
+= {{L}} DH au tarif d’exemple Tecxodus, pour une préparation simple sans exigence particulière.
+? Ligne ou commande : que choisir ?
+= La ligne reflète mieux le travail réel. Un prix par commande avantage les grosses commandes et pénalise les petites.
+? Le transport est-il compris ?
+= Non. La livraison de palettes se chiffre selon la ville, le volume et les contraintes du client.
+
+@@ prix-logistique-plv-maroc
+t: Prix de la logistique PLV au Maroc : stockage, kits et envoi en magasin
+s: Prix de la logistique PLV au Maroc : stockage, kits, envoi
+d: Prix d’une campagne PLV au Maroc en DH : stockage du matériel, préparation de kits par magasin, envoi et retours. Exemple chiffré pour 150 points de vente.
+c: prix
+k: prix logistique PLV, stockage PLV Maroc, kit PLV magasin, colisage PLV
+img: expedition
+src: smig
+r: preparer-campagne-plv-entrepot,versionner-kits-campagne-marketing,reliquat-campagne-plv-stock,prix-copacking-maroc
+---
+> Pour une campagne PLV, comptez environ {{H/15}} à {{H/8}} DH de main-d’œuvre par kit simple et {{H/6}} à {{H/3}} DH par kit volumineux avec présentoir. S’ajoutent le stockage à {{S}} DH par palette et par jour, puis l’envoi, à partir de {{V}} DH pour un colis standard.
+## Les postes d’une campagne
+|Poste|Unité|Prix approximatif|
+|Réception du matériel imprimé|palette|{{C/12}} à {{C/8}} DH|
+|Stockage|palette / jour|{{S}} DH|
+|Kit simple : affiches, stickers, fiche de pose|kit|{{H/15}} à {{H/8}} DH|
+|Kit volumineux avec présentoir|kit|{{H/6}} à {{H/3}} DH|
+|Envoi d’un colis standard|colis|{{V}} DH|
+|Envoi hors gabarit|destination|sur devis|
+Le tarif de {{V}} DH vaut pour un colis courant. Un présentoir de 1,80 m, un totem ou un paquet fragile demande un transport spécifique.
+## Exemple : 150 magasins, deux versions de kit
+Hypothèses : 100 kits simples, 50 kits avec présentoir, 12 palettes stockées 20 jours. Les 100 kits simples partent en colis standard.
+|Poste|Calcul|Montant|
+|Réception|12 palettes × {{C/10}} DH|{{12*C/10}} DH|
+|Stockage|12 × 20 jours × {{S}} DH|{{12*20*S}} DH|
+|Kits simples|100 ÷ 10 par heure × {{H}} DH|{{100/10*H}} DH|
+|Kits avec présentoir|50 ÷ 4 par heure × {{H}} DH|{{50/4*H}} DH|
+|Mise en place et contrôle|8 heures × {{H}} DH|{{8*H}} DH|
+|Envoi des kits simples|100 colis × {{V}} DH|{{100*V}} DH|
+|**Total hors envoi des présentoirs**||**{{12*C/10+12*20*S+100/10*H+50/4*H+8*H+100*V}} DH**|
+L’envoi représente ici plus de la moitié du budget. Regrouper les magasins d’une même ville dans une tournée est souvent la première économie.
+## Le coût caché : les versions
+Une affiche en français, une en arabe, deux tailles de vitrine et trois prix régionaux donnent douze combinaisons. Chaque version ajoute un emplacement, un contrôle et un risque d’erreur. Limitez les versions, ou préparez un tronc commun complété par une pochette. La méthode est décrite dans [versionner les kits d’une campagne](@versionner-kits-campagne-marketing).
+## Que faire du reliquat ?
+Quatre palettes oubliées après la campagne coûtent {{4*S*30}} DH par mois, soit {{4*S*360}} DH par an. Fixez dès le départ une date de décision : réemploi, retour ou destruction. Notre article sur [le reliquat de campagne](@reliquat-campagne-plv-stock) propose une règle simple.
+## Les informations pour un devis juste
+1. le nombre de points de vente, par ville ;
+2. la composition de chaque version, avec dimensions pliées ;
+3. la date de réception du matériel et la date de pose ;
+4. le mode de livraison : colis, tournée ou retrait ;
+5. la destination du reliquat.
+? Quel est le prix d’un kit PLV ?
+= Environ {{H/15}} à {{H/8}} DH de main-d’œuvre pour un kit simple, davantage avec un présentoir à emballer.
+? La pose en magasin est-elle comprise ?
+= Non. La pose est un métier distinct. La logistique s’arrête à la remise du kit complet au bon magasin.
+? Quel délai prévoir ?
+= Pour 150 magasins, prévoyez plusieurs jours entre la réception complète du matériel et le départ. Un seul élément imprimé manquant suffit à bloquer l’ensemble.
+
+@@ prix-cross-docking-casablanca
+t: Prix du cross-docking à Casablanca : quand est-ce moins cher que stocker ?
+s: Prix du cross-docking à Casablanca (DH par palette)
+d: Prix du cross-docking à Casablanca en DH par palette, comparaison avec un stockage court et exemple d’éclatement d’un arrivage vers plusieurs villes.
+c: prix
+k: prix cross-docking, transbordement palette Casablanca, éclatement marchandises
+img: expedition
+src: smig
+r: cross-docking-ou-entreposage,consolidation-expeditions-logistique,prix-stockage-palette-casablanca,livraison-marchandises-plusieurs-destinations
+---
+> Le cross-docking coûte environ {{2*C/12}} à {{2*C/8}} DH par palette : une entrée et une sortie, sans mise en rayon. L’économie sur le stockage est faible pour quelques jours. Le vrai gain vient du délai et du transport, quand vous éclatez un arrivage vers plusieurs destinations.
+## Ce que vous payez
+|Opération|Prix approximatif|
+|Déchargement et contrôle|{{C/12}} à {{C/8}} DH par palette|
+|Rechargement|{{C/12}} à {{C/8}} DH par palette|
+|Tri par destination|{{H/60}} à {{H/30}} DH par carton trié|
+|Refilmage|{{H/20}} à {{H/12}} DH de main-d’œuvre par palette, film en plus|
+Une palette qui traverse le quai sans être ouverte reste en bas de la fourchette. Dès qu’il faut l’ouvrir et trier, le tri devient le premier poste.
+## Cross-docking ou stockage de quelques jours ?
+|Durée sur site|Mouvements|Stockage|Total par palette|
+|Le jour même|{{2*C/10}} DH|0 DH|{{2*C/10}} DH|
+|3 jours|{{2*C/10}} DH|{{3*S}} DH|{{2*C/10+3*S}} DH|
+|10 jours|{{2*C/10}} DH|{{10*S}} DH|{{2*C/10+10*S}} DH|
+|30 jours|{{2*C/10}} DH|{{30*S}} DH|{{2*C/10+30*S}} DH|
+Trois jours de tampon n’ajoutent que {{3*S}} DH par palette. Si vos livraisons ne sont pas confirmées, payer ce tampon coûte moins cher que faire attendre un camion.
+## Exemple : 20 palettes à répartir vers quatre villes
+Un camion arrive avec 20 palettes. Douze repartent telles quelles. Huit sont ouvertes et triées, soit 320 cartons.
+|Poste|Calcul|Montant|
+|Entrée et sortie|20 palettes × {{2*C/10}} DH|{{20*2*C/10}} DH|
+|Tri|320 cartons × {{H/40}} DH|{{320*H/40}} DH|
+|Refilmage|8 palettes × {{H/15}} DH|{{8*H/15}} DH|
+|**Total**||**{{40*C/10+320*H/40+8*H/15}} DH**|
+|**Par palette**||**{{(40*C/10+320*H/40+8*H/15)/20}} DH**|
+Le tri coûte autant que tous les mouvements réunis. Un fournisseur qui prépare une palette par ville supprime ce poste.
+## Les conditions pour que cela fonctionne
+- un avis d’arrivée avec le contenu exact ;
+- des destinations connues avant le déchargement ;
+- des camions de départ réservés ;
+- une règle écrite pour les manquants et les colis abîmés ;
+- une zone tampon si un départ est reporté.
+Sans ces conditions, le flux se transforme en stockage improvisé, au prix fort. Notre comparatif [cross-docking ou entreposage](@cross-docking-ou-entreposage) aide à trancher.
+? Combien coûte le cross-docking d’une palette ?
+= Environ {{2*C/12}} à {{2*C/8}} DH pour l’entrée et la sortie, hors tri, film et transport.
+? Le cross-docking supprime-t-il le stock ?
+= Non. Il déplace la marchandise plus vite, mais le stock existe toujours chez le fournisseur, en transit ou chez le client.
+? Peut-on faire du cross-docking avec un conteneur en vrac ?
+= Oui, mais il faut le dépoter et le trier. Le coût se rapproche alors d’une réception classique.
+
+@@ prix-gestion-retours-maroc
+t: Prix de la gestion des retours au Maroc : contrôle, remise en stock, tri
+s: Prix de la gestion des retours au Maroc (DH par colis)
+d: Prix de la gestion des retours au Maroc en DH par colis : contrôle, reconditionnement, remise en stock, et calcul du coût réel d’un colis refusé.
+c: prix
+k: prix gestion des retours, retour colis Maroc, coût colis refusé COD
+img: reception
+src: smig,jcd
+r: gestion-retours-ecommerce-entrepot,paiement-livraison-retours-cod-maroc,decision-retour-reintegration-stock,prix-fulfillment-maroc-dh
+---
+> Contrôler un retour et le remettre en stock coûte environ {{H/25}} à {{H/12}} DH par colis en main-d’œuvre. Le vrai coût d’un colis refusé est ailleurs : avec {{V}} DH de livraison déjà payés, chaque refus revient à plus de {{V+1}} DH avant même le trajet retour.
+## Le prix selon l’état du produit
+|Traitement|Cadence par personne|Prix approximatif|
+|Colis intact, non ouvert|20 à 25 par heure|{{H/25}} à {{H/20}} DH|
+|Colis ouvert, produit à contrôler|12 à 20 par heure|{{H/20}} à {{H/12}} DH|
+|Reconditionnement : nouvel emballage, étiquette|8 à 12 par heure|{{H/12}} à {{H/8}} DH|
+|Mise en rebut avec justificatif|selon volume|à l’heure, base {{H}} DH|
+En France, un logisticien affiche 2 à 4 € par colis retourné.
+## Ce que coûte vraiment un refus
+Pour une commande de deux lignes, refusée à la livraison :
+|Poste|Montant|
+|Préparation : 2 lignes|{{2*L}} DH|
+|Livraison aller|{{V}} DH|
+|Contrôle et remise en stock|{{H/20}} DH|
+|**Total avant frais de retour**|**{{2*L+V+H/20}} DH**|
+Demandez à votre transporteur s’il facture le colis refusé, et combien. Les pratiques varient, et ce point change tout le calcul.
+## Exemple : 1 000 commandes, 20 % de refus
+|Taux de refus|Colis refusés|Coût des refus|Par commande encaissée|
+|30 %|300|{{300*(2*L+V+H/20)}} DH|{{300*(2*L+V+H/20)/700}} DH|
+|20 %|200|{{200*(2*L+V+H/20)}} DH|{{200*(2*L+V+H/20)/800}} DH|
+|10 %|100|{{100*(2*L+V+H/20)}} DH|{{100*(2*L+V+H/20)/900}} DH|
+Passer de 20 à 10 % de refus économise {{100*(2*L+V+H/20)}} DH pour 1 000 commandes. Aucune négociation sur le prix du contrôle ne donne ce résultat. Les moyens d’y arriver sont dans [paiement à la livraison et retours](@paiement-livraison-retours-cod-maroc).
+## Décider vite : revendre, réparer ou sortir
+1. **Intact** : retour en stock vendable le jour même.
+2. **Emballage abîmé** : reconditionnement si la marge le permet.
+3. **Produit abîmé** : stock bloqué, puis décision.
+4. **Incomplet** : recherche de la pièce ou déclassement.
+Une règle utile : si le reconditionnement coûte plus que la marge du produit, ne reconditionnez pas. À {{H/12}} à {{H/8}} DH de main-d’œuvre plus l’emballage, un article à faible marge ne le supporte pas.
+## Les délais comptent autant que le prix
+Un produit bloqué dix jours en attente de contrôle est un produit que vous rachetez alors que vous l’avez déjà. Demandez un délai écrit entre l’arrivée du retour et sa disponibilité à la vente.
+? Combien coûte le traitement d’un retour ?
+= Environ {{H/25}} à {{H/12}} DH de main-d’œuvre pour le contrôle et la remise en stock, hors transport et emballage.
+? Qui paie le transport retour ?
+= Cela dépend du contrat avec le transporteur et de vos conditions de vente. Vérifiez-le avant de fixer vos prix.
+? Faut-il contrôler tous les retours ?
+= Oui pour les produits ouverts ou de valeur. Pour un colis scellé et intact, un contrôle visuel et un scan suffisent souvent.
+
+@@ prix-inventaire-externalise-maroc
+t: Prix d’un inventaire externalisé au Maroc : palette, carton ou pièce
+s: Prix d’un inventaire externalisé au Maroc (DH)
+d: Prix d’un inventaire externalisé au Maroc : coût par palette, par carton et par pièce, exemple complet et comparaison avec un inventaire tournant.
+c: prix
+k: externaliser son inventaire, prix inventaire stock Maroc, inventaire tournant
+img: stockage
+src: smig
+r: inventaire-stock-externalise,inventaire-tournant-comptage-abc,ecart-inventaire-entrepot-enquete,tarifs-prestations-3pl-maroc-grille
+---
+> Un inventaire externalisé se facture au temps passé. Comptez environ {{H/100}} à {{H/60}} DH par palette complète et homogène, {{H/300}} à {{H/150}} DH par carton et {{H/800}} à {{H/400}} DH par pièce comptée à l’unité, plus la préparation et le traitement des écarts.
+## Le prix selon ce que l’on compte
+|Unité comptée|Cadence par personne|Prix approximatif|
+|Palette complète, une référence|60 à 100 par heure|{{H/100}} à {{H/60}} DH|
+|Carton fermé|150 à 300 par heure|{{H/300}} à {{H/150}} DH|
+|Pièce en bac ou en étagère|400 à 800 par heure|{{H/800}} à {{H/400}} DH|
+|Pièce avec numéro de série ou lot|60 à 120 par heure|{{H/120}} à {{H/60}} DH|
+Le numéro de série multiplie le temps par cinq ou plus. Ne le demandez que si vous en avez l’usage.
+## Exemple : 300 palettes et 8 000 pièces de détail
+|Étape|Calcul|Montant|
+|Préparation des zones et des listes|6 heures × {{H}} DH|{{6*H}} DH|
+|Comptage des palettes|300 ÷ 75 par heure × {{H}} DH|{{300/75*H}} DH|
+|Comptage des pièces|8 000 ÷ 500 par heure × {{H}} DH|{{8000/500*H}} DH|
+|Second comptage sur 20 %|4 heures × {{H}} DH|{{4*H}} DH|
+|Recherche des écarts|6 heures × {{H}} DH|{{6*H}} DH|
+|Nacelle ou chariot|3 heures × {{C}} DH|{{3*C}} DH|
+|**Total**||**{{(6+4+16+4+6)*H+3*C}} DH**|
+Le comptage pur ne représente que {{pct((4+16)*H,(6+4+16+4+6)*H+3*C)}} % du total. Un entrepôt rangé et bien étiqueté réduit le reste.
+## Inventaire annuel ou tournant ?
+|Critère|Annuel|Tournant|
+|Coût|une grosse facture, une fois|quelques heures par semaine|
+|Activité|arrêtée ou ralentie|maintenue|
+|Écarts|découverts en fin d’année|corrigés au fil de l’eau|
+|Usage comptable|adapté à la clôture|à valider avec votre comptable|
+Quatre heures de comptage par semaine reviennent à {{4*H*52}} DH par an. C’est plus que l’exemple ci-dessus, mais le stock reste juste toute l’année. La méthode ABC est expliquée dans [l’inventaire tournant](@inventaire-tournant-comptage-abc).
+## Quand l’inventaire est-il gratuit ?
+Certains contrats 3PL incluent un inventaire annuel, d’autres le facturent. Lisez trois points avant de signer :
+1. la fréquence incluse et l’unité comptée ;
+2. qui paie le second comptage en cas d’écart ;
+3. le taux d’écart accepté et le mode d’indemnisation.
+Le prix d’un inventaire compte moins que la réponse au troisième point.
+## Préparer la journée
+- figez les mouvements ou notez l’heure exacte de coupure ;
+- soldez les réceptions et les préparations en cours ;
+- isolez les produits bloqués et les retours ;
+- imprimez des listes sans la quantité attendue, pour un comptage sincère.
+? Combien coûte un inventaire de 300 palettes ?
+= Environ {{300/75*H}} DH pour le seul comptage de palettes complètes et homogènes. Avec la préparation, les pièces de détail et les écarts, le total est plusieurs fois supérieur.
+? Peut-on externaliser l’inventaire sans externaliser le stock ?
+= Oui, une équipe peut venir compter dans vos locaux. Le déplacement et la préparation s’ajoutent.
+? Combien de personnes faut-il ?
+= Des équipes de deux, l’une qui compte et l’autre qui saisit, limitent les erreurs de report.
+
+@@ entrepot-propre-ou-3pl-cout
+t: Entrepôt en propre ou 3PL au Maroc : à partir de combien de palettes ?
+s: Entrepôt en propre ou 3PL au Maroc : le calcul en DH
+d: Louer son entrepôt ou passer par un 3PL au Maroc ? Le calcul en DH : loyer, charges, salaires au SMIG, seuil en palettes et coûts souvent oubliés.
+c: prix
+k: louer entrepôt ou 3PL, coût entrepôt Casablanca, externaliser stockage Maroc
+img: stockage
+src: maroctl,smig,cleiss
+r: externaliser-entreposage-pme,prix-stockage-palette-casablanca,cout-stockage-externalise-logistique,tarifs-prestations-3pl-maroc-grille
+---
+> Un petit entrepôt de 300 m² avec deux magasiniers au SMIG revient à environ {{r(300*50*1.2+2*191*SMIG*(1+CH))}} DH par mois à Casablanca, avant chariot, rayonnage et logiciel. Au tarif d’exemple Tecxodus, ce budget couvre autour de {{f((300*50*1.2+2*191*SMIG*(1+CH))/(30*S+2*C/10+15*L))}} palettes chez un 3PL, mouvements et préparation compris.
+## Le coût d’un entrepôt de 300 m²
+|Poste|Hypothèse|Par mois|
+|Loyer|300 m² × 50 DH, classe B|{{300*50}} DH|
+|Charges|20 % du loyer|{{300*50*0.2}} DH|
+|Deux magasiniers|191 heures au SMIG, charges patronales comprises|{{r(2*191*SMIG*(1+CH))}} DH|
+|**Total avant équipement**||**{{r(300*50*1.2+2*191*SMIG*(1+CH))}} DH**|
+Les loyers publiés vont de 40 à 60 DH par m² en classe B et de 55 à 80 DH en classe A, avec 15 à 25 % de charges. Un salaire réel dépasse souvent le SMIG : ce calcul est donc un minimum.
+## Ce que ce total oublie
+- le rayonnage et sa vérification ;
+- le chariot, sa batterie et le cariste formé ;
+- le logiciel de stock et les lecteurs ;
+- la sécurité, l’assurance et les extincteurs ;
+- le remplacement pendant les congés ;
+- le dépôt de garantie et la durée du bail.
+## Le même volume chez un 3PL
+Pour 100 palettes en stock, une entrée et une sortie de 100 palettes et 1 500 lignes par mois :
+|Poste|Calcul|Montant|
+|Stockage|100 × {{S*30}} DH|{{100*S*30}} DH|
+|Entrées et sorties|200 mouvements × {{C/10}} DH|{{200*C/10}} DH|
+|Préparation|1 500 lignes × {{L}} DH|{{1500*L}} DH|
+|**Total**||**{{100*S*30+200*C/10+1500*L}} DH**|
+À 100 palettes, l’externalisation coûte environ {{pct(100*S*30+200*C/10+1500*L,300*50*1.2+2*191*SMIG*(1+CH))}} % du budget de l’entrepôt en propre, sans immobiliser d’argent dans le matériel.
+## Où se trouve le seuil ?
+|Palettes en stock|3PL|Entrepôt de 300 m²|
+|50|{{50*(30*S+2*C/10+15*L)}} DH|{{r(300*50*1.2+2*191*SMIG*(1+CH))}} DH|
+|100|{{100*(30*S+2*C/10+15*L)}} DH|{{r(300*50*1.2+2*191*SMIG*(1+CH))}} DH|
+|200|{{200*(30*S+2*C/10+15*L)}} DH|{{r(300*50*1.2+2*191*SMIG*(1+CH))}} DH|
+|300|{{300*(30*S+2*C/10+15*L)}} DH|surface et équipe à revoir|
+Le seuil théorique tombe vers {{f((300*50*1.2+2*191*SMIG*(1+CH))/(30*S+2*C/10+15*L))}} palettes. Il recule dès que vous ajoutez le matériel. Et stocker autant de palettes dans 300 m² suppose un rayonnage en hauteur : au sol, la surface ne suffit pas.
+## Quand garder son entrepôt
+- le stock est stable toute l’année et remplit le bâtiment ;
+- la production est sur place ;
+- le produit exige une installation spécifique ;
+- vous avez déjà l’équipe et le matériel.
+## Quand externaliser
+- le volume varie avec les saisons ou les arrivages ;
+- vous démarrez et ne connaissez pas encore vos ventes ;
+- vos bureaux débordent de cartons ;
+- vous voulez payer selon l’activité, pas selon un bail.
+Une solution mixte existe : garder un petit stock sur place et [externaliser le débord](@stock-debord-ponctuel-externaliser).
+? À partir de combien de palettes faut-il son propre entrepôt ?
+= Dans notre exemple, vers {{f((300*50*1.2+2*191*SMIG*(1+CH))/(30*S+2*C/10+15*L))}} palettes stables, avant de compter le matériel. Refaites le calcul avec votre loyer et vos salaires.
+? Le 3PL est-il toujours plus flexible ?
+= Il l’est si le contrat le permet. Vérifiez le minimum mensuel, la durée et les conditions de sortie.
+? Peut-on commencer par un essai ?
+= Oui. Confier une gamme ou un arrivage pendant deux ou trois mois donne des coûts réels à comparer.
+
+@@ tarifs-ammps-enregistrement-certificats
+t: Tarifs AMMPS : le prix officiel des certificats et enregistrements au Maroc
+s: Tarifs AMMPS : prix officiels des certificats au Maroc
+d: Tarifs officiels de l’AMMPS en DH : cosmétiques 500 DH, dispositifs médicaux 1 000 DH, réactifs, puériculture, visa sanitaire, et exemples de budget.
+c: ammps
+k: tarif AMMPS, prix enregistrement cosmétique Maroc, frais dispositif médical AMMPS
+img: reception
+src: tarifammps,circcosm,tarkhiss
+r: enregistrement-produit-cosmetique-etapes,dossier-enregistrement-dispositif-medical,cout-importation-cosmetiques-budget,plateforme-tarkhiss-ammps-guide
+---
+> L’AMMPS facture 500 DH TTC le certificat d’enregistrement d’un cosmétique ou d’un produit d’hygiène corporelle, 1 000 DH celui d’un dispositif médical et 500 DH celui d’un réactif de diagnostic in vitro. Ces tarifs figurent sur la page officielle de l’agence, consultée le 28 décembre 2026.
+## La grille officielle
+|Service de l’AMMPS|Tarif TTC|
+|Certificat d’enregistrement d’un cosmétique ou produit d’hygiène corporelle|500 DH|
+|Certificat d’enregistrement d’un dispositif médical|1 000 DH|
+|Certificat d’enregistrement d’un réactif de diagnostic in vitro|500 DH|
+|Homologation des biberons, tétines, sucettes, anneaux de dentition, tire-lait|300 DH|
+|Délivrance du visa sanitaire|1 000 DH|
+|Agrément de débit d’une spécialité pharmaceutique|12 000 DH|
+|Rectification ou extension de l’agrément de débit|2 500 DH|
+|Visa de publicité pour une spécialité pharmaceutique|1 500 DH|
+|Autorisation annuelle de transport d’échantillons médicaux|200 DH|
+|Formation et assistance technique|500 DH par heure|
+La page liste aussi les autorisations liées aux stupéfiants et psychotropes, réservées aux opérateurs concernés.
+## Combien de certificats faut-il payer ?
+Le tarif s’applique au certificat, pas au carton ni à l’importation. En cosmétique, l’enregistrement se fait par référence : marque, désignation, fonction, contenance, nuance ou parfum. La circulaire du 25 octobre 2023 prévoit qu’un certificat peut couvrir une ou plusieurs références d’une même gamme. Le nombre de certificats dépend donc de votre découpage, à valider avec l’AMMPS avant de payer.
+|Cas|Certificats|Frais AMMPS|
+|Une crème, une contenance|1|{{500}} DH|
+|Une gamme acceptée sur un seul certificat|1|{{500}} DH|
+|Dix produits de gammes différentes|10|{{10*500}} DH|
+|Quatre dispositifs médicaux avec un certificat chacun|4|{{4*1000}} DH|
+Le certificat cosmétique étant valable cinq ans, 500 DH reviennent à {{500/5}} DH par an.
+## Ce que la page ne précise pas
+La grille ne contient pas de ligne distincte pour :
+- la déclaration de l’établissement ;
+- le renouvellement d’un certificat ;
+- la mise à jour après une modification ;
+- l’attestation de négativité.
+Ne concluez pas que ces démarches sont gratuites. Demandez le montant à l’AMMPS avant le dépôt. Méfiez-vous aussi des anciens montants qui circulent : la page officielle fait foi.
+## Les frais AMMPS sont rarement le premier poste
+Le dossier demande des pièces du fabricant, parfois des traductions, des légalisations, des analyses ou un accompagnement. Ces coûts dépendent du produit et du prestataire choisi. Un devis sérieux sépare les frais officiels des honoraires. Notre [budget d’importation de cosmétiques](@cout-importation-cosmetiques-budget) montre comment les ranger.
+## Avant de payer
+1. Vérifiez [le statut du produit](@qualifier-produit-cosmetique-medicament-dispositif) : un mauvais classement fait perdre le dossier.
+2. Contrôlez que la société est déclarée.
+3. Arrêtez le découpage en références et en gammes.
+4. Conservez la quittance : elle fait partie du dossier.
+? Combien coûte l’enregistrement d’un cosmétique à l’AMMPS ?
+= 500 DH TTC par certificat, selon la grille officielle consultée le 28 décembre 2026.
+? Combien coûte l’enregistrement d’un dispositif médical au Maroc ?
+= 1 000 DH TTC par certificat. La grille ne distingue pas les classes de risque.
+? Faut-il payer à chaque importation ?
+= Le tarif du certificat n’est pas lié à une importation. D’autres documents peuvent toutefois être demandés selon l’envoi, comme un visa ou une autorisation.
+
+@@ cout-importation-cosmetiques-budget
+t: Importer des cosmétiques au Maroc : quel budget prévoir hors achat ?
+s: Importer des cosmétiques au Maroc : quel budget prévoir ?
+d: Budget pour importer des cosmétiques au Maroc : frais AMMPS, dépotage, étiquetage, stockage par lot et préparation. Exemple chiffré pour dix références.
+c: ammps
+k: coût importation cosmétiques Maroc, budget AMMPS, stockage cosmétiques prix
+img: preparation
+src: tarifammps,circcosm,marsa,smig
+r: importer-cosmetiques-maroc-guide,tarifs-ammps-enregistrement-certificats,prix-stockage-cosmetiques-dispositifs-medicaux,retroplanning-importation-produit-sante
+---
+> Pour dix références de cosmétiques et 20 000 unités, comptez environ {{r(10*500+16*H+12*C/10+20000/150*H+12*S*30)}} DH de frais AMMPS et de logistique d’entrée, premier mois de stockage compris. S’ajoutent le fret, les droits et taxes, le transitaire et la constitution du dossier, à chiffrer au cas par cas.
+## Les cinq blocs du budget
+|Bloc|Contenu|Comment l’obtenir|
+|Réglementaire|déclaration, certificats, pièces du fabricant|grille AMMPS et devis du conseil|
+|Transport|fret, assurance, livraison du conteneur|transitaire|
+|Douane|droits, TVA, frais de port|transitaire, selon la position tarifaire|
+|Mise en conformité|étiquetage arabe ou français, contrôle|entrepôt|
+|Stockage et préparation|palettes, lots, commandes|entrepôt|
+Cet article chiffre les blocs réglementaire et logistique. Pour les droits et taxes, seule la position tarifaire de votre produit donne un chiffre juste.
+## Exemple : dix références, 20 000 unités, 12 palettes
+Hypothèses : dix certificats distincts, un conteneur chargé en vrac, une étiquette à poser sur chaque unité après ouverture du carton.
+|Poste|Calcul|Montant|
+|Certificats AMMPS|10 × 500 DH|{{10*500}} DH|
+|Dépotage et tri|16 heures × {{H}} DH|{{16*H}} DH|
+|Mise en stock|12 palettes × {{C/10}} DH|{{12*C/10}} DH|
+|Étiquetage|20 000 ÷ 150 par heure × {{H}} DH|{{r(20000/150*H)}} DH|
+|Stockage du premier mois|12 palettes × {{S*30}} DH|{{12*S*30}} DH|
+|**Total**||**{{r(10*500+16*H+12*C/10+20000/150*H+12*S*30)}} DH**|
+|**Par unité**||**{{(10*500+16*H+12*C/10+20000/150*H+12*S*30)/20000}} DH**|
+Les prix logistiques sont des estimations hors taxes, le tarif AMMPS est TTC. Les étiquettes, le film et les palettes ne sont pas compris.
+## Ce qui coûte cher : le temps
+Un certificat de 500 DH n’est pas le risque. Le risque, c’est une marchandise arrivée avant le document accepté en douane. Au tarif public 2025 de Marsa Maroc à Casablanca, un conteneur de 20 pieds plein paie 285,64 DH de magasinage par jour au-delà du quinzième jour. Dix jours de plus coûtent {{10*285.64}} DH, soit plus de cinq certificats.
+La règle : ne faites pas partir la marchandise avant d’avoir vérifié [les documents acceptés au dédouanement](@documents-ammps-dedouanement-liste).
+## Réduire le budget
+1. **Commencez par peu de références.** Trois produits qui se vendent valent mieux que dix certificats dormants.
+2. **Faites étiqueter à l’usine** une fois le texte validé : l’étiquetage est le premier poste logistique de l’exemple.
+3. **Exigez des cartons par lot**, marqués en clair, pour accélérer la réception.
+4. **Regroupez les teintes** d’une même gamme quand l’AMMPS l’accepte.
+## Le budget des mois suivants
+Une fois le stock en place, l’exemple coûte {{12*S*30}} DH par mois de stockage au départ, puis moins à mesure que les ventes avancent. Avec 400 lignes préparées, ajoutez {{400*L}} DH. Surveillez les dates : un lot périmé coûte son prix d’achat, son stockage et sa destruction.
+? Quel est le coût d’enregistrement par produit cosmétique ?
+= 500 DH TTC par certificat à l’AMMPS. Un certificat peut couvrir plusieurs références d’une même gamme.
+? Les droits de douane sont-ils compris dans l’exemple ?
+= Non. Ils dépendent de la position tarifaire, de l’origine et de la valeur. Votre transitaire les calcule.
+? Peut-on stocker avant d’avoir le certificat ?
+= Cela dépend des documents obtenus et de leur portée. Le stock non libéré doit rester bloqué et séparé du stock vendable.
+
+@@ prix-stockage-cosmetiques-dispositifs-medicaux
+t: Prix du stockage de cosmétiques et de dispositifs médicaux au Maroc
+s: Prix du stockage de cosmétiques et dispositifs médicaux
+d: Prix du stockage de cosmétiques et de dispositifs médicaux au Maroc : base palette, suivi par lot, quarantaine, contrôle des dates et exemple mensuel.
+c: ammps
+k: prix stockage cosmétiques Maroc, stockage dispositifs médicaux, suivi par lot
+img: stockage
+src: circcosm,loi8412,smig
+r: entrepot-3pl-produits-sante-cosmetiques,tracabilite-lots-fefo-cosmetiques,quarantaine-lots-cosmetiques-entrepot,stockage-transport-dispositifs-medicaux
+---
+> La base reste d’environ {{S}} DH par palette et par jour. Le suivi par lot, le contrôle des dates et la quarantaine ajoutent du temps : comptez {{H/40}} à {{H/20}} DH par lot contrôlé à la réception, et des emplacements supplémentaires pour séparer les lots. Le froid et la température dirigée se chiffrent à part.
+## Ce qui s’ajoute au stockage classique
+|Exigence|Effet sur le prix|Ordre de grandeur|
+|Relevé du lot et de la date à l’entrée|temps de saisie|{{H/40}} à {{H/20}} DH par lot|
+|Contrôle visuel par échantillon|temps d’opérateur|base {{H}} DH par heure|
+|Quarantaine|emplacement séparé|{{S}} DH par palette et par jour|
+|Séparation des lots|palettes incomplètes|plus d’emplacements occupés|
+|Sortie au plus proche de la date|préparation plus contrainte|selon la cadence|
+|Température dirigée|équipement et énergie|sur devis|
+Le poste sous-estimé est la séparation des lots. Trois lots d’une même crème sur trois palettes à moitié pleines coûtent trois emplacements, pas un et demi.
+## Exemple : 30 palettes, 25 lots, un mois
+|Poste|Calcul|Montant|
+|Stockage du stock libéré|26 palettes × {{S*30}} DH|{{26*S*30}} DH|
+|Quarantaine|4 palettes × {{S*30}} DH|{{4*S*30}} DH|
+|Relevé de 10 nouveaux lots|10 × {{H/30}} DH|{{10*H/30}} DH|
+|Contrôle des dates|3 heures × {{H}} DH|{{3*H}} DH|
+|Préparation|600 lignes × {{L}} DH|{{600*L}} DH|
+|**Total**||**{{r(30*S*30+10*H/30+3*H+600*L)}} DH**|
+Dans cet exemple, le suivi réglementaire ajoute {{r(10*H/30+3*H)}} DH au mois. C’est peu à côté du coût d’un rappel mal préparé.
+## Ce que disent les textes
+Pour les cosmétiques, la circulaire du 25 octobre 2023 place la détention du stock sous la responsabilité d’un personnel qualifié. Pour les dispositifs médicaux, la loi 84-12 prévoit des bonnes pratiques de transport, de stockage et de distribution, et permet de sous-traiter la distribution sur cahier des charges. Le prix doit donc couvrir des procédures écrites, pas seulement un emplacement.
+## Les questions qui évitent les mauvaises surprises
+1. Le lot est-il enregistré à l’entrée et à la sortie ?
+2. Qui décide de libérer un lot en quarantaine, et comment ?
+3. Combien de temps pour lister les clients livrés avec un lot donné ?
+4. Quelles températures sont relevées, et à quelle fréquence ?
+5. Que coûte un rappel : tri, isolement, retour ?
+Un prix plus bas sans réponse à ces questions n’est pas un meilleur prix.
+## Ce que Tecxodus stocke, et ce qu’il ne stocke pas
+Tecxodus étudie le stockage de cosmétiques, de dispositifs médicaux enregistrés et de compléments à Casablanca, avec un suivi par lot. Les conditions de conservation sont vérifiées avant d’accepter un produit. Tecxodus n’est pas un établissement pharmaceutique et ne stocke pas de médicaments.
+? Le stockage de cosmétiques coûte-t-il plus cher ?
+= La palette coûte le même prix de base. Le suivi par lot, les dates et la quarantaine ajoutent du temps et des emplacements.
+? Faut-il un entrepôt réfrigéré pour des cosmétiques ?
+= Pas en général. Suivez les conditions indiquées par le fabricant et surveillez les fortes chaleurs d’été.
+? Qui est responsable du statut réglementaire du produit ?
+= L’importateur ou le titulaire du certificat. L’entrepôt applique les conditions de stockage et de traçabilité convenues.
+
+@@ locaux-cosmetiques-sous-sol-interdit-ammps
+t: Locaux cosmétiques : le sous-sol interdit et les plans exigés par l’AMMPS
+s: Locaux cosmétiques et AMMPS : le sous-sol est interdit
+d: Le guide AMMPS sur les cosmétiques interdit le stockage en sous-sol et demande les plans des locaux. Ce qui change pour les importateurs et leurs entrepôts.
+c: ammps
+k: guide AMMPS cosmétiques, stockage cosmétiques sous-sol, plans locaux importateur
+img: stockage
+src: matinguide,circcosm
+r: declaration-etablissement-cosmetique-ammps,pieces-declaration-societe-cosmetique,inspection-ammps-entrepot-preparer,entrepot-3pl-produits-sante-cosmetiques
+---
+> Selon Le Matin, le guide de l’AMMPS sur les cosmétiques interdit d’utiliser un sous-sol pour fabriquer ou stocker. Le dossier de déclaration doit aussi comprendre les plans architecturaux et techniques des locaux et, en cas de sous-traitance, les contrats et cahiers des charges.
+## Ce que prévoit le guide
+Le Matin a présenté ce guide le 30 avril 2026. Il s’appuie sur la circulaire n° 771 et concerne la fabrication, l’importation et l’exportation de cosmétiques, ainsi que l’importation de matières premières.
+|Point|Exigence rapportée|
+|Avant de commencer|déclaration préalable obligatoire|
+|Locaux|plans architecturaux et techniques|
+|Sous-sol|interdit pour fabriquer ou stocker|
+|Équipe|liste du personnel, fonctions et qualifications|
+|Société|registre de commerce à jour, statuts, représentant légal|
+|Sous-traitance|contrats, cahiers des charges, liste des équipements|
+|Changement|déclaration de mise à jour avec justificatifs|
+Nous n’avons pas reproduit le guide lui-même : demandez la version en vigueur à l’AMMPS avant de déposer.
+## Pourquoi le sous-sol pose problème
+D’après l’article, l’agence considère que ces espaces ne répondent pas aux exigences sanitaires et techniques. Dans la pratique, un sous-sol cumule les risques pour des produits sensibles :
+- humidité qui abîme les cartons et les étiquettes ;
+- infiltration ou inondation ;
+- aération faible en été ;
+- accès difficile pour les palettes ;
+- évacuation compliquée en cas d’incident.
+Si vous stockez sous votre boutique ou votre bureau, c’est le point à corriger en premier.
+## Vous stockez en sous-sol : que faire ?
+1. **Arrêtez les nouvelles entrées** dans ce local.
+2. **Faites l’inventaire** par référence, lot et date.
+3. **Triez** : vendable, à contrôler, à détruire.
+4. **Choisissez un local** en rez-de-chaussée ou en étage, sec et ventilé, ou un entrepôt extérieur.
+5. **Mettez à jour votre déclaration** avec les nouveaux plans ou le contrat de stockage.
+6. **Gardez la preuve** du transfert : dates, quantités, lots.
+La circulaire fixe un mois pour déclarer une modification. Ne laissez pas le nouveau local en dehors du dossier.
+## Ce que change l’entrepôt externalisé
+Quand un prestataire détient votre stock, le dossier doit le montrer. Préparez avec lui :
+- le contrat et le cahier des charges ;
+- le plan de la zone utilisée ;
+- la liste des équipements ;
+- les procédures de réception, de quarantaine et de rappel ;
+- le nom des personnes responsables.
+Pour situer le budget, 20 palettes coûtent environ {{20*S*30}} DH par mois au tarif d’exemple Tecxodus. Le détail est dans [le prix du stockage de cosmétiques](@prix-stockage-cosmetiques-dispositifs-medicaux).
+## Coopératives : une limite à connaître
+Toujours selon Le Matin, les coopératives peuvent fabriquer et exporter, mais pas importer de produits ni de matières premières. Les sociétés commerciales peuvent cumuler ces activités. Une coopérative qui a besoin d’un ingrédient étranger doit donc passer par un importateur déclaré.
+## Contrôle rapide de votre local
+- Est-il au-dessus du niveau de la rue ?
+- Avez-vous un plan à jour, avec les zones de réception, de quarantaine et de retours ?
+- La température est-elle relevée en été ?
+- Les produits sont-ils surélevés, jamais posés au sol ?
+- L’accès est-il limité et enregistré ?
+Si une réponse est non, corrigez avant de [préparer une inspection](@inspection-ammps-entrepot-preparer).
+? Peut-on stocker des cosmétiques en sous-sol au Maroc ?
+= Non, selon le guide de l’AMMPS présenté par Le Matin le 30 avril 2026 : le sous-sol est interdit pour la fabrication et le stockage.
+? Faut-il fournir un plan des locaux ?
+= Oui. Le guide demande les plans architecturaux et techniques dans le dossier de déclaration.
+? Un entrepôt externe est-il autorisé ?
+= Le guide prévoit la sous-traitance, avec contrats et cahiers des charges au dossier. Faites confirmer votre cas par l’AMMPS.

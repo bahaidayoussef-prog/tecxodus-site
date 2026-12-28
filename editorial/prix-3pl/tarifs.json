@@ -1,0 +1,17 @@
+{
+  "_note": "Base de tous les prix calculés dans articles.txt ({{...}}). Modifier ici puis relancer : node scripts/generate-price-articles.mjs",
+  "S": 3,
+  "L": 0.5,
+  "V": 30,
+  "H": 40,
+  "C": 80,
+  "SMIG": 17.92,
+  "CH": 0.2109,
+  "_S": "stockage, DH par palette et par jour (tarif d'exemple déjà publié)",
+  "_L": "préparation, DH par ligne (tarif d'exemple déjà publié)",
+  "_V": "livraison d'un colis, DH (tarif d'exemple déjà publié)",
+  "_H": "heure d'opérateur facturée, DH HT (hypothèse à valider)",
+  "_C": "heure de cariste avec chariot, DH HT (hypothèse à valider)",
+  "_SMIG": "SMIG horaire non agricole depuis le 01/01/2026",
+  "_CH": "charges patronales, part employeur totale (CLEISS)"
+}
