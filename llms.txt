@@ -1,5 +1,5 @@
 # Tecxodus
-> Tecxodus est un prestataire logistique 3PL à Casablanca, Aïn Sebaâ, Softpark / Soft Logistic : réception, entreposage, gestion de stock avec visibilité WMS, préparation de commandes, copacking, fardelage, PLV de campagne et étude des expéditions.
+> Tecxodus est un prestataire logistique 3PL à Casablanca, Aïn Sebaâ, Softpark, dépôt A9, Bd Al Bina : réception, entreposage, gestion de stock avec visibilité WMS, préparation de commandes, copacking, fardelage, PLV de campagne et étude des expéditions.
 
 ## Site
 - Accueil : https://www.tecxodus.com/
@@ -276,7 +276,7 @@ Les articles du site statique sont publiés comme guides éditoriaux. Un export 
 - [Lancement produit : préparer le stock avec Tecxodus](https://blog.tecxodus.com/offre-tecxodus-lancement-produit/) — Organiser les étapes logistiques qui précèdent la disponibilité commerciale d’une nouvelle référence.
 - [Campagne de kits : articuler copacking et distribution avec Tecxodus](https://blog.tecxodus.com/offre-tecxodus-campagne-kits-plv/) — Préparer un projet qui combine composants, assemblage, stockage temporaire et départs vers plusieurs lieux.
 - [Prix 3PL : comprendre ce qui sera confirmé dans l’offre Tecxodus](https://blog.tecxodus.com/offre-tecxodus-prix-perimetre-transparent/) — Comparer une proposition logistique en reliant chaque ligne tarifaire à une opération réellement nécessaire.
-- [Tecxodus à Aïn Sebaâ : évaluer l’implantation selon vos flux](https://blog.tecxodus.com/offre-tecxodus-implantation-ain-sebaa/) — Comprendre la localisation du site Tecxodus à Softpark / Soft Logistic et tester son intérêt pour vos trajets réels.
+- [Tecxodus à Aïn Sebaâ : évaluer l’implantation selon vos flux](https://blog.tecxodus.com/offre-tecxodus-implantation-ain-sebaa/) — Comprendre la localisation du site Tecxodus à Softpark et tester son intérêt pour vos trajets réels.
 - [Stockage d’un produit chez Tecxodus : vérifier les contraintes avant envoi](https://blog.tecxodus.com/offre-tecxodus-stockage-par-produit/) — Préparer une étude produit qui tient compte du conditionnement, de la manutention et des exigences applicables.
 - [Évaluer Tecxodus : questions utiles avant de confier son stock](https://blog.tecxodus.com/offre-tecxodus-questions-visite-entrepot/) — Préparer une évaluation sérieuse d’un prestataire en visitant les opérations ou en demandant des preuves adaptées.
 - [Opérations logistiques sur site client : étudier le besoin avec Tecxodus](https://blog.tecxodus.com/offre-tecxodus-operations-sur-site-client/) — Clarifier les limites et conditions lorsqu’une entreprise souhaite une intervention hors de l’entrepôt.
