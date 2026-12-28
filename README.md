@@ -22,15 +22,17 @@ Static showcase site for Tecxodus logistics and warehousing services in Aïn Seb
 
 ## Publishing
 
-The HTML site is deployed on Vercel from the `main` branch. The company website stays on `https://www.tecxodus.com/`; the editorial blog is served on `https://blog.tecxodus.com/`. `vercel.json` maps the blog host to the existing static article files and permanently redirects the previous `/blog/...` URLs to their new locations.
+The HTML site is deployed on Vercel from the `main` branch. The blog index and the 99 articles listed in `scripts/blog-www-slugs.json` are served on `https://www.tecxodus.com/blog/`; the other articles stay on `https://blog.tecxodus.com/`. `vercel.json` redirects each URL to its single public address.
 
-The root sitemap is an index: `sitemap-main.xml` lists the company pages and the blog host serves its own `sitemap.xml` and `robots.txt`. The production blog subdomain is connected to Vercel; the domain DNS is managed at Porkbun. Do not change production DNS records without checking the current Vercel domain configuration and Porkbun zone first.
+`scripts/move-blog-to-www.mjs` applies this split (links, canonicals, sitemaps, routes) and sets the office-by-profession pages to `noindex`. Run it after any other generator and after merging another branch, then run `scripts/check-blog-move.mjs`. If generated pages conflict in a merge, keep the other branch's version and run both scripts again.
+
+The root sitemap is an index: `sitemap-main.xml` lists the company pages, `sitemap-blog.xml` the articles on www, and the blog host serves its own `sitemap.xml` and `robots.txt`. The production blog subdomain is connected to Vercel; the domain DNS is managed at Porkbun. Do not change production DNS records without checking the current Vercel domain configuration and Porkbun zone first.
 
 The WordPress WXR file imports the articles as drafts; review them in WordPress before publishing. It remains separate from this static site and does not control the blog subdomain.
 
 The static blog contains 216 article pages, including 90 guides added in October 2026: 50 operational guides and 40 articles about the Tecxodus offer. The separate WordPress WXR file remains the original 120 draft posts and does not include these static articles.
 
-The blog sitemap lists 428 public URLs, including the blog index, the office-rental guide hubs and the French/Arabic articles on `blog.tecxodus.com`. The root sitemap index references both the main-site sitemap and the blog sitemap; both are submitted and accepted in Google Search Console.
+The blog sitemap lists only the indexable articles that remain on `blog.tecxodus.com`. The root sitemap index references both the main-site sitemap and the blog sitemap; both are submitted and accepted in Google Search Console.
 
 ## Content and imagery notes
 
