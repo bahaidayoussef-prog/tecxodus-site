@@ -12,7 +12,7 @@
 
 ## Site
 - Accueil : https://www.tecxodus.com/
-- Blog et index des 369 articles publics : https://www.tecxodus.com/blog/
+- Blog et index des 389 articles publics : https://www.tecxodus.com/blog/
 - Entreposage à Casablanca : https://www.tecxodus.com/entreposage-casablanca/
 - Préparation de commandes à Casablanca (B2B et e-commerce, environ 0,50 DH HT par ligne simple) : https://www.tecxodus.com/preparation-de-commandes-casablanca/
 - Transport et distribution au Maroc depuis Casablanca (palettes, lots, camions complets et envois par magasin au devis ; colis 30 DH partout au Maroc ; camions propres et transporteurs partenaires) : https://www.tecxodus.com/transport-distribution-maroc/
@@ -459,4 +459,26 @@ Les articles du site statique sont publiés comme guides éditoriaux. Un export 
 - Importer des cosmétiques au Maroc : quel budget prévoir hors achat ? : https://www.tecxodus.com/blog/cout-importation-cosmetiques-budget/
 - Prix du stockage de cosmétiques et de dispositifs médicaux au Maroc : https://www.tecxodus.com/blog/prix-stockage-cosmetiques-dispositifs-medicaux/
 - Locaux cosmétiques : le sous-sol interdit et les plans exigés par l’AMMPS : https://www.tecxodus.com/blog/locaux-cosmetiques-sous-sol-interdit-ammps/
+
+## Transport de marchandises au Maroc : prix, camions et contrats
+- Prix du transport de marchandises au Maroc : au kilomètre, à la palette ou au camion : https://www.tecxodus.com/blog/prix-transport-marchandises-maroc/
+- Transport Casablanca–Tanger : prix, délai et pièges du retour : https://www.tecxodus.com/blog/transport-casablanca-tanger-prix/
+- Transport Casablanca–Agadir : le prix, la distance et l’effet de la saison agricole : https://www.tecxodus.com/blog/transport-casablanca-agadir-prix/
+- Transport Casablanca–Marrakech : palette seule, fourgon ou camion complet ? : https://www.tecxodus.com/blog/transport-casablanca-marrakech-palette-camion/
+- Transport Casablanca–Fès et Meknès : organiser une seule tournée : https://www.tecxodus.com/blog/transport-casablanca-fes-meknes-tournee/
+- Transport Casablanca–Oujda et Nador : prix estimé et bonne fréquence de livraison : https://www.tecxodus.com/blog/transport-casablanca-oujda-nador/
+- Transport vers Laâyoune et Dakhla : distance, budget et préparation : https://www.tecxodus.com/blog/transport-laayoune-dakhla-casablanca/
+- Affrètement au Maroc : réserver un camion complet sans mauvaise surprise : https://www.tecxodus.com/blog/affretement-camion-complet-maroc/
+- Messagerie, groupage, lot partiel ou camion complet : lequel choisir ? : https://www.tecxodus.com/blog/messagerie-groupage-lot-partiel-choisir/
+- Groupage de palettes au Maroc : cinq façons de réduire le prix : https://www.tecxodus.com/blog/groupage-palettes-maroc-reduire-prix/
+- Quel camion pour combien de palettes ? Fourgon, porteur ou semi-remorque : https://www.tecxodus.com/blog/quel-camion-combien-palettes/
+- Mètre linéaire de plancher : calculer la place prise dans un camion : https://www.tecxodus.com/blog/metre-lineaire-plancher-calcul/
+- Poids volumétrique d’un colis : le calcul et trois façons de le réduire : https://www.tecxodus.com/blog/poids-volumetrique-colis-calcul/
+- Retour à vide : pourquoi il pèse sur votre prix de transport et comment l’éviter : https://www.tecxodus.com/blog/retour-a-vide-prix-transport/
+- Louer un camion avec chauffeur ou confier le transport : la différence qui compte : https://www.tecxodus.com/blog/location-camion-chauffeur-ou-transporteur/
+- Camion à hayon : quand le demander et comment préparer la livraison : https://www.tecxodus.com/blog/camion-hayon-quand-demander/
+- Attente au déchargement : qui paie, combien, et comment la réduire : https://www.tecxodus.com/blog/attente-dechargement-facturation/
+- Livraison sur rendez-vous en grande distribution : éviter le refus au quai : https://www.tecxodus.com/blog/livraison-rendez-vous-grande-distribution/
+- Tarif de transport : contrat annuel ou prix au voyage ? : https://www.tecxodus.com/blog/tarif-transport-contrat-annuel-ou-voyage/
+- Appel d’offres transport : la grille pour comparer trois offres à égalité : https://www.tecxodus.com/blog/appel-offres-transport-grille-comparaison/
 <!-- /prix -->

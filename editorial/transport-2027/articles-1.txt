@@ -1,0 +1,401 @@
+@@ prix-transport-marchandises-maroc
+t: Prix du transport de marchandises au Maroc : au kilomètre, à la palette ou au camion
+s: Prix du transport de marchandises au Maroc (DH)
+d: Prix du transport de marchandises au Maroc : 11 à 17 DH par km selon le camion, prix par palette et par trajet, avec la méthode pour vérifier un devis.
+c: transport
+k: prix transport marchandises Maroc, tarif transport au km, prix camion Maroc
+img: expedition
+src: transm,fresh,zirax,arrete
+r: transport-casablanca-tanger-prix,quel-camion-combien-palettes,retour-a-vide-prix-transport,prix-gasoil-clause-transport-maroc
+---
+> Un camion porteur se facture en moyenne 11 à 14 DH hors taxes par kilomètre sur les grands axes marocains, une semi-remorque 13 à 17 DH. Une palette seule se paie plutôt au forfait : environ 400 DH pour 500 kg entre Casablanca et Marrakech.
+## Trois façons de payer le même trajet
+|Mode|Prix observé|Quand il convient|
+|Au kilomètre|11 à 17 DH selon le camion|camion complet, trajets réguliers|
+|Au voyage|3 000 à 5 000 DH de Casablanca à Tanger|camion complet, prix fixé d’avance|
+|À la palette|environ 400 DH pour 500 kg vers Marrakech|une à dix palettes|
+Les prix au kilomètre viennent d’un éditeur de logiciels de transport, les prix au voyage d’un site spécialisé, le prix à la palette d’un transporteur casablancais. Ce ne sont pas des barèmes officiels.
+## Vérifier un devis en une minute
+Multipliez la distance par le tarif au kilomètre. De Casablanca à Marrakech, il y a environ 244 km :
+|Véhicule|Calcul|Repère|
+|Porteur|244 × 11 à 14 DH|2 684 à 3 416 DH|
+|Semi-remorque|244 × 13 à 17 DH|3 172 à 4 148 DH|
+Un prix très en dessous mérite une question : le transporteur a-t-il un retour à remplir, ou a-t-il oublié un poste ?
+## Pourquoi un trajet court coûte cher au kilomètre
+Charger, attendre et décharger prend le même temps pour 80 km que pour 400. Vers Rabat, à 81 km, le calcul donne à peine 900 à 1 100 DH pour un porteur. Beaucoup de transporteurs appliquent donc un minimum par sortie. Demandez-le dès le premier échange.
+## Ce qui s’ajoute au prix de base
+Le contrat type marocain prévoit une facturation séparée pour :
+- l’immobilisation du véhicule ;
+- le chargement et le déchargement ;
+- l’encaissement contre remboursement ;
+- le magasinage ;
+- le pesage demandé par le client.
+Il précise aussi que les prix sont calculés hors taxes. Un devis clair indique si chacun de ces postes est compris.
+## Les données qui changent vraiment le prix
+1. la ville et l’accès du site de livraison ;
+2. le poids réel et le nombre de palettes ;
+3. la date, et votre souplesse d’un jour ou deux ;
+4. la possibilité d’un retour chargé ;
+5. le temps d’attente habituel chez votre client.
+? Quel est le prix du kilomètre pour un camion au Maroc ?
+= En 2026, un repère publié donne 11 à 14 DH hors taxes pour un porteur et 13 à 17 DH pour une semi-remorque, sur un axe national.
+? Existe-t-il un tarif officiel obligatoire ?
+= À notre connaissance, non. Le prix se négocie entre les parties. Des coûts de référence ont été publiés par le passé, sans fixer les prix du marché.
+? Le prix comprend-il le déchargement ?
+= Pas toujours. Pour un envoi de 3 tonnes ou plus, le contrat type met le chargement à la charge du donneur d’ordre et le déchargement à celle du destinataire.
+
+@@ transport-casablanca-tanger-prix
+t: Transport Casablanca–Tanger : prix, délai et pièges du retour
+s: Transport Casablanca–Tanger : prix en DH et délai
+d: Transport de marchandises Casablanca–Tanger : 332 km, 3 000 à 5 000 DH le camion complet, 500 DH la palette. Délai, péage et retour chargé expliqués.
+c: transport
+k: transport Casablanca Tanger, prix camion Casablanca Tanger, livraison palette Tanger
+img: expedition
+src: fresh,transm,goserv,gasoil
+r: prix-transport-marchandises-maroc,retour-a-vide-prix-transport,train-conteneurs-tanger-med-casablanca,transport-casablanca-fes-meknes-tournee
+---
+> Entre Casablanca et Tanger, comptez environ 332 km par la route. Un camion complet se paie 3 000 à 5 000 DH selon un repère publié en 2026. Pour une palette jusqu’à 500 kg, le tarif indicatif Tecxodus est de 500 DH hors taxes.
+## Le prix selon la quantité
+|Envoi|Prix indicatif|Soit par palette|
+|1 palette de 500 kg|500 DH|500 DH|
+|1 palette de 1 000 kg|700 DH|700 DH|
+|Camion porteur, 18 palettes|3 700 à 4 300 DH|206 à 239 DH|
+|Semi-remorque, 33 palettes|4 300 à 5 000 DH|130 à 152 DH|
+À partir de huit ou neuf palettes légères, le camion complet coûte donc le même prix que des palettes payées une par une. Posez toujours la question à ce niveau.
+## Le carburant et le péage
+Une semi-remorque consomme environ 38 litres aux 100 km. Sur 332 km, cela fait 126 litres, soit près de 1 890 DH avec un gasoil à 14,98 DH le litre. Le péage s’ajoute : un loueur affiche 362 DH aller-retour pour une camionnette, et un camion peut relever d’une autre classe.
+## Combien de temps prévoir ?
+À 70 km/h de moyenne, le trajet dure un peu moins de cinq heures. Avec le chargement, la pause et le déchargement, il occupe une journée de travail complète. Une livraison à 8 heures à Tanger impose donc souvent un départ la veille.
+## Tanger ville ou Tanger Med ?
+Le port se trouve à une quarantaine de kilomètres à l’est de la ville. Ce n’est ni la même adresse, ni les mêmes contraintes :
+- **en ville et dans les zones industrielles**, le rendez-vous se prend avec le client ;
+- **au port**, l’accès dépend de la réservation, des documents et du navire.
+Indiquez le lieu exact dans la demande. « Tanger » ne suffit pas.
+## Profiter du retour
+Des camions livrent à Tanger puis redescendent vers Casablanca. Si vous importez par Tanger Med, proposez au transporteur votre propre marchandise pour le retour. C’est la meilleure base pour négocier un aller-retour. Pour des conteneurs, comparez aussi avec [le train entre Tanger Med et Casablanca](@train-conteneurs-tanger-med-casablanca).
+? Combien coûte un camion de Casablanca à Tanger ?
+= Un site spécialisé donne 3 000 à 5 000 DH en 2026 pour un chargement à température ambiante. Le véhicule, la date et le retour font varier le montant.
+? Quel est le délai de livraison ?
+= Le trajet se fait dans la journée. Pour une palette groupée, ajoutez le temps nécessaire pour remplir la tournée.
+? Peut-on livrer Tanger et Tétouan dans la même tournée ?
+= C’est possible si les horaires de réception concordent. Donnez les deux adresses et les quantités dès la demande de prix.
+
+@@ transport-casablanca-agadir-prix
+t: Transport Casablanca–Agadir : le prix, la distance et l’effet de la saison agricole
+s: Transport Casablanca–Agadir : prix en DH et saison
+d: Transport Casablanca–Agadir : 463 km, 4 000 à 6 500 DH le camion complet, 600 DH la palette. Pourquoi la saison agricole du Souss change le prix.
+c: transport
+k: transport Casablanca Agadir, prix camion Agadir, livraison palette Agadir
+img: expedition
+src: fresh,transm,goserv,gasoil
+r: prix-transport-marchandises-maroc,groupage-palettes-maroc-reduire-prix,transport-laayoune-dakhla-casablanca,entreposage-agroalimentaire-temperature
+---
+> Casablanca et Agadir sont séparées d’environ 463 km d’autoroute. Un camion complet à température ambiante se paie 4 000 à 6 500 DH dans le sens Agadir–Casablanca, selon un repère de 2026. Le tarif indicatif Tecxodus est de 600 DH hors taxes pour une palette jusqu’à 500 kg vers Agadir.
+## Les deux sens n’ont pas le même marché
+Le Souss expédie des fruits et légumes, surtout de l’automne au printemps. Pendant cette période, beaucoup de camions veulent descendre à Agadir pour y charger. Un expéditeur casablancais peut en profiter, à deux conditions :
+- son produit supporte un camion qui transporte aussi des denrées : pas d’odeur, pas de risque chimique ;
+- il accepte la date du transporteur plutôt que la sienne.
+Dans l’autre sens, la même saison tend les prix : tout le monde cherche un camion en même temps.
+## Ambiant ou frigorifique
+|Trajet|Repère publié en 2026|
+|Agadir–Casablanca, ambiant|4 000 à 6 500 DH|
+|Agadir–Casablanca, frigorifique|4 500 à 7 500 DH|
+|Agadir–Tanger Med, frigorifique|7 000 à 11 000 DH|
+Le froid coûte plus cher : groupe à alimenter, camion plus rare, contrôle de température. Ne le demandez que si l’étiquette du produit l’exige.
+## Ce que pèse la distance
+Pour une semi-remorque à 38 litres aux 100 km, il faut environ 176 litres, soit 2 636 DH de gasoil à 14,98 DH le litre. À cela s’ajoutent le péage, le chauffeur et le véhicule. Un prix de 3 000 DH pour un aller simple cache presque toujours un retour déjà payé.
+## Deux jours, pas un
+À 70 km/h de moyenne, le trajet prend plus de six heures et demie, sans compter le chargement. Prévoyez un départ en fin de journée et une livraison le lendemain matin. Promettre une livraison le jour même à un client d’Agadir est risqué.
+## Livrer Agadir, Aït Melloul et Inezgane
+Beaucoup de dépôts sont à Aït Melloul, au sud de la ville. Regroupez ces adresses : elles se livrent dans la même matinée, alors qu’un second voyage depuis Casablanca doublerait la facture.
+? Combien coûte l’envoi d’une palette à Agadir ?
+= Au tarif indicatif Tecxodus, 600 DH hors taxes jusqu’à 500 kg et 900 DH jusqu’à 1 000 kg, au départ de Casablanca.
+? Quand le transport vers Agadir est-il le moins cher ?
+= Souvent quand les camions descendent charger des produits agricoles. Demandez deux prix : à date fixe et à date souple.
+? Faut-il un camion frigorifique pour des produits secs ?
+= Non, sauf si le fabricant fixe une température maximale. En été, demandez à éviter le stationnement prolongé au soleil.
+
+@@ transport-casablanca-marrakech-palette-camion
+t: Transport Casablanca–Marrakech : palette seule, fourgon ou camion complet ?
+s: Transport Casablanca–Marrakech : palette ou camion ?
+d: Transport Casablanca–Marrakech : 244 km, dès 400 DH la palette, 900 à 3 000 DH le véhicule avec chauffeur. Le tableau pour choisir selon la quantité.
+c: transport
+k: transport Casablanca Marrakech, livraison palette Marrakech, camion Casablanca Marrakech prix
+img: expedition
+src: zirax,ziraxcam,goserv,transm
+r: prix-transport-marchandises-maroc,quel-camion-combien-palettes,location-camion-chauffeur-ou-transporteur,camion-hayon-quand-demander
+---
+> Pour une palette de 500 kg entre Casablanca et Marrakech, comptez environ 400 DH. Un véhicule entier avec chauffeur coûte 900 à 3 000 DH selon sa taille chez un transporteur local. Le véhicule entier devient intéressant dès trois ou quatre palettes légères.
+## Quelle solution pour quelle quantité ?
+|Quantité|Solution|Prix indicatif|
+|1 palette, 500 kg|groupage|400 DH|
+|1 palette, 1 000 kg|groupage|600 DH|
+|2 à 4 palettes légères|petit camion avec chauffeur|à partir de 900 DH|
+|8 à 18 palettes|porteur complet|2 700 à 3 200 DH|
+|plus de 18 palettes|semi-remorque|3 200 à 3 700 DH|
+Les prix de la palette sont identiques chez Tecxodus et chez un transporteur qui publie son tarif sur cet axe. La fourchette de 900 à 3 000 DH vient du même transporteur, pour un véhicule avec chauffeur.
+## Le calcul au kilomètre d’une camionnette
+Un loueur casablancais affiche 9 DH par kilomètre pour une camionnette de 3,5 t, retour à vide compté, péage en plus. Pour 244 km, l’aller-retour fait 488 km :
+|Poste|Calcul|Montant|
+|Kilomètres|488 × 9 DH|4 392 DH|
+|Péage aller-retour|forfait affiché|248 DH|
+|**Total**||**4 640 DH**|
+C’est plus cher qu’un porteur complet payé pour un aller simple. La raison : vous payez seul le retour. Cette formule convient à une urgence ou à un déménagement, pas à un flux régulier.
+## Marrakech, c’est plusieurs réalités
+- **Zones industrielles et grands magasins :** accès facile, rendez-vous fréquent.
+- **Guéliz et quartiers centraux :** circulation dense, petit véhicule conseillé.
+- **Médina :** un camion n’entre pas. Prévoyez un point de rencontre et une charrette ou un triporteur pour la fin du parcours.
+- **Hôtels et riads :** livraison le matin, contact joignable obligatoire.
+Précisez le cas dans la commande. Une adresse en médina non signalée finit souvent en deuxième passage.
+## Aller et retour dans la journée
+À 70 km/h, un trajet dure environ trois heures et demie. Un camion chargé la veille peut livrer le matin et rentrer le soir avec des retours, des emballages ou des palettes vides. Demandez ce service dans le même devis.
+? Combien coûte le transport d’une palette vers Marrakech ?
+= Environ 400 DH jusqu’à 500 kg et 600 DH jusqu’à 1 000 kg, au départ de Casablanca.
+? À partir de combien de palettes prendre un camion complet ?
+= Avec ces prix, vers huit palettes de 500 kg pour un porteur. En dessous, comparez avec un petit camion.
+? Peut-on livrer un particulier à Marrakech ?
+= Oui, mais une palette suppose un accès et parfois un hayon. Pour un colis, la livraison classique est plus simple et moins chère.
+
+@@ transport-casablanca-fes-meknes-tournee
+t: Transport Casablanca–Fès et Meknès : organiser une seule tournée
+s: Transport Casablanca–Fès–Meknès : la tournée et le prix
+d: Transport Casablanca vers Fès et Meknès : 289 et 232 km, prix par palette, et la méthode pour livrer Rabat, Meknès et Fès avec le même camion.
+c: transport
+k: transport Casablanca Fès, transport Casablanca Meknès, tournée livraison Fès Meknès
+img: expedition
+src: transm,arrete
+r: prix-transport-marchandises-maroc,groupage-palettes-maroc-reduire-prix,livraison-marchandises-plusieurs-destinations,transport-casablanca-oujda-nador
+---
+> Meknès se trouve à environ 232 km de Casablanca et Fès à 289 km, sur la même route. Livrer les deux villes avec un seul camion évite près de 230 km d’aller. Une palette de 500 kg vers Fès coûte environ 450 DH hors taxes au tarif indicatif Tecxodus.
+## Une route, trois marchés
+Le camion passe près de Rabat, puis de Meknès, avant Fès. Un distributeur peut donc livrer trois villes sans détour important.
+|Étape|Distance depuis Casablanca|Heure possible|
+|Départ de Casablanca|0 km|5 h 00|
+|Rabat|81 km|6 h 30|
+|Meknès|232 km|10 h 00|
+|Fès|289 km|12 h 00|
+Ces heures sont un exemple : elles supposent 70 km/h de moyenne et 30 à 45 minutes par arrêt.
+## Ce que la tournée fait gagner
+Deux camions séparés, l’un vers Meknès et l’autre vers Fès, parcourent 521 km à l’aller. Une tournée en parcourt 289. À 12 DH par kilomètre pour un porteur, l’écart représente {{(521-289)*12}} DH.
+Il faut en retirer le coût d’un arrêt supplémentaire : temps d’attente, manutention, et risque qu’un retard à Meknès décale Fès.
+## Charger dans le bon ordre
+1. Fès au fond, puisque la ville est livrée en dernier.
+2. Meknès au milieu.
+3. Rabat près des portes.
+4. Une étiquette par client sur deux faces de la palette.
+Une erreur d’ordre oblige à décharger des palettes sur le trottoir pour en atteindre une autre.
+## Les limites à respecter
+- Trois à cinq arrêts : au-delà, une seule attente fait manquer les autres rendez-vous.
+- Le poids total ne doit jamais dépasser la limite du véhicule, même au départ.
+- Pour un envoi de 3 tonnes ou plus, le contrat type met le déchargement à la charge du destinataire. Vérifiez que chaque client a un chariot.
+- Chaque client a son propre document de transport.
+## Fès : penser à la médina et aux zones industrielles
+Les zones industrielles se livrent facilement. La médina, piétonne, ne reçoit pas de camion. Pour des commerçants de médina, livrez un point accessible et faites terminer le trajet par un porteur local, à prévoir dans le prix.
+? Combien coûte une palette de Casablanca à Fès ?
+= Environ 450 DH hors taxes jusqu’à 500 kg et 650 DH jusqu’à 1 000 kg, au tarif indicatif Tecxodus.
+? Peut-on ajouter Taza à la tournée ?
+= Oui, si l’heure de réception le permet. La ville se trouve à l’est de Fès : ajoutez la distance et parfois une nuit pour le chauffeur.
+? Quel jour choisir pour une tournée fixe ?
+= Celui qui convient à vos plus gros clients. Une date fixe chaque semaine leur permet de regrouper leurs commandes.
+
+@@ transport-casablanca-oujda-nador
+t: Transport Casablanca–Oujda et Nador : prix estimé et bonne fréquence de livraison
+s: Transport Casablanca–Oujda et Nador : prix estimé
+d: Livrer Oujda et Nador depuis Casablanca : environ 600 km, estimation en DH par camion, fréquence conseillée et intérêt d’un stock dans l’Oriental.
+c: transport
+k: transport Casablanca Oujda, transport Casablanca Nador, livraison Oriental Maroc
+img: expedition
+src: transm,nador,gasoil
+r: prix-transport-marchandises-maroc,transport-casablanca-fes-meknes-tournee,nador-west-med-importateurs-maroc,groupage-palettes-maroc-reduire-prix
+---
+> Oujda se trouve à environ 606 km de Casablanca et Nador à 592 km. Au prix du kilomètre publié en 2026, un porteur complet revient à environ 6 700 à 8 500 DH vers Oujda. À cette distance, la question n’est pas seulement le prix, mais la fréquence.
+## Estimation par camion
+|Destination|Distance|Porteur, 11 à 14 DH/km|Semi-remorque, 13 à 17 DH/km|
+|Oujda|606 km|6 666 à 8 484 DH|7 878 à 10 302 DH|
+|Nador|592 km|6 512 à 8 288 DH|7 696 à 10 064 DH|
+C’est un calcul, pas une offre : la distance multipliée par un tarif moyen. Un transporteur de l’Oriental qui rentre chez lui peut proposer moins.
+## Pourquoi une palette seule coûte cher
+Peu de camions partent chaque jour vers l’Oriental avec de la place. Une palette attend donc un regroupement, ou paie une grande part du voyage. Pour deux ou trois palettes, demandez deux délais : le départ le plus proche et le prochain départ groupé.
+## Une livraison par semaine ou par mois ?
+Prenons un client d’Oujda qui consomme quatre palettes par semaine.
+|Rythme|Envoi|Effet|
+|Chaque semaine|4 palettes|prix à la palette élevé, peu de stock chez le client|
+|Toutes les 2 semaines|8 palettes|un porteur à moitié plein, à compléter|
+|Chaque mois|environ 17 palettes|un porteur presque plein, prix par palette au plus bas|
+Le client doit pouvoir stocker et payer le mois d’avance. Proposez-lui une partie de l’économie : c’est souvent ce qui débloque l’accord.
+## Un stock relais dans l’Oriental ?
+Il devient intéressant quand vous livrez plusieurs clients chaque semaine entre Taourirt, Nador, Berkane et Oujda. En dessous, un camion mensuel et un petit stock chez le plus gros client suffisent. Le terminal à conteneurs de Nador West Med peut aussi changer le calcul pour les importateurs. Voir [Nador West Med pour les importateurs](@nador-west-med-importateurs-maroc).
+## Préparer un voyage de deux jours
+- départ de Casablanca l’après-midi ou de nuit ;
+- pause et repos du chauffeur prévus dans le délai ;
+- numéro du destinataire vérifié avant le départ ;
+- instruction écrite en cas de client absent : attendre, déposer ou revenir.
+Un retour à Casablanca avec la marchandise double presque le coût. Cette dernière consigne vaut donc de l’argent.
+? Quel est le délai pour livrer Oujda ?
+= Comptez au moins huit à neuf heures de route à 70 km/h, donc en pratique une livraison le lendemain du chargement.
+? Combien coûte un camion pour Nador ?
+= Notre estimation va d’environ 6 500 à 10 000 DH selon le véhicule. Demandez aussi le prix d’un transporteur qui rentre à vide.
+? Peut-on combiner Fès et Oujda ?
+= Oui, Fès est sur la route. C’est la façon la plus simple de remplir un camion vers l’Oriental.
+
+@@ transport-laayoune-dakhla-casablanca
+t: Transport vers Laâyoune et Dakhla : distance, budget et préparation
+s: Transport Casablanca–Laâyoune et Dakhla : le budget
+d: Envoyer des marchandises à Laâyoune (1 074 km) ou Dakhla (1 607 km) depuis Casablanca : budget estimé, délai réel et préparation des palettes.
+c: transport
+k: transport Casablanca Laâyoune, transport Casablanca Dakhla, livraison sud Maroc
+img: expedition
+src: transm,gasoil,arrete
+r: transport-casablanca-agadir-prix,groupage-palettes-maroc-reduire-prix,fardelage-filmage-palette-entrepot,affretement-camion-complet-maroc
+---
+> Laâyoune se trouve à environ 1 074 km de Casablanca et Dakhla à 1 607 km. Au tarif moyen au kilomètre, une semi-remorque complète représente un budget de 14 000 à 18 000 DH vers Laâyoune et de 21 000 à 27 000 DH vers Dakhla. Ce sont des estimations à confirmer par un devis.
+## Le budget estimé
+|Destination|Distance|Calcul|Semi-remorque|
+|Laâyoune|1 074 km|13 à 17 DH/km|13 962 à 18 258 DH|
+|Dakhla|1 607 km|13 à 17 DH/km|20 891 à 27 319 DH|
+Pour Dakhla, le gasoil seul pèse lourd : environ 611 litres à l’aller, soit près de 9 150 DH à 14,98 DH le litre. Le prix du retour, chargé ou vide, fait donc une grande différence.
+## Le vrai délai
+À 70 km/h, il faut une quinzaine d’heures de conduite pour Laâyoune et environ vingt-trois heures pour Dakhla. Avec les repos du chauffeur, comptez deux jours pour la première et trois pour la seconde. Le contrat type engage aussi le client : il ne peut pas imposer un horaire incompatible avec les règles de travail du conducteur.
+## Le retour peut être plein
+Dakhla expédie des produits de la mer, souvent en camion frigorifique. Un transporteur frigorifique qui descend à vide peut accepter une marchandise sèche à bon prix, si elle est propre, sans odeur et emballée. Posez la question avant de comparer les tarifs ordinaires.
+## Une palette qui doit tenir 1 600 km
+1. palette en bon état, sans planche cassée ;
+2. cartons lourds en bas, aucun débord ;
+3. film croisé jusqu’au bois de la palette ;
+4. coins renforcés et sangle pour les charges hautes ;
+5. photo des quatre faces avant le départ.
+Le contrat type rend le donneur d’ordre responsable d’un emballage insuffisant. Sur une longue route, c’est la première cause de discussion.
+## Réduire le nombre de voyages
+- Proposez un catalogue réduit aux clients du sud, avec des palettes complètes.
+- Fixez une date de départ mensuelle et prenez les commandes avant.
+- Ajoutez une petite réserve chez le distributeur pour éviter les urgences.
+- Évitez les colis isolés par camion : un service de colis sera moins cher.
+? Combien coûte un camion de Casablanca à Dakhla ?
+= Notre estimation est de 21 000 à 27 000 DH pour une semi-remorque, au tarif moyen au kilomètre. Un retour déjà chargé peut faire baisser ce montant.
+? Combien de temps faut-il pour livrer Laâyoune ?
+= Environ deux jours, chargement et repos compris. Ajoutez le temps de regroupement si vous n’avez que quelques palettes.
+? Livrez-vous Tan-Tan et Guelmim sur le même trajet ?
+= Ces villes sont sur la route du sud. Elles peuvent compléter un chargement si les volumes et les horaires concordent.
+
+@@ affretement-camion-complet-maroc
+t: Affrètement au Maroc : réserver un camion complet sans mauvaise surprise
+s: Affrètement au Maroc : réserver un camion complet
+d: Affréter un camion complet au Maroc : la demande en 10 lignes, les vérifications avant chargement, l’annulation et le coût d’un camion non chargé.
+c: transport
+k: affrètement Maroc, camion complet Maroc, affréter un camion Casablanca
+img: expedition
+src: contrat,arrete,transm
+r: prix-transport-marchandises-maroc,quel-camion-combien-palettes,attente-dechargement-facturation,messagerie-groupage-lot-partiel-choisir
+---
+> Affréter, c’est réserver un camion entier pour votre marchandise. C’est la bonne solution à partir de huit à dix palettes vers une même ville. Le prix se fixe au voyage, et une annulation tardive coûte cher : la moitié du prix avant le départ, la totalité après.
+## La demande en dix lignes
+1. adresse de chargement et personne à appeler ;
+2. adresse de livraison, avec un point GPS ;
+3. date et heure de chargement ;
+4. date et heure de livraison ;
+5. nature exacte de la marchandise ;
+6. poids total et nombre de palettes ;
+7. hauteur des palettes, et si elles se superposent ;
+8. type de camion : bâché, fourgon, plateau, frigorifique ;
+9. moyens de chargement et de déchargement sur place ;
+10. valeur de la marchandise.
+Avec ces dix lignes, trois transporteurs peuvent répondre au même besoin. Sans elles, vous comparez trois hypothèses différentes.
+## Qui charge et qui décharge ?
+Le contrat type marocain fixe une règle simple, applicable quand rien n’est écrit :
+|Poids de l’envoi|Chargement et arrimage|Déchargement|
+|moins de 3 tonnes|transporteur|transporteur|
+|3 tonnes et plus|donneur d’ordre|destinataire|
+Un camion complet dépasse presque toujours 3 tonnes. Prévoyez donc un chariot aux deux bouts, ou négociez cette prestation par écrit.
+## Annuler un camion
+Selon un guide du transport marocain, l’expéditeur qui arrête le transport avant le départ verse la moitié du prix convenu, plus les frais engagés. Après le départ, il doit le prix total. Prévenez dès le premier doute : beaucoup de transporteurs acceptent un report si le camion peut être replacé.
+## Avant d’ouvrir les portes du camion
+- plaque du véhicule et nom du chauffeur identiques au message reçu ;
+- plancher propre, sec et sans trou ;
+- bâche ou portes en bon état ;
+- autorisation de transport et assurance présentées ;
+- document de transport rempli avant la sortie.
+Un camion envoyé par un sous-traitant inconnu n’est pas interdit, mais vous devez le savoir avant de charger.
+## Le bon prix pour un trajet complet
+Partez de 13 à 17 DH hors taxes par kilomètre pour une semi-remorque. De Casablanca à Fès, soit 289 km, le repère est de 3 757 à 4 913 DH. Tecxodus se place dans le bas de cette fourchette, à 3 800 à 4 300 DH.
+? Quelle différence entre affrètement et messagerie ?
+= L’affrètement réserve un véhicule. La messagerie transporte vos colis avec ceux d’autres clients.
+? À partir de combien de palettes affréter ?
+= Souvent entre huit et douze palettes vers la même ville. Comparez le prix du camion avec celui des palettes payées une par une.
+? Que faire si le camion ne se présente pas ?
+= Demandez un remplacement immédiat par écrit et notez l’heure. Votre contrat doit prévoir un délai de prévenance et une solution de secours.
+
+@@ messagerie-groupage-lot-partiel-choisir
+t: Messagerie, groupage, lot partiel ou camion complet : lequel choisir ?
+s: Messagerie, groupage ou camion complet : que choisir ?
+d: Messagerie, groupage, lot partiel, camion complet : le tableau pour choisir selon le poids, le délai et le risque de casse, avec des exemples au Maroc.
+c: transport
+k: différence messagerie groupage, lot partiel transport, choisir mode transport Maroc
+img: expedition
+src: arrete,cathedis,zirax
+r: groupage-palettes-maroc-reduire-prix,affretement-camion-complet-maroc,poids-volumetrique-colis-calcul,consolidation-expeditions-logistique
+---
+> Jusqu’à une trentaine de kilos, choisissez la messagerie. D’une à huit palettes, le groupage ou le lot partiel. Au-delà de dix palettes pour une même ville, le camion complet. Entre ces niveaux, le délai et la fragilité décident.
+## Les quatre modes en un tableau
+|Mode|Taille type|Trajet de la marchandise|Prix|
+|Messagerie|colis|plusieurs dépôts et tris|par colis ou au poids|
+|Groupage|1 à 5 palettes|regroupée dans un dépôt|par palette|
+|Lot partiel|5 à 12 palettes|même camion, peu d’arrêts|part du camion|
+|Camion complet|12 à 33 palettes|direct|au voyage|
+Un transporteur de colis affiche 20 DH dans Casablanca et 35 DH vers Agadir. Une palette en groupage coûte environ 400 DH vers Marrakech. Dix colis envoyés à la même adresse d’Agadir coûtent donc 350 DH, soit presque le prix d’une palette, avec plus de manipulations.
+## Le nombre de manipulations compte
+Un colis de messagerie est chargé, déchargé, trié et rechargé plusieurs fois. Une palette en groupage passe au moins par un dépôt. Dans un camion complet, la marchandise ne bouge pas entre votre quai et celui du client. Pour du verre, de l’électronique ou des présentoirs, ce point vaut parfois plus que l’écart de prix.
+## Trois cas concrets
+- **Une boutique en ligne envoie 60 colis par jour :** messagerie, avec encaissement à la livraison.
+- **Un importateur livre 3 palettes à un grossiste de Fès :** groupage, départ à date souple.
+- **Une marque installe 9 palettes de présentoirs dans deux magasins de Tanger :** lot partiel, car la casse et l’heure sont critiques.
+## Le seuil de 3 tonnes change les rôles
+Sous 3 tonnes, le contrat type confie le chargement et le déchargement au transporteur. À partir de 3 tonnes, ils reviennent au donneur d’ordre et au destinataire. Un lot partiel de six palettes de 600 kg dépasse ce seuil. Votre client a-t-il un chariot ?
+## Quand changer de mode
+1. Vous envoyez plusieurs groupages par semaine vers la même ville : regroupez-les.
+2. Votre lot partiel atteint les deux tiers du camion : demandez le prix du complet.
+3. La casse augmente : supprimez un passage en dépôt.
+4. Vos clients acceptent un jour fixe : passez en tournée.
+? Quelle différence entre groupage et lot partiel ?
+= Le groupage passe par un dépôt où l’on réunit plusieurs envois. Le lot partiel reste en général dans le même camion, avec peu d’arrêts.
+? La messagerie accepte-t-elle les palettes ?
+= Certaines sociétés oui, d’autres non. Demandez le poids et la hauteur maximum avant de préparer l’envoi.
+? Quel mode est le plus rapide ?
+= Le camion complet, car il part quand vous le chargez et va directement à destination.
+
+@@ groupage-palettes-maroc-reduire-prix
+t: Groupage de palettes au Maroc : cinq façons de réduire le prix
+s: Groupage de palettes au Maroc : réduire le prix
+d: Groupage de palettes au Maroc : fonctionnement, prix par ville et cinq leviers pour payer moins, de la date souple à la hauteur de palette.
+c: transport
+k: groupage palettes Maroc, prix groupage Casablanca, envoyer une palette au Maroc
+img: expedition
+src: zirax,transm,arrete
+r: messagerie-groupage-lot-partiel-choisir,metre-lineaire-plancher-calcul,palette-europe-120x80-entrepot,transport-casablanca-tanger-prix
+---
+> Le groupage réunit les palettes de plusieurs clients dans un même camion. Au départ de Casablanca, une palette de 500 kg coûte à titre indicatif de 250 DH vers Rabat à 600 DH vers Agadir. Une date souple et des palettes empilables sont les deux meilleurs moyens de payer moins.
+## Prix indicatifs au départ de Casablanca
+|Destination|Jusqu’à 500 kg|Jusqu’à 1 000 kg|
+|Rabat|250 DH|400 DH|
+|Marrakech|400 DH|600 DH|
+|Fès|450 DH|650 DH|
+|Tanger|500 DH|700 DH|
+|Agadir|600 DH|900 DH|
+Tarifs indicatifs Tecxodus, hors taxes. Une palette lourde ne coûte pas le double d’une légère : elle prend la même place au sol.
+## Levier 1 : regrouper sur une palette
+Deux palettes de 400 kg vers Tanger coûtent 1 000 DH. Une seule palette de 800 kg en coûte 700. Si la hauteur et la solidité le permettent, vous économisez 300 DH, soit 30 %.
+## Levier 2 : accepter une date souple
+Un transporteur qui peut choisir son jour remplit mieux son camion. Proposez une fenêtre de trois jours plutôt qu’une date. Gardez la date fixe pour les vraies urgences.
+## Levier 3 : préparer des palettes empilables
+Une palette avec un dessus plat et des cartons solides peut en recevoir une autre. Elle occupe alors la moitié de la place. Écrivez « empilable » ou « ne pas gerber » sur la palette et dans la commande.
+## Levier 4 : fixer un jour par ville
+Le mardi pour Fès, le jeudi pour Agadir : vos clients commandent avant, vos palettes partent ensemble. Au bout de quelques semaines, vous passez du groupage au lot partiel.
+## Levier 5 : livrer un point facile
+Une zone industrielle avec quai se livre en vingt minutes. Une boutique en centre-ville peut en demander soixante. Si deux clients sont proches, faites-les livrer chez celui qui a un quai.
+## Les palettes vides ne reviennent pas toutes seules
+Le contrat type est clair : le transporteur n’échange pas, ne fournit pas et ne loue pas les palettes. Leur retour est un transport séparé. Décidez à l’avance si vos palettes sont facturées, rendues ou perdues.
+? Combien coûte l’envoi d’une palette au Maroc ?
+= De 250 à 600 DH hors taxes pour 500 kg au départ de Casablanca, selon la ville, aux tarifs indicatifs Tecxodus.
+? Quel délai pour un groupage ?
+= Il dépend du remplissage du camion. Demandez une date limite de livraison, pas seulement une date de départ.
+? Quelle hauteur de palette ne pas dépasser ?
+= Demandez la limite au transporteur. Entre 1,60 et 1,80 m, une palette passe en général partout ; plus haut, elle peut être refusée ou surtaxée.

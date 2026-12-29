@@ -1,0 +1,446 @@
+@@ quel-camion-combien-palettes
+t: Quel camion pour combien de palettes ? Fourgon, porteur ou semi-remorque
+s: Quel camion pour combien de palettes ? Le tableau
+d: Combien de palettes dans un 3,5 t, un 7,5 t, un porteur ou une semi-remorque ? Le tableau avec le poids maximum, souvent oublié, et deux exemples.
+c: transport
+k: combien de palettes dans un camion, palettes semi-remorque, capacité camion 3,5 t
+img: expedition
+src: poids,arrete
+r: metre-lineaire-plancher-calcul,palette-europe-120x80-entrepot,palette-uk-120x100-entrepot,affretement-camion-complet-maroc
+---
+> Une semi-remorque de 13,60 m prend 33 palettes Europe au sol, un porteur environ 18, un 7,5 t environ 15 et un 3,5 t environ 8. Mais le poids limite souvent avant la place : un 3,5 t est plein avec deux palettes de 500 kg.
+## Le tableau : place et poids
+|Véhicule|Palettes Europe au sol|Charge utile approximative|Poids moyen possible par palette|
+|3,5 t avec caisse|8|1 t|125 kg|
+|7,5 t|15|3 t|200 kg|
+|Porteur à 2 essieux|18|9 t|500 kg|
+|Semi-remorque|33|24 t|727 kg|
+Ce sont des ordres de grandeur. La charge utile exacte est la différence entre le poids total autorisé et le poids à vide du véhicule. Demandez-la au transporteur.
+## Les limites marocaines à connaître
+|Véhicule|Poids total maximum|
+|Camion à 2 essieux|18 t|
+|Camion à 3 essieux|25 t, ou 26 t avec certains équipements|
+|Camion à 4 essieux|32 t|
+|Ensemble tracteur et semi-remorque|40 t|
+La longueur maximum est de 16,50 m pour un ensemble articulé, la hauteur de 4 m. Le camion que tout le monde appelle « 19 tonnes » est un porteur à deux essieux : au Maroc, sa limite est de 18 tonnes en charge.
+## Palettes Europe ou palettes UK ?
+La palette Europe mesure 120 × 80 cm, la palette UK 120 × 100 cm. Dans une semi-remorque, on place 33 Europe ou 26 UK. Pour un même volume de marchandise, comptez donc avec la surface, pas avec le nombre.
+## Exemple 1 : léger et volumineux
+Vous envoyez 14 palettes de chips à 120 kg, soit 1 680 kg. Le 7,5 t suffit : il a la place et le poids. Un porteur roulerait presque vide.
+## Exemple 2 : lourd et compact
+Vous envoyez 10 palettes de carrelage à 1 100 kg, soit 11 tonnes. Un porteur a la place, mais pas la charge utile. Il faut un camion à trois essieux ou une semi-remorque, même à moitié vide.
+## Cinq questions avant de choisir
+1. Quel est le poids total réel, palettes comprises ?
+2. Les palettes se superposent-elles ?
+3. Le client a-t-il un quai, un chariot, ou rien ?
+4. Un grand camion peut-il entrer et tourner chez lui ?
+5. La livraison est-elle limitée à certaines heures ?
+Un camion trop grand pour la rue coûte plus cher qu’un camion trop petit : il faut transborder.
+? Combien de palettes dans une semi-remorque ?
+= 33 palettes Europe ou 26 palettes de 120 × 100 cm au sol, si le poids total reste dans la limite.
+? Combien de palettes dans un camion de 3,5 tonnes ?
+= Jusqu’à huit palettes Europe selon la caisse, mais environ une tonne de marchandise seulement.
+? Qui est responsable d’une surcharge ?
+= Le transporteur doit indiquer les limites de son véhicule, et le donneur d’ordre doit déclarer le bon poids. Un faux poids engage celui qui l’a déclaré.
+
+@@ metre-lineaire-plancher-calcul
+t: Mètre linéaire de plancher : calculer la place prise dans un camion
+s: Mètre linéaire de plancher : calcul et exemples
+d: Mètre linéaire de plancher (MPL) : la formule, le tableau par type de palette et trois exemples pour contrôler le prix d’un lot partiel.
+c: transport
+k: mètre linéaire plancher calcul, MPL transport, calcul place palette camion
+img: expedition
+src: poids
+r: quel-camion-combien-palettes,groupage-palettes-maroc-reduire-prix,palette-hors-gabarit-dimensions,messagerie-groupage-lot-partiel-choisir
+---
+> Le mètre linéaire de plancher mesure la longueur de camion occupée sur toute sa largeur. Une palette Europe prend 0,40 mètre linéaire, une palette de 120 × 100 cm en prend 0,50. C’est l’unité qui sert à calculer le prix d’un lot partiel.
+## La formule
+Mètre linéaire = longueur × largeur de la charge au sol ÷ 2,40.
+Le nombre 2,40 correspond à la largeur utile habituelle d’un camion, en mètres.
+|Charge|Calcul|Mètre linéaire|
+|Palette Europe 1,20 × 0,80|0,96 ÷ 2,40|0,40|
+|Palette 1,20 × 1,00|1,20 ÷ 2,40|0,50|
+|Demi-palette 0,80 × 0,60|0,48 ÷ 2,40|0,20|
+|Caisse 2,00 × 1,50|3,00 ÷ 2,40|1,25|
+## Combien de mètres dans un camion ?
+Une semi-remorque offre environ 13,60 m. En divisant par 0,40, on obtient 34 palettes Europe ; en pratique, on en charge 33. Un porteur avec une caisse de 7,50 m en offre environ 18.
+## Exemple 1 : un lot simple
+Vous avez 7 palettes Europe non superposables. Elles occupent 7 × 0,40 = 2,80 mètres, soit environ 21 % d’une semi-remorque.
+## Exemple 2 : des palettes superposées
+Les mêmes 7 palettes, dont 6 empilées deux par deux, n’occupent plus que 4 places au sol : 1,60 mètre. Vous libérez 1,20 mètre sans changer la marchandise.
+## Exemple 3 : une machine
+Une caisse de 3,00 × 1,40 m donne 4,20 ÷ 2,40 = 1,75 mètre. Mais les 0,90 à 1,00 m restants sur le côté sont-ils utilisables ? Si aucune palette n’y entre, le transporteur comptera 3 mètres. Demandez quelle règle il applique.
+## Passer du mètre au prix
+Prenons une semi-remorque à 4 800 DH pour Tanger. Un mètre vaut 4 800 ÷ 13,60, soit {{4800/13.6}} DH. Votre lot de 2,80 mètres pèse donc {{4800/13.6*2.8}} DH dans le coût du camion. Le prix demandé sera plus élevé, car le transporteur doit trouver le reste du chargement et faire plusieurs arrêts. Le calcul sert de plancher, pas de prix cible.
+## Les erreurs fréquentes
+- mesurer la palette vide, alors que les cartons débordent ;
+- oublier que la hauteur empêche l’empilage ;
+- compter la largeur seule d’une charge longue ;
+- ne pas vérifier le poids : un petit métrage peut remplir la charge utile.
+? Combien de mètres linéaires pour 10 palettes Europe ?
+= 10 × 0,40, soit 4 mètres, si aucune n’est superposée.
+? Que veut dire MPL ?
+= MPL signifie mètre linéaire de plancher. En anglais, on parle de loading meter ou LDM.
+? Le mètre linéaire remplace-t-il le poids ?
+= Non. Le transporteur retient en général la contrainte la plus forte des deux : la place ou le poids.
+
+@@ poids-volumetrique-colis-calcul
+t: Poids volumétrique d’un colis : le calcul et trois façons de le réduire
+s: Poids volumétrique d’un colis : calcul et exemples
+d: Poids volumétrique : la formule longueur × largeur × hauteur ÷ 5 000, des exemples, et comment un carton mieux choisi réduit le prix d’envoi.
+c: transport
+k: poids volumétrique calcul, poids volumétrique colis Maroc, calcul volume colis
+img: preparation
+src: cathedis,forcelog
+r: choisir-emballage-expedition,societes-livraison-ecommerce-maroc,messagerie-groupage-lot-partiel-choisir,prix-fulfillment-maroc-dh
+---
+> Le poids volumétrique traduit le volume d’un colis en kilos : longueur × largeur × hauteur en centimètres, divisé par un coefficient, souvent 5 000. Le transporteur facture ensuite le plus élevé des deux poids. Un carton trop grand peut donc doubler le prix d’un envoi.
+## Le calcul en deux lignes
+Un colis de 50 × 40 × 30 cm pèse 4 kg sur la balance.
+50 × 40 × 30 = 60 000, puis 60 000 ÷ 5 000 = **12 kg**. Le colis sera facturé 12 kg, pas 4.
+## Le coefficient change tout
+|Coefficient|Le même colis de 60 000 cm³|
+|4 000|15 kg|
+|5 000|12 kg|
+|6 000|10 kg|
+Il n’existe pas de coefficient unique. Demandez celui de votre transporteur et faites-le écrire dans le contrat. C’est une ligne aussi importante que le prix au kilo.
+## Et pour la livraison au Maroc ?
+Deux sociétés de livraison affichent un prix fixe par colis et par ville : 20 DH à Casablanca, 35 DH vers Agadir. Avec ce modèle, le poids volumétrique n’apparaît pas dans la grille. Il existe pourtant une limite de taille ou de poids. Vérifiez-la avant de vendre un produit volumineux, et demandez le supplément appliqué au-delà.
+## Trois façons de réduire le volume
+1. **Trois tailles de cartons au lieu d’une.** Prenez vos 100 dernières commandes et mesurez le vide.
+2. **Une pochette pour le textile.** Un vêtement n’a pas besoin d’un carton.
+3. **Un calage adapté.** Le papier froissé remplit un vide que le bon carton supprimerait.
+## Le gain sur un exemple
+Un colis de 40 × 30 × 25 cm représente 6 kg volumétriques. Le même produit dans un carton de 35 × 25 × 15 cm en représente 2,6. Si votre contrat passe à la tranche supérieure tous les 5 kg, le deuxième reste dans la première tranche.
+## Attention aux limites
+Réduire le carton ne doit pas augmenter la casse. Testez dix envois, comptez les retours et comparez. Un produit cassé coûte plus que plusieurs kilos volumétriques.
+## La fiche produit qui évite les erreurs
+Notez pour chaque référence : longueur, largeur, hauteur, poids emballé et carton conseillé. Un préparateur n’a plus à choisir, et le prix de livraison affiché sur votre site devient fiable.
+? Comment calculer le poids volumétrique ?
+= Multipliez longueur, largeur et hauteur en centimètres, puis divisez par le coefficient du transporteur, souvent 5 000.
+? Quel poids est facturé ?
+= Le plus élevé entre le poids réel et le poids volumétrique, chez les transporteurs qui appliquent cette règle.
+? Le poids volumétrique s’applique-t-il aux palettes ?
+= Pour les palettes, on raisonne plutôt en place au sol, avec le mètre linéaire de plancher.
+
+@@ retour-a-vide-prix-transport
+t: Retour à vide : pourquoi il pèse sur votre prix de transport et comment l’éviter
+s: Retour à vide : son effet sur le prix du transport
+d: Un camion qui rentre vide fait payer deux trajets au client. Le calcul sur Casablanca–Tanger et cinq façons de remplir le retour au Maroc.
+c: transport
+k: retour à vide camion, réduire coût transport Maroc, fret retour
+img: expedition
+src: transm,fresh
+r: prix-transport-marchandises-maroc,transport-casablanca-tanger-prix,tarif-transport-contrat-annuel-ou-voyage,prix-gasoil-clause-transport-maroc
+---
+> Quand un camion rentre vide, le client de l’aller paie en partie le retour. Sur Casablanca–Tanger, un aller-retour représente 664 km. Un chargement de retour, même peu payé, peut faire baisser le prix de l’aller de plusieurs centaines de dirhams.
+## Le calcul du transporteur
+Un éditeur de logiciels de transport conseille de rester sous 8 DH de coût par kilomètre pour un porteur. Appliquons ce plafond :
+|Situation|Calcul|À couvrir par l’aller|
+|Retour vide|664 km × 8 DH|{{664*8}} DH|
+|Retour payé 1 500 DH|{{664*8}} − 1 500|{{664*8-1500}} DH|
+|Retour payé 2 500 DH|{{664*8}} − 2 500|{{664*8-2500}} DH|
+Voilà pourquoi deux transporteurs donnent des prix si différents pour le même trajet. L’un a un retour, l’autre non.
+## Ce que cela vous apprend
+Un prix très bas n’est pas forcément suspect. Mais il dépend d’un retour qui peut disparaître. Demandez : « Ce prix tient-il chaque semaine, ou seulement pour cette date ? »
+## Cinq façons de remplir le retour
+1. **Vos propres flux.** Livrez un client à Tanger et ramenez un achat chez un fournisseur local.
+2. **Vos retours et vos supports.** Invendus, présentoirs, palettes vides.
+3. **Un voisin.** Une entreprise de votre zone reçoit peut-être des marchandises du même endroit.
+4. **Une date souple.** Le transporteur choisit le jour où il a un retour.
+5. **Un contrat aller-retour.** Vous garantissez les deux sens, il garantit le prix.
+## Les axes où le retour existe
+- **Agadir vers Casablanca et Tanger :** fruits et légumes, surtout de l’automne au printemps.
+- **Tanger Med vers Casablanca :** marchandises importées et conteneurs.
+- **Casablanca vers les régions :** produits de grande consommation, dans presque toutes les directions.
+Les retours difficiles concernent les petites villes, les chantiers et les livraisons très spécialisées.
+## Les précautions
+Un retour ne doit pas mélanger des marchandises incompatibles. Après un produit salissant, le camion doit être nettoyé. Et si le chargement de retour prend du retard, c’est votre prochaine livraison qui en souffre. Fixez une heure limite.
+## Une phrase à ajouter à vos demandes de prix
+« Merci d’indiquer un prix à date fixe et un prix avec trois jours de souplesse. » L’écart entre les deux mesure la valeur du retour.
+? Paie-t-on toujours le retour à vide ?
+= Pas sous ce nom. Il est inclus dans le prix au voyage. Certains loueurs l’affichent clairement et comptent chaque kilomètre, retour compris.
+? Comment savoir si un transporteur a un retour ?
+= Demandez-le. Un transporteur régulier sur un axe connaît ses clients de retour et peut l’expliquer.
+? Un contrat annuel supprime-t-il le retour à vide ?
+= Non, mais il aide : avec des dates fixes, le transporteur peut chercher un client régulier pour l’autre sens.
+
+@@ location-camion-chauffeur-ou-transporteur
+t: Louer un camion avec chauffeur ou confier le transport : la différence qui compte
+s: Camion avec chauffeur ou transporteur : que choisir ?
+d: Location de camion avec chauffeur ou contrat de transport au Maroc : qui est responsable de la marchandise, ce que l’on paie et quand choisir chaque formule.
+c: transport
+k: location camion avec chauffeur Maroc, louer camion Casablanca prix, contrat de transport
+img: expedition
+src: arrete,goserv,ziraxcam
+r: affretement-camion-complet-maroc,transport-casablanca-marrakech-palette-camion,prix-transport-marchandises-maroc,quel-camion-combien-palettes
+---
+> En location avec chauffeur, vous payez un véhicule et vous dirigez l’opération. Avec un contrat de transport, vous payez une livraison et le transporteur en répond. Les prix se ressemblent, mais la responsabilité de la marchandise n’est pas la même.
+## Deux contrats, deux rôles
+|Question|Location avec chauffeur|Contrat de transport|
+|Que paie-t-on ?|un véhicule mis à disposition|un envoi livré|
+|Qui choisit l’itinéraire ?|le client|le transporteur|
+|Qui organise le chargement ?|le client|dépend du poids : 3 tonnes|
+|Qui conduit et surveille le véhicule ?|le loueur|le transporteur|
+|Qui répond des opérations de transport ?|le client|le transporteur|
+Le contrat type marocain est net : en location, le loueur maîtrise la conduite. Le client, lui, détermine la marchandise, les points de livraison et les délais, et il assure le chargement et l’arrimage.
+## Combien coûte la location ?
+Un loueur casablancais publie ces prix pour la ville, avec chauffeur et 10 km compris :
+|Véhicule|Prix affiché|
+|Triporteur, jusqu’à 300 kg|100 DH|
+|Pick-up, jusqu’à 1 tonne|200 DH|
+|Camionnette 3,5 t, jusqu’à 12 m³|400 DH|
+Hors de la ville, il compte 6 DH par kilomètre en pick-up et 9 DH en camionnette, retour compris, plus le péage. Un porteur supplémentaire coûte 80 DH.
+## Quand louer
+- une journée avec beaucoup de petits arrêts en ville ;
+- un déménagement de bureau ou de stock ;
+- une opération où votre équipe accompagne le camion ;
+- un besoin dont vous ne connaissez pas encore l’itinéraire.
+## Quand passer par un contrat de transport
+- une livraison d’un point A à un point B ;
+- une marchandise de valeur ;
+- un client qui exige une preuve de livraison ;
+- un flux régulier vers les mêmes villes.
+## Le piège du prix à la journée
+Une journée louée comprend un nombre d’heures et de kilomètres. Si votre client fait attendre le camion trois heures, c’est vous qui payez le dépassement. Dans un contrat de transport, l’attente se négocie d’avance.
+## La ligne à écrire dans le bon de commande
+Indiquez clairement « transport de marchandises » ou « location avec conducteur ». Un devis marqué seulement « camion Casablanca–Fès » laisse la question ouverte, et elle se posera le jour d’un dommage.
+? Combien coûte une camionnette avec chauffeur à Casablanca ?
+= Un loueur affiche 400 DH pour une camionnette de 3,5 t avec 10 km compris. Les étages, les porteurs et la distance s’ajoutent.
+? Qui paie si la marchandise est cassée en location ?
+= Tout dépend de l’opération en cause. La conduite relève du loueur ; le chargement et l’arrimage relèvent du client. Vérifiez votre assurance.
+? Peut-on louer un camion sans contrat écrit ?
+= Le contrat type s’applique alors de plein droit. Un écrit reste préférable pour fixer les heures, les kilomètres et les suppléments.
+
+@@ camion-hayon-quand-demander
+t: Camion à hayon : quand le demander et comment préparer la livraison
+s: Camion à hayon : quand le demander pour une livraison
+d: Le hayon élévateur permet de livrer une palette sans quai ni chariot. Quand le demander, les limites de poids et la fiche de livraison à remplir.
+c: transport
+k: camion hayon Maroc, livraison palette sans quai, hayon élévateur
+img: expedition
+src: arrete,ziraxcam
+r: quel-camion-combien-palettes,devis-livraison-marchandises-informations,livraison-rendez-vous-grande-distribution,attente-dechargement-facturation
+---
+> Demandez un camion à hayon quand votre client n’a ni quai ni chariot et que la palette dépasse ce que deux personnes peuvent porter. Sans hayon, le chauffeur devra décharger carton par carton, ou repartir avec la marchandise.
+## Le test en trois questions
+1. Y a-t-il un quai à la hauteur du camion ?
+2. Y a-t-il un chariot élévateur et quelqu’un pour le conduire ?
+3. Sinon, peut-on décharger à la main en moins de quinze minutes ?
+Trois réponses négatives : il faut un hayon.
+## Hayon et transpalette vont ensemble
+Le hayon descend la palette au sol. Il ne la fait pas entrer dans le magasin. Le chauffeur a donc besoin d’un transpalette, et le sol doit être lisse. Des graviers, une marche ou une pente suffisent à bloquer 500 kg.
+|Situation chez le client|Matériel à prévoir|
+|Quai et chariot|camion standard|
+|Sol plat, porte large, pas de quai|hayon et transpalette|
+|Marche ou escalier|hayon, et déchargement manuel des cartons|
+|Rue étroite|petit camion à hayon|
+|Chantier en terre|chariot tout terrain ou grue|
+## Le poids à ne pas dépasser
+Chaque hayon a une capacité, indiquée sur une plaque. Il faut compter la palette, le transpalette et la personne. Une palette de 800 kg avec un transpalette de 70 kg et un opérateur de 80 kg fait déjà 950 kg. Communiquez le poids de la palette la plus lourde, pas la moyenne.
+## Qui décharge ?
+Pour un envoi de moins de 3 tonnes, le contrat type confie le déchargement au transporteur, au seuil du magasin ou dans l’enceinte de l’entreprise. Rentrer la palette dans la réserve ou monter un étage est un service en plus. Écrivez-le dans la commande.
+## La fiche de livraison à remplir une fois
+- largeur de la rue et de la porte ;
+- quai, marche, pente, type de sol ;
+- heures sans stationnement possible ;
+- nom et téléphone de la personne présente ;
+- photo de l’entrée.
+Cinq minutes suffisent. La fiche sert ensuite à toutes les livraisons de ce client.
+## Combien prévoir en plus ?
+Un transporteur casablancais cite le hayon parmi les éléments qui font varier le prix d’un trajet. Il n’y a pas de supplément standard. Demandez deux prix, avec et sans, et comparez avec le coût d’une livraison refusée : un deuxième passage se paie presque comme le premier.
+? Un hayon peut-il porter une palette d’une tonne ?
+= Certains oui, d’autres non. La capacité figure sur le hayon. Ajoutez le poids du transpalette et de l’opérateur.
+? Le hayon est-il compris dans le prix ?
+= Pas toujours. Demandez-le dès la demande de prix : tous les camions n’en ont pas.
+? Peut-on livrer une palette chez un particulier ?
+= Oui, avec un hayon, au seuil de l’habitation. Prévoyez de l’aide pour rentrer les cartons.
+
+@@ attente-dechargement-facturation
+t: Attente au déchargement : qui paie, combien, et comment la réduire
+s: Attente au déchargement d’un camion : qui paie ?
+d: Un camion bloqué chez votre client coûte environ 320 DH par heure. Ce que dit le contrat type marocain et la clause d’attente à écrire en 4 lignes.
+c: transport
+k: attente déchargement camion, frais immobilisation camion Maroc, clause attente transport
+img: reception
+src: arrete,transm
+r: rendez-vous-quai-reception-fournisseur,livraison-rendez-vous-grande-distribution,affretement-camion-complet-maroc,prix-transport-marchandises-maroc
+---
+> Le contrat type marocain permet au transporteur de facturer à part l’immobilisation de son véhicule. Il ne fixe ni durée gratuite, ni tarif horaire. Si votre contrat ne dit rien, vous discuterez après coup. Un repère de coût raisonnable tourne autour de 320 DH par heure pour un porteur.
+## D’où vient ce repère ?
+Un éditeur de logiciels de transport estime qu’un porteur doit générer au moins 800 000 DH de chiffre d’affaires par an pour être rentable. Sur 2 500 heures d’activité, notre hypothèse, cela donne {{800000/2500}} DH par heure. Une attente de trois heures représente donc {{3*800000/2500}} DH de travail perdu.
+## Ce que dit le contrat type
+Il s’applique quand les parties n’ont rien écrit :
+- les frais d’immobilisation sont facturés séparément ;
+- si une nouvelle instruction du client bloque le véhicule, un complément est dû ;
+- un camion immobilisé chez le destinataire peut être traité comme un empêchement à la livraison.
+Il ne donne aucune durée gratuite. Beaucoup de professionnels parlent de deux heures, mais c’est un usage à écrire, pas une règle à supposer.
+## La clause en quatre lignes
+1. **Franchise :** par exemple deux heures à partir de l’heure du rendez-vous.
+2. **Tarif :** un montant par heure entamée, connu d’avance.
+3. **Preuve :** heure d’arrivée et de départ notées et signées sur le document de transport.
+4. **Limite :** au-delà d’une durée fixée, le chauffeur appelle et attend une instruction.
+## Qui doit payer ?
+Le transporteur facture son client, donc le donneur d’ordre. Si l’attente vient du destinataire, vous pouvez la lui refacturer, à condition de l’avoir prévu dans vos conditions de vente. Avec une grande enseigne, c’est rarement accepté. Mieux vaut réduire l’attente.
+## Réduire l’attente, dans l’ordre
+1. Prenez un rendez-vous et confirmez-le la veille.
+2. Envoyez le bon de livraison avant le camion.
+3. Placez les références dans l’ordre attendu par le client.
+4. Étiquetez chaque palette sur deux faces.
+5. Notez les attentes par client pendant deux mois.
+Ce dernier point change la discussion. Un client qui fait attendre deux heures en moyenne coûte plus cher à livrer, et vous pouvez le montrer.
+## Et si l’attente est chez vous ?
+Le chargement compte aussi. Un camion convoqué à 8 heures et chargé à 11 heures arrivera en retard chez votre client. Préparez les palettes la veille, sur une zone dédiée.
+? Combien de temps un camion doit-il attendre gratuitement ?
+= Le contrat type marocain ne fixe pas de durée. Écrivez votre propre franchise, par exemple deux heures.
+? Peut-on refuser de payer l’attente ?
+= Oui, si le retard vient du transporteur ou si rien ne prouve l’heure d’arrivée. D’où l’importance d’une heure signée.
+? L’attente compte-t-elle dès l’arrivée ?
+= Le plus juste est de compter à partir de l’heure du rendez-vous. Un camion en avance attend à ses frais.
+
+@@ livraison-rendez-vous-grande-distribution
+t: Livraison sur rendez-vous en grande distribution : éviter le refus au quai
+s: Livrer la grande distribution : éviter le refus au quai
+d: Livrer une plateforme de grande distribution au Maroc : rendez-vous, palettes, étiquettes et documents. La liste de contrôle pour éviter le refus.
+c: transport
+k: livraison grande distribution Maroc, rendez-vous plateforme GMS, refus livraison palette
+img: expedition
+src: arrete
+r: preparation-commandes-gms,attente-dechargement-facturation,etiquette-palette-sscc-reception,camion-hayon-quand-demander
+---
+> Une plateforme de grande distribution refuse une livraison pour quatre raisons principales : rendez-vous manqué, palette non conforme, quantité différente de la commande ou date trop courte. Les quatre se contrôlent avant le départ du camion.
+## Le coût d’un refus
+Un camion refusé à Tanger revient à Casablanca avec sa marchandise. Vous payez l’aller, le retour, parfois une nouvelle préparation, puis un deuxième aller. Pour 18 palettes livrées par un porteur à 4 000 DH l’aller, trois trajets coûtent {{3*4000}} DH au lieu de {{4000}} DH. La pénalité éventuelle de l’enseigne s’ajoute.
+## J−5 : le rendez-vous
+- numéro de commande et nombre de palettes prêts avant l’appel ;
+- créneau confirmé par écrit ;
+- type de camion accepté par le site ;
+- règle en cas de retard : combien de minutes de tolérance ?
+Le contrat type définit le rendez-vous comme un jour et une heure « précis et fermes », fixés d’un commun accord. Transmettez-le tel quel au transporteur.
+## J−1 : la palette
+|Point à contrôler|Question|
+|Format|palette 80 × 120 ou 100 × 120 demandée par l’enseigne ?|
+|Hauteur|sous la limite du cahier des charges ?|
+|Contenu|une seule référence, ou mélange autorisé ?|
+|Film|stable, transparent, sans débord ?|
+|Étiquette|code lisible, sur les faces demandées ?|
+|Dates|durée restante suffisante à la réception ?|
+Chaque enseigne a son propre cahier des charges. Celui de l’an dernier n’est peut-être plus valable.
+## Jour J : les documents
+1. bon de livraison avec le numéro de commande de l’enseigne ;
+2. quantités identiques à la palette et au bon ;
+3. document de transport avec le nombre de palettes ;
+4. nom et téléphone d’une personne qui peut décider.
+Cette dernière ligne évite des refus. Si le quai signale un écart de deux cartons, quelqu’un doit pouvoir accepter une réserve en cinq minutes.
+## Livraison partielle : prévenir avant
+Il manque une référence ? Appelez la plateforme avant le départ. Une rupture annoncée se corrige sur la commande. Une rupture découverte au quai peut bloquer tout le camion.
+## Après la livraison
+Récupérez le bon signé et notez les réserves le jour même. Comparez les refus par cause, chaque mois. La plupart des fournisseurs découvrent que deux causes expliquent presque tout.
+? Que faire si le camion est en retard au rendez-vous ?
+= Appelez la plateforme avant l’heure, pas après. Un créneau déplacé vaut mieux qu’un créneau manqué.
+? Qui décharge sur une plateforme ?
+= Pour 3 tonnes et plus, le contrat type confie le déchargement au destinataire. Certaines plateformes demandent toutefois l’aide du chauffeur : vérifiez.
+? Les palettes sont-elles échangées ?
+= Le transporteur n’y est pas tenu selon le contrat type. L’échange se règle entre vous et l’enseigne.
+
+@@ tarif-transport-contrat-annuel-ou-voyage
+t: Tarif de transport : contrat annuel ou prix au voyage ?
+s: Tarif de transport : contrat annuel ou au voyage ?
+d: Contrat annuel ou prix au voyage : à partir de quelle fréquence s’engager, quelles clauses prévoir et comment garder une solution de secours.
+c: transport
+k: contrat transport annuel Maroc, négocier tarif transporteur, prix transport régulier
+img: expedition
+src: transm,gasoil,arrete
+r: prix-gasoil-clause-transport-maroc,appel-offres-transport-grille-comparaison,retour-a-vide-prix-transport,attente-dechargement-facturation
+---
+> Un contrat annuel devient utile dès que vous expédiez vers les mêmes villes au moins une fois par semaine. En dessous, le prix au voyage garde plus de souplesse. La formule la plus sûre combine les deux : un contrat pour le volume stable, le marché pour les pics.
+## Comparer les deux formules
+|Critère|Prix au voyage|Contrat annuel|
+|Prix|suit le marché, bon ou mauvais|stable, avec révision|
+|Camion disponible en période tendue|non garanti|prioritaire|
+|Temps passé à négocier|à chaque envoi|une fois par an|
+|Engagement|aucun|volume ou exclusivité|
+|Adapté à|envois rares, villes variées|flux réguliers|
+## Ce qu’un transporteur vend vraiment
+Son bénéfice dépend du remplissage. Un éditeur de logiciels de transport estime qu’une entreprise de dix camions gagne environ 940 000 DH de chiffre d’affaires par an en passant de 75 à 85 % d’activité. Une date fixe chaque semaine l’aide à atteindre ce niveau. C’est votre meilleur argument, bien avant le nombre de devis reçus.
+## Le volume à annoncer
+Donnez une fourchette honnête : par exemple 6 à 10 voyages par mois vers Tanger. Un volume gonflé donne un bon prix au départ, puis un transporteur qui ne vous donne plus la priorité.
+## Les clauses utiles
+1. **Grille** par ville et par type de véhicule.
+2. **Carburant :** une formule de révision, à la hausse comme à la baisse. Fin 2026, le gasoil a perdu 1,72 DH par litre en un mois. Voir [la clause gasoil](@prix-gasoil-clause-transport-maroc).
+3. **Attente :** franchise et tarif horaire.
+4. **Délai de commande :** par exemple la veille avant 14 heures.
+5. **Remplacement :** délai pour fournir un autre camion en cas de panne.
+6. **Sous-traitance :** autorisée ou non, avec quelle information.
+7. **Sortie :** un préavis d’un à trois mois.
+Une convention écrite passe avant le contrat type. Sans écrit, c’est ce dernier qui s’applique.
+## Garder une solution de secours
+Confier 100 % du volume à une seule entreprise est confortable jusqu’à la première panne. Une répartition de 70 et 30 % entre deux transporteurs garde une comparaison et une réserve.
+## Le bilan au bout de trois mois
+Mesurez quatre chiffres : livraisons à l’heure, camions non présentés, casse et coût moyen par palette. Si le prix baisse mais que les retards montent, le contrat vous coûte plus qu’il ne rapporte.
+? À partir de quel volume signer un contrat ?
+= Une livraison par semaine vers la même zone suffit pour ouvrir la discussion. Le transporteur regarde surtout la régularité.
+? Quelle durée choisir ?
+= Un an avec une période d’essai de trois mois est un bon départ. Évitez une reconduction automatique sans rappel.
+? Peut-on changer de prix en cours d’année ?
+= Oui, si le contrat le prévoit. La clause carburant sert à cela. Sans clause, il faut l’accord des deux parties.
+
+@@ appel-offres-transport-grille-comparaison
+t: Appel d’offres transport : la grille pour comparer trois offres à égalité
+s: Appel d’offres transport : la grille de comparaison
+d: Comparer trois transporteurs au Maroc : le fichier à envoyer, une grille notée sur 100 et l’exemple où l’offre la moins chère finit dernière.
+c: transport
+k: appel d'offres transport Maroc, comparer transporteurs, grille choix transporteur
+img: expedition
+src: arrete,contrat
+r: tarif-transport-contrat-annuel-ou-voyage,prix-transport-marchandises-maroc,rfi-rfq-rfp-consultation-logistique,comparer-offre-entreposage-transport
+---
+> Pour comparer des transporteurs, envoyez à tous le même fichier de trajets et notez cinq critères : prix, ponctualité, moyens, garanties et suivi. Donnez au prix 40 points sur 100 au plus. L’offre la moins chère est rarement la moins coûteuse sur l’année.
+## Le fichier à envoyer
+Une ligne par trajet, avec les volumes réels des douze derniers mois :
+|Colonne|Exemple|
+|Départ et arrivée|Casablanca Aïn Sebaâ – Fès Sidi Brahim|
+|Fréquence|chaque mardi|
+|Palettes et poids|8 palettes, 4 200 kg|
+|Véhicule demandé|porteur avec hayon|
+|Horaire de livraison|8 h à 11 h|
+|Attente moyenne|1 h 15|
+La dernière colonne surprend les transporteurs, dans le bon sens. Elle montre que vous connaissez vos clients, et elle évite une marge de prudence dans le prix.
+## La grille sur 100
+|Critère|Points|Ce que l’on vérifie|
+|Prix total annuel|40|suppléments compris|
+|Ponctualité|20|références appelées, engagement écrit|
+|Moyens|15|camions propres, sous-traitance, remplacement|
+|Garanties|15|autorisation, assurance, plafond par sinistre|
+|Suivi|10|preuve de livraison, interlocuteur, rapport|
+## Exemple : trois offres
+|Critère|Offre A|Offre B|Offre C|
+|Prix annuel|480 000 DH|520 000 DH|575 000 DH|
+|Prix, sur 40|40|37|33|
+|Ponctualité, sur 20|10|18|18|
+|Moyens, sur 15|7|13|14|
+|Garanties, sur 15|8|13|14|
+|Suivi, sur 10|5|8|9|
+|**Total sur 100**|**70**|**89**|**88**|
+La note de prix se calcule ainsi : prix le plus bas ÷ prix de l’offre × 40. L’offre A est la moins chère, mais elle finit dernière. B l’emporte de peu sur C : un rendez-vous avec les deux est justifié.
+## Les pièces à demander
+1. inscription au registre et autorisation de transport ;
+2. attestation d’assurance en cours, avec les montants ;
+3. liste des véhicules et leur propriétaire ;
+4. trois clients à appeler ;
+5. modèle de document de transport.
+Selon un guide professionnel, une clause qui dégage totalement le transporteur de sa responsabilité est sans effet au Maroc. Si vous en lisez une dans l’offre, demandez sa correction.
+## Les pièges du prix
+- un tarif « à partir de » sans grille complète ;
+- le péage, le hayon ou l’attente oubliés ;
+- un prix valable un mois ;
+- un minimum par sortie découvert à la première facture.
+Reprenez ces lignes et chiffrez-les vous-même sur une semaine réelle.
+## Tester avant de signer
+Confiez au premier une ville pendant quatre semaines. Gardez l’ancien transporteur sur les autres. Vous comparez alors des résultats, pas des promesses.
+? Combien de transporteurs consulter ?
+= Trois à cinq suffisent. Au-delà, vous passez plus de temps à relancer qu’à analyser.
+? Faut-il donner le prix actuel ?
+= Non. Donnez les volumes, les horaires et les contraintes. Le prix actuel oriente les réponses.
+? Combien de temps dure un appel d’offres transport ?
+= Comptez trois à cinq semaines : une pour le fichier, deux pour les réponses, une ou deux pour les visites et le choix.
