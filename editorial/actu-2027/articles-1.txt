@@ -1,0 +1,396 @@
+@@ acompte-importateurs-3-pourcent-2027
+t: Acompte de 3 % sur les importations : ce qui change le 1er juillet 2027
+s: Acompte 3 % importateurs au Maroc : la règle de juillet 2027
+d: Dès le 1er juillet 2027, les importateurs-revendeurs verseront un acompte fiscal de 3 % au dédouanement. Durée, calcul, effet sur la trésorerie et le stock.
+c: actu
+k: acompte 3 % importation Maroc, loi de finances 2027 importateurs, avance fiscale douane
+img: reception
+src: lf27,hesplf,tqplf
+r: droits-douane-2027-maroc-importateurs,depotage-conteneur-premier-importateur-maroc,rotation-stock-references-lentes,delais-paiement-loi-69-21-stock
+---
+> À partir du 1er juillet 2027, une entreprise qui importe des marchandises pour les revendre en l’état versera un acompte fiscal de 3 % au dédouanement, pendant les 24 mois qui suivent sa première importation. Ce n’est pas une taxe de plus : c’est une avance d’impôt. Elle immobilise pourtant de la trésorerie dès l’arrivée du conteneur.
+## Attention aux anciens chiffres
+Beaucoup d’articles parlent encore de 5 % pendant cinq ans. C’était la version du projet présentée en octobre 2026. Le Parlement a réduit le taux et la durée avant le vote.
+|Version|Taux|Durée|
+|Projet d’octobre 2026|5 %|5 ans après la première importation|
+|Loi publiée en décembre 2026|3 %|24 mois après la première importation|
+## Qui est concerné
+La mesure vise les opérateurs qui importent pour revendre sans transformer. Le projet écartait les biens d’investissement et les marchandises sous régime économique en douane. Il prévoyait aussi un rôle pour l’attestation de régularité fiscale. Faites confirmer ces deux points dans le texte publié au Bulletin officiel avant de bâtir votre plan.
+## Combien prévoir
+Le projet calculait l’avance sur la valeur en douane. Sur cette base :
+|Valeur en douane du lot|Acompte de 3 %|
+|200 000 DH|{{200000*0.03}} DH|
+|500 000 DH|{{500000*0.03}} DH|
+|1 000 000 DH|{{1000000*0.03}} DH|
+Une société qui importe six lots de 500 000 DH par an avance donc {{6*500000*0.03}} DH, en plus des droits et de la TVA. Selon le projet, ce montant s’impute sur l’impôt dû et le surplus est restitué.
+## Ce que cela change pour le stock
+L’argent sort au dédouanement et revient à la vente, puis au moment de l’impôt. Plus le stock dort, plus l’avance pèse. Trois leviers :
+- **Des lots plus petits et plus fréquents**, si le surcoût de fret reste inférieur au gain de trésorerie.
+- **Une rotation suivie par référence**, pour ne pas réimporter ce qui ne sort pas. Voir [repérer les références lentes](@rotation-stock-references-lentes).
+- **Un prix de revient complet**, qui inclut le coût financier de l’avance.
+## À préparer avant juillet
+1. Retrouvez la date de votre première importation : c’est elle qui fait courir les 24 mois.
+2. Demandez à votre comptable comment suivre et imputer chaque versement.
+3. Vérifiez que votre attestation fiscale est à jour.
+4. Simulez vos arrivages du second semestre avec 3 % de sortie de cash en plus.
+? L’acompte de 3 % s’ajoute-t-il au prix de revient ?
+= Pas comme une taxe définitive : c’est une avance sur l’impôt. Son coût réel est celui de l’argent immobilisé jusqu’à l’imputation ou la restitution.
+? Une société créée en 2027 est-elle concernée ?
+= Oui en principe, si elle importe pour revendre en l’état à partir du 1er juillet 2027, sauf exonération prévue par la loi.
+? Un prestataire logistique peut-il payer l’acompte à ma place ?
+= L’obligation pèse sur l’importateur. Un entrepôt 3PL gère la réception et le stock, pas votre situation fiscale.
+
+@@ droits-douane-2027-maroc-importateurs
+t: Droits de douane 2027 au Maroc : ce qui change pour les importateurs
+s: Droits de douane 2027 au Maroc : ce qui change
+d: Smartphones à 10 %, polyester à 17,5 %, aliments composés à 30 % : les droits de douane révisés en janvier 2027 au Maroc et la méthode pour recalculer vos coûts.
+c: actu
+k: droits de douane 2027 Maroc, loi de finances 2027 douane, droit importation smartphones
+img: reception
+src: lf27,hesplf
+r: acompte-importateurs-3-pourcent-2027,importer-maroc-portnet-titre-avant-stockage,certificat-conformite-import-maroc,packing-list-reception-entrepot-import
+---
+> La loi de finances 2027 révise dès janvier les droits d’importation de plusieurs familles : smartphones, polyester, aliments composés pour animaux, certains plastiques et textiles, pièces automobiles. Le changement le plus visible est le smartphone, qui passe de 2,5 % à 10 %.
+## Les taux annoncés
+|Produit|Avant|Après|
+|Smartphones|2,5 %|10 %|
+|Polyester|10 %|17,5 %|
+|Aliments composés pour animaux|variable selon le produit|30 %|
+Ces taux viennent des amendements adoptés en deuxième lecture par la commission des finances en décembre 2026. Pour les plastiques, les textiles et les pièces automobiles, la presse ne détaille pas chaque position. Seul le code douanier à dix chiffres de votre produit donne la réponse.
+## Effet sur un lot de smartphones
+Prenons un lot de 300 000 DH en valeur en douane. Le calcul porte sur le seul droit d’importation, hors TVA et autres taxes.
+|Taux|Droit à payer|
+|2,5 %|{{300000*0.025}} DH|
+|10 %|{{300000*0.1}} DH|
+L’écart est de {{300000*0.075}} DH. Sur 200 appareils, cela fait {{300000*0.075/200}} DH par pièce, avant effet sur la TVA.
+## La méthode pour recalculer vos prix
+1. Listez vos références importées avec leur code douanier exact.
+2. Vérifiez chaque taux auprès de la douane ou de votre transitaire, à la date d’arrivée prévue.
+3. Regardez si un accord commercial réduit le droit, avec la preuve d’origine demandée.
+4. Refaites le prix de revient rendu entrepôt : achat, fret, droits, TVA, transit, dépotage, stockage.
+5. Séparez en stock les lots entrés avant et après le changement, pour garder deux coûts distincts.
+## Pourquoi l’entrepôt doit suivre
+Deux lots de la même référence peuvent porter deux coûts différents. Si le stock n’est pas suivi par lot, votre marge devient fausse. Demandez une réception par numéro de dossier d’importation et une sortie au plus ancien. L’article [FIFO, FEFO et LIFO](@fifo-fefo-lifo-rotation-stock) explique le choix de la règle.
+? Quand les nouveaux droits s’appliquent-ils ?
+= Dès janvier 2027 pour les droits d’importation révisés, selon Le Matin. D’autres mesures de la loi, dont l’acompte des importateurs, démarrent en juillet.
+? Quel droit de douane sur un smartphone importé en 2027 ?
+= 10 % de droit d’importation, contre 2,5 % en 2026, d’après les amendements adoptés. La TVA et les autres taxes s’ajoutent.
+? Où vérifier le taux de mon produit ?
+= Auprès de l’Administration des douanes ou de votre transitaire, avec le code douanier complet du produit.
+
+@@ facturation-electronique-maroc-logistique
+t: Facturation électronique au Maroc : préparer sa logistique avant le décret
+s: Facturation électronique au Maroc : préparer sa logistique
+d: Plateforme DGI prête, décret attendu : comment fonctionne la facture électronique au Maroc et quelles données d’entrepôt fiabiliser pour éviter les rejets.
+c: actu
+k: facturation électronique Maroc, facture électronique DGI, ICE facture XML
+img: operations
+src: efact,efactcal
+r: interface-wms-erp-echanges-donnees,fiche-produit-entrepot-donnees-wms,delais-paiement-loi-69-21-stock,recette-interface-wms-erp-scenarios-test
+---
+> Début décembre 2026, la plateforme nationale de facturation électronique est annoncée prête, mais aucune date d’obligation n’est fixée : il faut attendre le décret. Le démarrage se fera par les grandes entreprises. Une PME a intérêt à nettoyer ses données maintenant, car une facture incohérente sera rejetée.
+## Comment la facture circulera
+Le Maroc a choisi la validation préalable. La facture passe par l’administration avant d’arriver chez le client.
+1. Votre logiciel produit une facture au format XML structuré.
+2. Vous la signez électroniquement.
+3. La plateforme de la DGI contrôle les identifiants, les montants et les taxes.
+4. Si tout est cohérent, la facture est transmise au client.
+Un PDF envoyé par e-mail ne suffira donc pas.
+## Les trois causes de rejet annoncées
+|Contrôle|Erreur typique|Où elle naît|
+|Identité|ICE invalide ou manquant|fiche client|
+|Montants|TVA ou total incohérent|prix, remises, quantités|
+|Technique|XML ou signature non conforme|logiciel de facturation|
+## Le lien avec l’entrepôt
+Une facture part souvent d’une livraison. Si l’entrepôt expédie 48 pièces et que la commande en indique 50, la facture sera corrigée plus tard, ou contestée. Avec un circuit validé en amont, corriger après coup devient plus lourd. Fiabilisez :
+- la quantité réellement expédiée, confirmée par scan ;
+- le numéro de bon de livraison, repris sur la facture ;
+- les unités : pièce, carton, palette ;
+- les retours et reliquats, qui déclenchent un avoir ;
+- la date de sortie du stock.
+## Votre plan de préparation
+- **Ce mois-ci** : exportez vos clients et fournisseurs, puis repérez les ICE manquants.
+- **Ensuite** : demandez à l’éditeur de votre logiciel s’il gère le format XML et la signature.
+- **Puis** : testez le trajet commande, préparation, livraison, facture sur dix commandes réelles.
+- **Enfin** : écrivez qui corrige une facture rejetée, et sous quel délai.
+Même si votre entreprise n’est pas dans la première vague, un grand client peut vous demander de suivre son rythme.
+? La facture électronique est-elle obligatoire au Maroc aujourd’hui ?
+= Pas encore, au 29 décembre 2026. La plateforme est annoncée prête, mais le décret d’application n’a pas fixé de date.
+? Qui sera concerné en premier ?
+= Les grandes entreprises, selon des seuils à préciser. Les PME suivront progressivement.
+? Mon prestataire logistique doit-il émettre mes factures ?
+= Non. Il doit vous transmettre des quantités et des dates fiables, que votre logiciel de facturation reprend.
+
+@@ nador-west-med-importateurs-maroc
+t: Nador West Med est ouvert : quel intérêt pour les importateurs marocains ?
+s: Nador West Med : quel intérêt pour les importateurs ?
+d: Nador West Med a démarré le 31 octobre 2026. Capacités, calendrier des terminaux et cas où ce port peut servir un importateur basé à Casablanca.
+c: actu
+k: Nador West Med, port Nador conteneurs, nouveau port Maroc 2026
+img: expedition
+src: nador
+r: congestion-port-casablanca-importateurs,train-conteneurs-tanger-med-casablanca,zones-logistiques-casablanca-2026,evaluer-proximite-entrepot-flux
+---
+> Le premier terminal à conteneurs de Nador West Med fonctionne depuis le 31 octobre 2026. Pour un importateur qui vend dans l’Oriental, c’est une porte d’entrée à étudier. Pour un importateur qui distribue depuis Casablanca, l’intérêt dépendra surtout du coût du trajet terrestre.
+## Ce qui est ouvert, ce qui arrive
+|Équipement|Capacité annoncée|Calendrier|
+|Terminal conteneurs Est|3,5 millions de conteneurs à l’horizon 2030|en service depuis le 31 octobre 2026|
+|Terminal conteneurs Ouest|1,8 million d’EVP|avril 2027|
+|Terminal vraquier|7 millions de tonnes|livraison en juin 2027|
+|Marchandises diverses|3 millions de tonnes|décembre 2028|
+Le terminal Est est exploité par Marsa Maroc et TIL, filiale du groupe MSC. Le terminal Ouest est confié à Marsa Maroc et CMA CGM. Une zone industrielle et logistique de 700 hectares accompagne le port.
+## Transbordement ou import : la nuance
+Un grand port peut traiter des millions de conteneurs qui repartent vers d’autres pays sans entrer au Maroc. Sa capacité ne dit donc rien de votre délai d’import. Posez trois questions à votre transitaire :
+1. Quelle compagnie propose Nador comme port de destination finale, et à quelle fréquence ?
+2. Le dédouanement de votre type de produit y est-il possible dès maintenant ?
+3. Quel est le prix rendu à votre entrepôt, transport terrestre compris ?
+## Les liaisons terrestres font la différence
+Deux projets doivent relier le port au reste du pays : une voie ferrée de 49 km depuis Selouane et une autoroute de 105 km depuis Guercif. Tant que ces liaisons ne sont pas pleinement utilisables, comparez les offres sur le coût porte à porte, pas sur le seul fret maritime.
+## Selon l’endroit où vous vendez
+- **Clients à Oujda, Nador, Berkane, Taza** : demandez une cotation, le trajet final est plus court.
+- **Clients à Fès et Meknès** : comparez Nador, Tanger Med et Casablanca.
+- **Clients à Casablanca, Rabat, Marrakech** : un stock central à Casablanca garde l’avantage de la proximité.
+- **Clients partout** : un port de secours est utile quand l’autre est saturé, à condition de l’avoir testé avant.
+? Nador West Med est-il déjà en service ?
+= Oui. Les opérations du premier terminal à conteneurs ont été lancées le 31 octobre 2026.
+? Nador West Med va-t-il remplacer le port de Casablanca ?
+= Non. Il est présenté comme complémentaire de Tanger Med. Casablanca reste au contact du premier bassin de consommation.
+? Faut-il changer d’entrepôt ?
+= Pas pour cette seule raison. L’emplacement du stock dépend d’abord de vos clients et de la fréquence de livraison.
+
+@@ congestion-port-casablanca-importateurs
+t: Congestion du port de Casablanca : 7 réflexes pour protéger ses importations
+s: Congestion du port de Casablanca : 7 réflexes d’importateur
+d: Porte 4 ouverte la nuit, cadences imposées, trafic en hausse : où en est le port de Casablanca et comment un importateur limite retards et frais.
+c: actu
+k: congestion port de Casablanca, retard conteneur Casablanca, porte 4 port Casablanca
+img: reception
+src: porte4,trafic,cadences,casa24
+r: surestaries-detention-conteneur-maroc,train-conteneurs-tanger-med-casablanca,prix-depotage-conteneur-casablanca,calculer-stock-securite-entreposage
+---
+> Le port de Casablanca a connu une année 2026 tendue : files de navires au printemps, files de camions en septembre. Des mesures sont en place, mais un importateur prudent prévoit une marge de temps, des documents prêts avant l’arrivée et un entrepôt capable de recevoir en dehors des heures de bureau.
+## Ce qui s’est passé en 2026
+- **Premier semestre** : 17 millions de tonnes traitées, soit 7 % de plus qu’en 2025. Les conteneurs atteignent 762 557 EVP, en hausse de 5 %.
+- **Printemps** : plus de 80 navires en attente au large, selon les transporteurs.
+- **18 septembre** : la porte n° 4 ouvre chaque nuit de 21 h à 7 h. Les professionnels parlaient alors de près de 12 heures d’attente pour sortir un conteneur.
+- **Octobre** : des cadences minimales de déchargement s’imposent aux navires de céréales et d’aliments pour bétail. L’organisation des porte-conteneurs est revue.
+- **D’ici 2030** : Marsa Maroc prévoit 3 milliards de dirhams pour porter la capacité à plus de 2 millions d’EVP.
+La situation change vite. Demandez l’état du terminal à votre transitaire la semaine de l’arrivée.
+## Les 7 réflexes
+1. **Documents avant le navire.** Facture, liste de colisage, connaissement et certificats doivent être vérifiés pendant la traversée.
+2. **Franchise négociée.** Faites écrire le nombre de jours gratuits au terminal et pour la restitution du vide.
+3. **Camion réservé tôt.** Prévoyez un créneau de nuit si la porte 4 vous arrange.
+4. **Entrepôt prévenu.** Un avis d’arrivée avec le nombre de colis évite d’attendre à quai.
+5. **Dépotage rapide.** Une équipe prête réduit la durée d’immobilisation du conteneur.
+6. **Stock de sécurité.** Ajoutez vos retards réels des six derniers mois au délai habituel. Voir [calculer un stock de sécurité](@calculer-stock-securite-entreposage).
+7. **Plan B.** Demandez une cotation via Tanger Med avant d’en avoir besoin.
+## Combien coûte un retard
+Une rupture coûte la marge des ventes perdues. Exemple : 40 ventes par jour, 25 DH de marge, 8 jours de retard : {{40*25*8}} DH. Garder 10 palettes de sécurité pendant un mois coûte {{10*S*30}} DH au tarif d’exemple Tecxodus. Le calcul mérite d’être refait avec vos chiffres.
+? Le port de Casablanca travaille-t-il la nuit ?
+= La porte n° 4 est ouverte de 21 h à 7 h depuis le 18 septembre 2026, à titre temporaire. Vérifiez que les services dont vous avez besoin fonctionnent aussi à ces heures.
+? Combien de jours de marge prévoir ?
+= Il n’y a pas de chiffre valable pour tous. Prenez l’écart entre les dates prévues et réelles de vos dernières importations.
+? Un entrepôt à Aïn Sebaâ aide-t-il ?
+= La proximité du port raccourcit le trajet du conteneur et le retour du vide. Elle ne supprime ni l’attente au terminal ni le délai de douane.
+
+@@ train-conteneurs-tanger-med-casablanca
+t: Conteneurs par train entre Tanger Med et Casablanca : l’alternative à étudier
+s: Conteneur par train Tanger Med - Casablanca : est-ce utile ?
+d: Maersk relie Tanger Med à Casablanca par des trains réguliers. Quand choisir ce trajet, quoi demander à l’armateur et comment comparer le coût total.
+c: actu
+k: train conteneurs Tanger Med Casablanca, Maersk Maroc ferroviaire, transport ferroviaire conteneur Maroc
+img: expedition
+src: maersk
+r: congestion-port-casablanca-importateurs,nador-west-med-importateurs-maroc,surestaries-detention-conteneur-maroc,comparer-offre-entreposage-transport
+---
+> Un conteneur destiné à Casablanca peut arriver à Tanger Med puis rejoindre la ville par le rail. Maersk en a fait une offre structurée en 2026, face à la saturation du port de Casablanca. Le trajet est plus long sur la carte. Il devient intéressant quand sa régularité vaut plus que l’économie d’un arrivage direct.
+## Ce que l’offre comprend
+Selon la presse économique, l’armateur désigne Tanger Med comme sa porte d’entrée principale et la relie à Casablanca par des départs ferroviaires réguliers. L’offre peut inclure le dédouanement, l’entreposage et le transport routier final. Casablanca garde environ 35 % du trafic portuaire national.
+## Comparer deux trajets
+|Critère|Arrivée directe à Casablanca|Tanger Med puis train|
+|Nombre d’étapes|moins de manutentions|un transfert de plus|
+|Exposition à l’attente au large|plus forte en période de congestion|plus faible|
+|Point de dédouanement|Casablanca|à préciser dans l’offre|
+|Dernier trajet|court vers Aïn Sebaâ|depuis le terminal ferroviaire|
+|Prix|fret seul plus lisible|à demander porte à porte|
+## Les questions à poser avant de signer
+1. Quel est le délai total, du départ d’usine à la porte de l’entrepôt ?
+2. Combien de trains par semaine, et que se passe-t-il si le mien est complet ?
+3. Où se fait le dédouanement ?
+4. Quand commencent les jours de franchise, et où rendre le conteneur vide ?
+5. Qui paie si le train est retardé ?
+6. Mon produit est-il accepté : dangereux, sous température, hors gabarit ?
+## Un calcul simple
+Notez le surcoût du trajet par le rail. Divisez-le par votre marge perdue chaque jour de rupture. Vous obtenez le nombre de jours de retard évités qui rend l’option rentable. Exemple : un surcoût de 4 000 DH et une perte de 1 000 DH par jour donnent {{4000/1000}} jours. En dessous, restez sur l’arrivée directe.
+## Pour quels importateurs
+- **Oui** : produits de saison, pièces nécessaires à une production, lancements datés.
+- **À voir** : stock régulier avec une bonne réserve.
+- **Plutôt non** : marchandise peu chère, sans urgence, livrée près du port de Casablanca.
+? Le train est-il plus rapide que l’arrivée directe ?
+= Pas toujours. Son avantage est la prévisibilité quand le port de Casablanca est saturé.
+? Faut-il passer par Maersk ?
+= Non. Demandez à votre transitaire quelles compagnies et quels opérateurs proposent un trajet ferroviaire équivalent.
+? Mon entrepôt doit-il être équipé d’une voie ferrée ?
+= Non. Un camion fait le dernier trajet entre le terminal ferroviaire et le quai de l’entrepôt.
+
+@@ fret-maritime-chine-casablanca-2027
+t: Fret maritime Chine-Casablanca : les prix fin 2026 et la tendance pour 2027
+s: Fret maritime Chine-Casablanca : prix et tendance 2027
+d: Prix d’un conteneur d’Asie vers Casablanca, suppléments, retour de Suez et prévisions 2027 : les repères pour négocier son fret sans se tromper de moment.
+c: actu
+k: prix conteneur Chine Casablanca, fret maritime Maroc 2027, tarif conteneur 40 pieds
+img: reception
+src: fretma,ajot,drewry
+r: nouvel-an-chinois-2027-importateurs-maroc,importer-chine-ecommerce-maroc-stockage,surestaries-detention-conteneur-maroc,prix-depotage-conteneur-casablanca
+---
+> En octobre 2026, MSC affichait 5 500 dollars pour un conteneur de 40 pieds d’Extrême-Orient vers Casablanca, hors suppléments. Pour 2027, les analystes attendent une baisse progressive, portée par le retour des navires à Suez et l’arrivée de nouveaux bateaux. Rien n’est garanti en début d’année.
+## Les prix affichés à l’automne 2026
+|Trajet depuis l’Asie|20 pieds|40 pieds|
+|Vers Casablanca (MSC, 19 au 31 octobre)|4 550 $|5 500 $|
+|Vers la Méditerranée occidentale (MSC)|3 750 $|4 500 $|
+|Vers l’Europe du Nord (MSC)|3 150 $|4 500 $|
+|Vers l’Afrique du Nord (CMA CGM, 1er au 14 novembre)|5 300 $|7 100 $|
+Ce sont des tarifs publics. Le prix négocié peut être différent. Un importateur marocain payait donc 800 à 1 000 dollars de plus par conteneur qu’un importateur de la Méditerranée occidentale.
+## Les suppléments qui changent la facture
+MSC listait en octobre 507 dollars de suppléments pour un 20 pieds : carburant, carbone, piraterie, canal de Suez, émissions. La manutention portuaire vient en plus. Demandez toujours un prix **tout compris**, daté, avec la liste des suppléments.
+Autre détail : Maersk facture au Maroc 528 DH par correction de connaissement faite plus de cinq jours après le chargement. Relisez le document dès réception.
+## Pourquoi les prix pourraient baisser en 2027
+- **Suez se rouvre.** Drewry a compté 68 porte-conteneurs dans le canal pendant la semaine finie le 6 décembre, un record sur un an.
+- **Plus de navires.** Xeneta prévoit une flotte en hausse de 6,8 % en 2027, pour une demande en hausse de 2,5 à 4 %.
+- **Des tarifs moyens plus bas.** Le même cabinet projette des prix au comptant autour de 30 % sous leur niveau du troisième trimestre 2026.
+Un regain de tension en mer Rouge peut retarder ce scénario.
+## Comment acheter son fret
+1. Évitez de bloquer toute l’année au prix de décembre.
+2. Demandez une clause de révision à la baisse.
+3. Répartissez : une part en contrat, une part au comptant.
+4. Comparez le prix par mètre cube utile. Un 40 pieds à 5 500 dollars, chargé à 60 m³, coûte {{5500/60}} dollars par m³.
+5. Prévoyez du retard : en octobre, 7 % seulement des navires Asie-Europe arrivaient à l’heure.
+? Combien coûte un conteneur de Chine à Casablanca ?
+= Le tarif public de MSC était de 4 550 dollars en 20 pieds et 5 500 dollars en 40 pieds fin octobre 2026, hors suppléments. Demandez une cotation du jour.
+? Faut-il attendre 2027 pour importer ?
+= Si votre stock le permet, une partie des volumes peut attendre le printemps. Ne risquez pas une rupture pour une baisse qui reste une prévision.
+? Pourquoi Casablanca coûte-t-elle plus cher ?
+= Les armateurs fixent un prix par destination. Les grilles publiées à l’automne 2026 montrent un écart de 800 à 1 000 dollars avec la Méditerranée occidentale.
+
+@@ nouvel-an-chinois-2027-importateurs-maroc
+t: Nouvel An chinois 2027 : le calendrier de l’importateur marocain
+s: Nouvel An chinois 2027 : calendrier de l’importateur
+d: Le Nouvel An chinois tombe le 6 février 2027 et précède de peu le ramadan. Dates d’usine, derniers départs et calcul du stock à prévoir au Maroc.
+c: actu
+k: Nouvel An chinois 2027, fermeture usines Chine 2027, importer de Chine Maroc
+img: stockage
+src: cny,ajot
+r: preparer-stock-ramadan-logistique-maroc,fret-maritime-chine-casablanca-2027,importer-chine-ecommerce-maroc-stockage,stock-debord-ponctuel-externaliser
+---
+> Le Nouvel An chinois tombe le samedi 6 février 2027, onze jours plus tôt qu’en 2026. Les usines ralentissent dès la mi-janvier et peuvent ne retrouver leur rythme qu’en mars. Une commande non prête début janvier risque fort de partir après la reprise.
+## Les dates à retenir
+|Période|Ce qui se passe|
+|Mi-janvier|beaucoup d’usines réduisent la production|
+|16 au 23 janvier|derniers départs conseillés, selon une estimation de transitaire|
+|5 au 13 février|congé officiel en Chine|
+|14 février|reprise officielle du travail|
+|Mars|retour à un rythme normal dans certaines usines|
+Les ports chinois restent ouverts. Ce sont les camions, les chauffeurs et les équipes qui manquent.
+## Le piège de 2027 au Maroc
+Le ramadan commence lui aussi en février. Les ventes de certains produits montent au moment où l’approvisionnement s’arrête. Si vous vendez de l’alimentaire, de la vaisselle ou du petit électroménager, relisez notre guide [préparer son stock pour le ramadan](@preparer-stock-ramadan-logistique-maroc).
+## Calculer le stock de couverture
+La formule tient en une ligne : ventes par semaine × nombre de semaines sans arrivage.
+Exemple avec 400 unités vendues par semaine. Le dernier bateau arrive début mars. La production reprend en mars, puis il faut fabriquer et transporter. Comptons dix semaines jusqu’à l’arrivage suivant : 400 × 10 = {{400*10}} unités. Avec 200 unités par palette, cela fait {{400*10/200}} palettes, soit {{400*10/200*S*30}} DH de stockage le premier mois au tarif d’exemple Tecxodus. Le coût baisse ensuite avec les ventes.
+## Si vous êtes déjà en retard
+1. Demandez à l’usine ce qui est fini aujourd’hui, pas ce qui est prévu.
+2. Expédiez en priorité les références qui font votre marge.
+3. Séparez : le plus urgent en aérien, le reste en maritime après la reprise.
+4. Cherchez un fournisseur local pour les articles simples.
+5. Prévenez vos clients professionnels des délais dès janvier.
+## Préparer l’arrivée groupée
+Tout le monde expédie avant le congé. Les conteneurs arrivent donc ensemble. Réservez le dépotage et quelques emplacements de plus pour mars. Un [stock de débord](@stock-debord-ponctuel-externaliser) temporaire évite de louer à l’année pour un pic de six semaines.
+? Quelle est la date du Nouvel An chinois 2027 ?
+= Le samedi 6 février 2027. Le congé officiel va du 5 au 13 février.
+? Quand passer commande pour être livré avant ?
+= Pour ce Nouvel An, la fenêtre se ferme : la marchandise doit être prête début janvier. Pour le suivant, commandez dès l’automne.
+? Les usines ferment-elles seulement neuf jours ?
+= Le congé officiel dure neuf jours. Dans la pratique, le ralentissement commence deux à trois semaines avant et la reprise est progressive.
+
+@@ surestaries-detention-conteneur-maroc
+t: Surestaries, détention, magasinage : comprendre et éviter ces frais au Maroc
+s: Surestaries et détention conteneur au Maroc : le guide
+d: Surestaries, détention, magasinage : qui facture quoi, quand le compteur démarre, un exemple chiffré et une liste d’actions pour rendre le conteneur à temps.
+c: actu
+k: surestaries conteneur Maroc, détention conteneur, frais magasinage port Casablanca
+img: reception
+src: docship,congest
+r: congestion-port-casablanca-importateurs,prix-depotage-conteneur-casablanca,depotage-conteneur-premier-importateur-maroc,rendez-vous-quai-reception-fournisseur
+---
+> Les surestaries sont dues quand un conteneur plein reste trop longtemps au terminal. La détention est due quand vous rendez le conteneur vide trop tard. Le magasinage est facturé par le terminal pour l’espace occupé. Les trois peuvent s’additionner sur la même importation.
+## Trois frais, trois compteurs
+|Frais|Qui facture|Le compteur démarre|Il s’arrête|
+|Surestaries|l’armateur|au déchargement, après la franchise|à la sortie du terminal|
+|Détention|l’armateur|à la sortie du terminal|au retour du vide au dépôt désigné|
+|Magasinage|le terminal|selon son tarif|à la sortie du terminal|
+La franchise est le nombre de jours gratuits. Elle varie selon la compagnie, le port et votre contrat. Elle est souvent comptée en jours calendaires, week-ends compris.
+## Exemple chiffré
+Hypothèses d’école, à remplacer par votre contrat : 7 jours gratuits au terminal, puis 400 DH par jour ; 5 jours gratuits de détention, puis 300 DH par jour.
+- Le conteneur sort au 11e jour : 4 jours de surestaries, soit {{4*400}} DH.
+- Il est rendu vide 8 jours après : 3 jours de détention, soit {{3*300}} DH.
+- Total : {{4*400+3*300}} DH, sans compter le magasinage.
+Or le dépotage manuel d’un 40 pieds en vrac revient à environ {{H*14}} à {{H*22}} DH. Attendre coûte ici plus cher que mobiliser une équipe.
+## Avant l’arrivée
+1. Faites écrire les deux franchises dans la réservation.
+2. Contrôlez les documents pendant la traversée.
+3. Préparez le paiement des droits et des frais locaux.
+4. Réservez le camion et le quai de l’entrepôt.
+## Après la sortie
+1. Dépotez dès l’arrivée, avec le nombre de bras prévu.
+2. Photographiez le conteneur vide et propre.
+3. Vérifiez l’adresse et les horaires du dépôt de retour.
+4. Gardez la preuve datée de la restitution.
+## Contester une facture
+Comparez les dates facturées à vos preuves : bon de sortie, scan de réception, bon de restitution. Si le retard vient d’un terminal fermé ou d’un dépôt saturé, écrivez tout de suite à l’armateur avec les pièces. Une remise reste une décision commerciale, elle n’est pas acquise.
+? Quelle différence entre surestaries et détention ?
+= Les surestaries concernent le conteneur plein resté au port. La détention concerne le conteneur sorti du port et pas encore rendu vide.
+? Combien de jours gratuits ai-je au Maroc ?
+= Cela dépend de la compagnie et du contrat. Demandez le chiffre par écrit avant d’embarquer la marchandise.
+? L’entrepôt peut-il garder la marchandise dans le conteneur ?
+= C’est possible, mais le compteur de détention tourne. Il vaut mieux dépoter et stocker sur palettes.
+
+@@ prix-gasoil-clause-transport-maroc
+t: Prix du gasoil et transport au Maroc : négocier une clause juste
+s: Prix du gasoil et tarif transport au Maroc : la clause
+d: Le gasoil a perdu 1,72 DH par litre en un mois fin 2026. Comment calculer l’effet sur une tournée et écrire une clause carburant équitable au Maroc.
+c: actu
+k: prix gasoil Maroc décembre 2026, clause carburant transport, indexation gasoil transport Maroc
+img: expedition
+src: gasoil,indexation
+r: comparer-offre-entreposage-transport,devis-livraison-marchandises-informations,organiser-livraisons-entrepot-casablanca,consolidation-expeditions-logistique
+---
+> Le litre de gasoil est revenu autour de 14,98 DH mi-décembre 2026, soit 1,72 DH de moins en un mois. Si votre contrat de transport ne prévoit pas de clause carburant, vous ne verrez pas cette baisse. Et vous subirez la prochaine hausse sans règle claire.
+## Trois baisses en un mois
+|Date|Variation du gasoil|
+|16 novembre 2026|- 0,20 DH|
+|1er décembre 2026|- 1,00 DH|
+|16 décembre 2026|- 0,52 DH|
+|**Total**|**- 1,72 DH par litre**|
+Les prix varient selon la ville et la station.
+## L’effet sur un trajet
+Hypothèse : 300 km parcourus, 35 litres aux 100 km, soit {{300*0.35}} litres. Une baisse de 1,72 DH représente {{300*0.35*1.72}} DH sur le trajet. Sur vingt trajets par mois, cela fait {{20*300*0.35*1.72}} DH. C’est assez pour justifier une règle écrite.
+## Que dit la loi
+Un projet de loi doit relier le prix du transport routier au prix du carburant. En mars 2026, la presse le disait toujours en suspens. En attendant, c’est votre contrat qui fait la règle.
+## Une clause en quatre lignes
+1. **Prix de référence** : par exemple 16,70 DH le litre à la signature.
+2. **Part du carburant** dans le tarif : à fixer avec le transporteur, par exemple 35 %.
+3. **Date de révision** : le premier jour de chaque mois.
+4. **Seuil** : pas de changement si le gasoil bouge de moins de 3 %.
+## Le calcul
+Nouveau prix = ancien prix × (1 + part du carburant × variation du gasoil).
+Pour une course à 3 000 DH, avec 35 % de carburant et un gasoil passé de 16,70 à 14,98 DH, le nouveau prix est de {{3000*(1+0.35*(14.98/16.70-1))}} DH. La même formule joue à la hausse : c’est ce qui la rend acceptable pour les deux parties.
+## Réduire les litres avant de négocier les dirhams
+- Regroupez les commandes d’une même zone. Voir [la consolidation des expéditions](@consolidation-expeditions-logistique).
+- Remplissez mieux : une palette plus haute, un camion plus plein.
+- Évitez les attentes à quai et les retours à vide.
+- Fixez une heure limite de commande pour stabiliser les tournées.
+? Quel est le prix du gasoil au Maroc fin décembre 2026 ?
+= Environ 14,98 DH le litre après la baisse du 16 décembre, à titre indicatif. Vérifiez le prix affiché dans votre ville.
+? Quelle part du prix d’un transport représente le carburant ?
+= Elle varie selon la distance, le camion et le chargement. Demandez au transporteur sa structure de coût plutôt que d’appliquer un taux général.
+? La clause carburant est-elle obligatoire ?
+= À notre connaissance, l’indexation légale n’était pas adoptée en 2026. La clause relève donc de l’accord entre les parties.

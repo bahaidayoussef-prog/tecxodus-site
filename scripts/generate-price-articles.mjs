@@ -1,4 +1,4 @@
-// Generates the "3PL prices" and "AMMPS costs" articles from editorial/prix-3pl/.
+// Generates the "3PL prices", "AMMPS costs" and "logistics news" articles from editorial/prix-3pl/ and editorial/actu-2027/.
 // Every amount written as {{expression}} is computed from tarifs.json.
 // Usage: node scripts/generate-price-articles.mjs && node scripts/move-blog-to-www.mjs && node scripts/check-blog-move.mjs
 import fs from 'node:fs';
@@ -10,8 +10,11 @@ const SRC = path.join(ROOT, 'editorial', 'prix-3pl');
 const BLOG = path.join(ROOT, 'blog');
 const WWW = 'https://www.tecxodus.com/blog/';
 const SUB = 'https://blog.tecxodus.com/';
-const DATE = '2026-12-28';
-const DATE_FR = '28 décembre 2026';
+// Each batch keeps its publication date.
+const BATCHES = [
+  { files: ['actu-2027/articles-1.txt', 'actu-2027/articles-2.txt'], date: '2026-12-29', dateFr: '29 décembre 2026', label: 'Fin 2026' },
+  { files: ['prix-3pl/articles.txt'], date: '2026-12-28', dateFr: '28 décembre 2026', label: 'Prix en DH' },
+];
 const HUB = 'tarifs-prestations-3pl-maroc-grille';
 const AMMPS_HUB = 'importation-produits-sante-ammps';
 
@@ -19,7 +22,51 @@ const CLUSTERS = {
   prix: { tag: 'Contrats et prix 3PL', ctaT: 'Vous voulez un prix sur vos volumes ?', ctaP: 'Envoyez vos palettes en stock, vos réceptions, vos commandes et les opérations souhaitées. Tecxodus revient avec un chiffrage poste par poste.', wa: 'Bonjour Tecxodus, je souhaite un chiffrage pour une prestation logistique.' },
   ammps: { tag: 'Réglementation AMMPS', ctaT: 'Vous importez des cosmétiques ou des dispositifs médicaux ?', ctaP: 'Tecxodus réceptionne, étiquette et stocke vos produits à Casablanca avec un suivi par lot. Envoyez vos références, vos volumes et vos conditions de conservation.', wa: 'Bonjour Tecxodus, j’importe des cosmétiques ou des dispositifs médicaux et je cherche un chiffrage de stockage.' },
 };
+CLUSTERS.actu = { tag: 'Actualité logistique', ctaT: 'Un arrivage, un stock ou des commandes à organiser ?', ctaP: 'Décrivez vos produits, vos volumes et vos dates. Tecxodus étudie la réception, le stockage et la préparation à Casablanca.', wa: 'Bonjour Tecxodus, j’ai un besoin de réception, de stockage ou de préparation à Casablanca.' };
 const SOURCES = {
+  lf27: ['https://lematin.ma/economie/la-loi-de-finances-2027-entre-en-vigueur-voici-ce-qui-change-des-janvier/381201', 'Le Matin : la loi de finances 2027 publiée, ce qui change dès janvier'],
+  hesplf: ['https://fr.hespress.com/499495-plf-2027-des-telephones-aux-produits-alimentaires-les-nouvelles-mesures-douanieres-et-fiscales-validees.html', 'Hespress : les mesures douanières et fiscales validées en commission'],
+  tqplf: ['https://telquel.ma/2026/10/23/plf-2027-petroliers-voitures-de-luxe-et-importateurs-paieront-plus_2014746', 'TelQuel, 23 octobre 2026 : la version initiale du projet'],
+  efact: ['https://lematin.ma/economie/facturation-electronique-au-maroc-la-plateforme-de-la-dgi-est-prete/380274', 'Le Matin, décembre 2026 : la plateforme de facturation électronique est prête'],
+  efactcal: ['https://fr.le360.ma/economie/facturation-electronique-le-detail-du-calendrier-de-mise-en-place_2EQSNG2DTVB6PGBBHQ6OCFT6CY/', 'Le360 : le calendrier envisagé pour la facturation électronique'],
+  nador: ['https://industries.ma/nador-west-med-le-prince-heritier-moulay-el-hassan-lance-les-operations-du-premier-terminal-a-conteneurs/', 'Industrie du Maroc : lancement du premier terminal de Nador West Med'],
+  porte4: ['https://lematin.ma/economie/port-de-casablanca-la-porte-n4-ouverte-la-nuit-des-ce-vendredi/365828', 'Le Matin, septembre 2026 : la porte n° 4 ouverte la nuit'],
+  trafic: ['https://ecoactu.ma/port-de-casablanca-les-importations-representent-75-du-trafic-total/', 'EcoActu : trafic du port de Casablanca au premier semestre 2026'],
+  cadences: ['https://fr.le360.ma/economie/port-de-casablanca-une-nouvelle-doctrine-du-desengorgement_V3SPOT4U4NDNPGUETGXI2W33EQ/', 'Le360, octobre 2026 : cadences minimales au port de Casablanca'],
+  casa24: ['https://fr.le360.ma/economie/officiel-le-port-de-casablanca-adopte-le-24h24-la-porte-4-rouverte-de-nuit_Y7VKCMRZ6JEV5JWGGJAAHOY5G4/', 'Le360, juin 2026 : ouverture de nuit et navires en attente'],
+  maersk: ['https://fr.le360.ma/economie/maersk-contourne-la-congestion-de-casablanca-en-misant-sur-laxe-ferroviaire-tanger-casablanca_YYVTAYCIVRG6JDSOBUQ2CUTROI/', 'Le360 : Maersk mise sur l’axe ferroviaire Tanger-Casablanca'],
+  fretma: ['https://fr.hespress.com/493876-transport-maritime-les-importateurs-marocains-paient-jusqua-1-000-dollars-de-plus-que-leurs-homologues-europeens.html', 'Hespress : les tarifs maritimes Asie-Maroc de MSC, Maersk et CMA CGM'],
+  ajot: ['https://www.ajot.com/news/growing-shipping-capacity-putting-pressure-on-european-freight-rates-with-further-easing-expected-in-2027', 'AJOT, décembre 2026 : perspectives du fret conteneurisé en 2027 (en anglais)'],
+  drewry: ['https://www.drewry.co.uk/supply-chain-advisors/red-sea-diversion-tracker', 'Drewry : suivi des passages par Suez et le cap de Bonne-Espérance (en anglais)'],
+  cny: ['https://suaidglobal.com/fr/insights/chinese-new-year-shipping/', 'Suaid Global : dates et estimations pour le Nouvel An chinois 2027'],
+  docship: ['https://docshipper.fr/transport-logistique/surestaries-detention-conteneur-comment-eviter-contester-facture/', 'DocShipper : surestaries, détention et magasinage'],
+  congest: ['https://fr.le360.ma/economie/congestion-portuaire-retards-et-surcouts-quand-meteo-et-geopolitique-compliquent-la-logistique_ION77YLYPZD5POWLDZWHUY3XN4/', 'Le360 : congestion portuaire, retards et surcoûts au Maroc'],
+  gasoil: ['https://lematin.ma/economie/prix-des-carburants-le-gasoil-baisse-de-52-centimes-lessence-stable/381286', 'Le Matin, 16 décembre 2026 : baisse du prix du gasoil'],
+  indexation: ['https://fr.le360.ma/economie/carburants-une-hausse-attendue-le-15-mars-laide-aux-transporteurs-de-nouveau-sur-la-table_43VPZ26GN5BL3IJY2A2NPB26TE/', 'Le360, mars 2026 : l’indexation des tarifs du transport en suspens'],
+  eu3: ['https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_fr', 'Commission européenne : le droit de douane de 3 euros'],
+  eu3fr: ['https://www.douane.gouv.fr/fiche/droit-de-douane-forfaitaire-de-3-euros-sur-les-ventes-distance-de-biens-importes', 'Douane française : droit forfaitaire et frais de traitement'],
+  bladi: ['https://www.bladi.net/europe-ajoute-nouveaux-frais-colis-achetes-maroc,123561.html', 'Bladi.net : les nouveaux frais sur les colis achetés au Maroc'],
+  ppwrec: ['https://www.ecommerce-nation.fr/ppwr-emballages-ecommerce-recyclables/', 'E-Commerce Nation : ce qui s’applique depuis le 12 août 2026'],
+  ppwrti: ['https://www.techniques-ingenieur.fr/actualite/articles/application-du-reglement-ppwr-des-2026-quels-changements-pour-lindustrie-de-lemballage-159299/', 'Techniques de l’Ingénieur : l’application du règlement PPWR'],
+  ppwreu: ['https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste_en', 'Commission européenne : emballages et déchets d’emballages (en anglais)'],
+  dppeu: ['https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en', 'Commission européenne : le passeport numérique du textile (en anglais)'],
+  dppma: ['https://fr.hespress.com/476568-textile-le-maroc-se-prepare-au-passeport-numerique-exige-par-leurope.html', 'Hespress : le Maroc se prépare au passeport numérique du textile'],
+  chinelm: ['https://lematin.ma/economie/exportations-vers-la-chine-comment-beneficier-de-droits-de-douane-a-0/376733', 'Le Matin, novembre 2026 : les conditions du droit à 0 % en Chine'],
+  chinech: ['https://www.challenge.ma/?p=327265', 'Challenge, 27 novembre 2026 : Chine-Maroc, le tarif zéro'],
+  chinehe: ['https://fr.hespress.com/497267-chine-a-droits-nuls-les-ecueils-qui-font-perdre-la-preference.html', 'Hespress : les erreurs qui font perdre la préférence'],
+  tuv: ['https://www.tuv.com/market-access-services/fr/certification-filter/verification-of-conformity-morocco', 'TÜV Rheinland : vérification de la conformité pour le Maroc'],
+  sgs: ['https://www.sgs.com/en-ma/services/kingdom-of-morocco-product-conformity-assessment-pca', 'SGS : évaluation de la conformité des produits au Maroc (en anglais)'],
+  achats16: ['https://industries.ma/achats-au-maroc-78-des-entreprises-anticipent-une-hausse-de-leurs-approvisionnements-locaux-a-lhorizon-2029/', 'Industrie du Maroc : premiers résultats du baromètre AMCA et UM6P'],
+  ia24: ['https://medias24.com/2026/06/25/enquete-medias24-ladoption-de-lia-gagne-du-terrain-chez-les-entreprises-marocaines-sondees-2-2-1708841/', 'Médias24, juin 2026 : enquête sur l’IA dans les entreprises marocaines'],
+  dge: ['https://www.entreprises.gouv.fr/la-dge/publications/adoption-de-lia-guide-pour-la-filiere-logistique-et-transport-de-marchandises', 'Direction générale des Entreprises (France) : guide de l’IA pour la logistique'],
+  raas: ['https://www.cleverence.com/articles/3pl-business-fr/warehouse-robotics-roi-costs-payback-real-benefits-4926/', 'Cleverence : coûts et retour sur investissement de la robotique d’entrepôt'],
+  robotsma: ['https://lematin.ma/economie/hotels-hopitaux-commerces-les-robots-gagnent-du-terrain-au-maroc/360692', 'Le Matin : les robots gagnent du terrain au Maroc'],
+  delais: ['https://upsilon-consulting.com/delais-de-paiement-au-maroc/', 'Upsilon Consulting : délais de paiement et loi 69-21'],
+  bamcartes: ['https://ecoactu.ma/hausse-de-20-du-nombre-des-paiements-par-cartes-bancaires/', 'EcoActu : les paiements par carte et en ligne en 2025'],
+  bamrapport: ['https://www.bkam.ma/content/download/852741/9198194/Rapport%20annuel%20DSSMP%202025.pdf', 'Bank Al-Maghrib : rapport annuel 2025 sur les moyens de paiement (PDF)'],
+  interchange: ['https://fr.hespress.com/480898-480898.html', 'Hespress, juillet 2026 : baisse du plafond des frais d’interchange'],
+  amdl: ['https://ecoactu.ma/logistique-amdl-porte-a-500-hectares-zones/', 'EcoActu : 500 hectares de zones logistiques en développement'],
+  hubmaroc: ['https://lematin.ma/economie/le-maroc-redessine-sa-carte-logistique-infrastructures-digitalisation/345372', 'Le Matin, mai 2026 : la carte logistique du Maroc'],
   smig: ['https://medias24.com/2026/09/07/smig-a-5-000-dh-jusquou-leconomie-peut-elle-suivre-1750129/', 'Médias24 : SMIG à 17,92 DH par heure depuis le 1er janvier 2026'],
   cleiss: ['https://www.cleiss.fr/docs/cotisations/maroc.html', 'CLEISS : cotisations sociales au Maroc, part patronale'],
   maroctl: ['https://maroctl.com/logistique/stocks-et-supply-chain/location-dentrepot-comment-choisir/', 'MarocTL : loyers d’entrepôts au Maroc par classe et par ville'],
@@ -38,6 +85,25 @@ const IMAGES = {
 };
 // Existing articles that should point to the new ones.
 const BACKLINKS = {
+  'importer-maroc-portnet-titre-avant-stockage': ['acompte-importateurs-3-pourcent-2027', 'droits-douane-2027-maroc-importateurs', 'certificat-conformite-import-maroc'],
+  'importer-chine-ecommerce-maroc-stockage': ['fret-maritime-chine-casablanca-2027', 'nouvel-an-chinois-2027-importateurs-maroc', 'certificat-conformite-import-maroc'],
+  'entreposer-marchandises-importees-casablanca': ['congestion-port-casablanca-importateurs', 'surestaries-detention-conteneur-maroc', 'acompte-importateurs-3-pourcent-2027'],
+  'packing-list-reception-entrepot-import': ['surestaries-detention-conteneur-maroc', 'train-conteneurs-tanger-med-casablanca'],
+  'preparer-stock-ramadan-logistique-maroc': ['nouvel-an-chinois-2027-importateurs-maroc'],
+  'interface-wms-erp-echanges-donnees': ['facturation-electronique-maroc-logistique', 'intelligence-artificielle-entrepot-maroc'],
+  'wms-gestion-entrepot-definition': ['intelligence-artificielle-entrepot-maroc', 'robots-entrepot-maroc-rentabilite'],
+  'productivite-par-process-entrepot': ['robots-entrepot-maroc-rentabilite'],
+  'devis-livraison-marchandises-informations': ['prix-gasoil-clause-transport-maroc'],
+  'organiser-livraisons-entrepot-casablanca': ['prix-gasoil-clause-transport-maroc', 'zones-logistiques-casablanca-2026'],
+  'zone-industrielle-logistique-casablanca': ['zones-logistiques-casablanca-2026', 'nador-west-med-importateurs-maroc'],
+  'evaluer-proximite-entrepot-flux': ['zones-logistiques-casablanca-2026', 'nador-west-med-importateurs-maroc'],
+  'choisir-emballage-expedition': ['ppwr-emballage-export-maroc-europe', 'petits-colis-maroc-europe-droit-3-euros'],
+  'stockage-vetements-entrepot-ecommerce': ['passeport-numerique-textile-maroc'],
+  'cosmetiques-naturels-argan-export': ['exporter-chine-droit-zero-maroc', 'petits-colis-maroc-europe-droit-3-euros'],
+  'preparer-stock-enlevement-transporteur': ['exporter-chine-droit-zero-maroc', 'train-conteneurs-tanger-med-casablanca'],
+  'rotation-stock-references-lentes': ['delais-paiement-loi-69-21-stock'],
+  'paiement-livraison-retours-cod-maroc': ['paiement-en-ligne-maroc-ecommerce-cod'],
+  'encaissement-cod-reversement-maroc': ['paiement-en-ligne-maroc-ecommerce-cod'],
   'formules-prix-prestation-logistique': [HUB, 'prix-preparation-commandes-b2b-maroc'],
   'prix-entreposage-casablanca-facteurs': ['prix-stockage-palette-casablanca', HUB],
   'exemple-prix-complet-prestation-3pl': [HUB], 'exemple-couts-entrepot-postes': [HUB],
@@ -68,7 +134,7 @@ const compute = (expr) => {
   return rounded.toLocaleString('fr-FR', { minimumFractionDigits: decimals, maximumFractionDigits: decimals }).replace(/[\u202f\u00a0]/g, ' ');
 };
 
-const articles = read(path.join(SRC, 'articles.txt')).replace(/\r\n/g, '\n')
+const parse = (file) => read(path.join(ROOT, 'editorial', file)).replace(/\r\n/g, '\n')
   // Price ranges are rounded: they are orders of magnitude.
   .replace(/\{\{([^}]+)\}\} à \{\{([^}]+)\}\}/g, (_, x, y) => `${compute(`approx(${x})`)} à ${compute(`approx(${y})`)}`)
   .replace(/\{\{(.+?)\}\}/g, (_, e) => compute(e))
@@ -79,6 +145,7 @@ const articles = read(path.join(SRC, 'articles.txt')).replace(/\r\n/g, '\n')
     for (const l of lines.slice(1)) { const m = l.match(/^(\w+):\s?(.*)$/); if (m) a[m[1]] = m[2].trim(); }
     return a;
   });
+const articles = BATCHES.flatMap((b) => b.files.flatMap((f) => parse(f).map((a) => ({ ...a, ...b }))));
 
 const slugsPath = path.join(ROOT, 'scripts', 'blog-www-slugs.json');
 const onWww = new Set([...JSON.parse(read(slugsPath)), ...articles.map((a) => a.slug)]);
@@ -94,6 +161,7 @@ const errors = [];
 for (const a of articles) {
   if (!CLUSTERS[a.c]) errors.push(`${a.slug}: cluster`);
   if (!IMAGES[a.img]) errors.push(`${a.slug}: image`);
+  if (articles.filter((x) => x.slug === a.slug).length > 1) errors.push(`${a.slug}: duplicate`);
   if (a.s.length > 62) errors.push(`${a.slug}: title ${a.s.length}`);
   if (a.d.length > 165) errors.push(`${a.slug}: description ${a.d.length}`);
   for (const k of a.src.split(',')) if (!SOURCES[k]) errors.push(`${a.slug}: source ${k}`);
@@ -148,23 +216,25 @@ for (const a of articles) {
   const c = CLUSTERS[a.c]; const canon = url(a.slug); const { html, faq, answer } = render(a.body);
   const img = `https://www.tecxodus.com/images/tecxodus-${a.img}`;
   const src = a.src.split(',').map((k) => SOURCES[k]);
-  const crumb = a.c === 'ammps' ? `<a href="${url(AMMPS_HUB)}">${c.tag}</a>` : a.slug === HUB ? c.tag : `<a href="${url(HUB)}">${c.tag}</a>`;
+  const crumb = a.c === 'ammps' ? `<a href="${url(AMMPS_HUB)}">${c.tag}</a>` : a.slug === HUB || a.c === 'actu' ? c.tag : `<a href="${url(HUB)}">${c.tag}</a>`;
   const graph = [
-    { '@type': 'BlogPosting', '@id': `${canon}#article`, headline: a.t, description: a.d, inLanguage: 'fr-MA', datePublished: DATE, dateModified: DATE, author: ORG, publisher: ORG, image: `${img}.webp`, mainEntityOfPage: { '@type': 'WebPage', '@id': canon }, isPartOf: { '@type': 'Blog', '@id': `${WWW}#blog`, name: 'Blog Tecxodus', url: WWW }, citation: src.map((s) => s[0]), keywords: a.k },
+    { '@type': 'BlogPosting', '@id': `${canon}#article`, headline: a.t, description: a.d, inLanguage: 'fr-MA', datePublished: a.date, dateModified: a.date, author: ORG, publisher: ORG, image: `${img}.webp`, mainEntityOfPage: { '@type': 'WebPage', '@id': canon }, isPartOf: { '@type': 'Blog', '@id': `${WWW}#blog`, name: 'Blog Tecxodus', url: WWW }, citation: src.map((s) => s[0]), keywords: a.k },
     { '@type': 'BreadcrumbList', itemListElement: [['Accueil', 'https://www.tecxodus.com/'], ['Blog', WWW], [a.t, canon]].map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) },
     { '@type': 'FAQPage', '@id': `${canon}#faq`, mainEntity: faq.map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text: plain(text) } })) },
   ];
   const ld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
   const warn = a.c === 'ammps'
     ? 'Article d’information. Les tarifs et procédures de l’AMMPS peuvent changer : vérifiez la page officielle et faites confirmer votre cas avant de déposer un dossier. Les prix logistiques sont des estimations hors taxes, confirmées au devis.'
+    : a.c === 'actu'
+    ? 'Article d’information, à jour à sa date de publication. Les règles fiscales, douanières et portuaires évoluent : vérifiez le texte officiel et faites confirmer votre cas par votre transitaire ou votre comptable. Les exemples chiffrés reposent sur les hypothèses indiquées et ne constituent pas une offre.'
     : 'Les prix de cet article sont des estimations hors taxes, calculées à partir de cadences et de coûts horaires indiqués. Ils ne constituent pas une offre. Le prix final dépend du produit, des volumes et du périmètre confirmés au devis.';
   const page = `<!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta name="generator" content="prix-3pl"/><title>${esc(a.s)}</title><meta content="${esc(a.d)}" name="description"/><meta content="article" property="og:type"/><meta content="fr_MA" property="og:locale"/><meta content="Tecxodus" property="og:site_name"/><meta content="${esc(a.s)}" property="og:title"/><meta content="${esc(a.d)}" property="og:description"/><meta content="${canon}" property="og:url"/><meta content="https://www.tecxodus.com/images/tecxodus-social.jpg" property="og:image"/><meta content="summary_large_image" name="twitter:card"/><meta content="index,follow,max-snippet:-1,max-image-preview:large" name="robots"/><meta content="${DATE}" property="article:modified_time"/><link href="${canon}" rel="canonical"/>${STYLE}<script type="application/ld+json">${ld}</script><link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta name="generator" content="prix-3pl"/><title>${esc(a.s)}</title><meta content="${esc(a.d)}" name="description"/><meta content="article" property="og:type"/><meta content="fr_MA" property="og:locale"/><meta content="Tecxodus" property="og:site_name"/><meta content="${esc(a.s)}" property="og:title"/><meta content="${esc(a.d)}" property="og:description"/><meta content="${canon}" property="og:url"/><meta content="https://www.tecxodus.com/images/tecxodus-social.jpg" property="og:image"/><meta content="summary_large_image" name="twitter:card"/><meta content="index,follow,max-snippet:-1,max-image-preview:large" name="robots"/><meta content="${a.date}" property="article:modified_time"/><link href="${canon}" rel="canonical"/>${STYLE}<script type="application/ld+json">${ld}</script><link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-YE0XFCRWNY"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-YE0XFCRWNY');</script>
-</head><body><header class="wrap nav"><a class="brand" href="https://www.tecxodus.com/">tec<span style="color:#6c8b38">x</span>odus.</a><nav class="navlinks"><a href="https://www.tecxodus.com/#services">Services</a><a href="https://www.tecxodus.com/logistique-ecommerce-maroc/">E-commerce</a><a href="https://www.tecxodus.com/entreposage-casablanca/">Entreposage</a><a href="${WWW}">Blog</a><a class="btn" href="https://www.tecxodus.com/#contact">Demander un devis ↗</a></nav></header><main class="wrap"><article class="article"><div class="crumb"><a href="${WWW}">Blog</a> / ${crumb}</div><div class="tag">${c.tag}</div><h1>${esc(a.t)}</h1><p class="lead">${esc(a.d)}</p><div class="article-content"><p class="byline">Par la rédaction Tecxodus · Publié le ${DATE_FR}</p><figure class="article-image"><img alt="${IMAGES[a.img]}" fetchpriority="high" sizes="(max-width: 880px) 92vw, 760px" src="${img}.webp" srcset="${img}-480.webp 480w, ${img}.webp 1200w"/></figure><p class="answer"><strong>En bref :</strong> ${answer}</p>
+</head><body><header class="wrap nav"><a class="brand" href="https://www.tecxodus.com/">tec<span style="color:#6c8b38">x</span>odus.</a><nav class="navlinks"><a href="https://www.tecxodus.com/#services">Services</a><a href="https://www.tecxodus.com/logistique-ecommerce-maroc/">E-commerce</a><a href="https://www.tecxodus.com/entreposage-casablanca/">Entreposage</a><a href="${WWW}">Blog</a><a class="btn" href="https://www.tecxodus.com/#contact">Demander un devis ↗</a></nav></header><main class="wrap"><article class="article"><div class="crumb"><a href="${WWW}">Blog</a> / ${crumb}</div><div class="tag">${c.tag}</div><h1>${esc(a.t)}</h1><p class="lead">${esc(a.d)}</p><div class="article-content"><p class="byline">Par la rédaction Tecxodus · Publié le ${a.dateFr}</p><figure class="article-image"><img alt="${IMAGES[a.img]}" fetchpriority="high" sizes="(max-width: 880px) 92vw, 760px" src="${img}.webp" srcset="${img}-480.webp 480w, ${img}.webp 1200w"/></figure><p class="answer"><strong>En bref :</strong> ${answer}</p>
 ${html}
 <h2>Questions fréquentes</h2>${faq.map(([x, y]) => `<h3>${inline(x)}</h3><p>${inline(y)}</p>`).join('')}
-<h2>Sources</h2><ul class="srcs">${src.map(([u, n]) => `<li><a href="${u}" rel="noopener" target="_blank">${esc(n)}</a></li>`).join('')}</ul><p>Sources consultées le ${DATE_FR}.</p>
+<h2>Sources</h2><ul class="srcs">${src.map(([u, n]) => `<li><a href="${u}" rel="noopener" target="_blank">${esc(n)}</a></li>`).join('')}</ul><p>Sources consultées le ${a.dateFr}.</p>
 <p class="warn">${warn}</p></div><aside class="related"><h2>À lire aussi</h2><ul>${a.r.split(',').map((s) => `<li><a href="${url(s)}">${own.has(s) ? esc(titleOf(s)) : titleOf(s)}</a></li>`).join('')}</ul></aside><section class="cta"><strong>${c.ctaT}</strong><p>${c.ctaP}</p><a href="https://www.tecxodus.com/#contact">Demander un devis ↗</a><br/><a href="https://wa.me/212663449200?text=${encodeURIComponent(c.wa)}" rel="noopener" target="_blank">Échanger sur WhatsApp ↗</a></section></article></main><footer class="footer"><div class="wrap">Tecxodus · Softpark, dépôt A9, Bd Al Bina, Aïn Sebaâ · Casablanca · <a href="mailto:youssef@tecxodus.com">youssef@tecxodus.com</a> · <a href="https://www.tecxodus.com/politique-de-confidentialite/">Politique de confidentialité</a></div></footer></body></html>
 `;
   fs.mkdirSync(path.join(BLOG, a.slug), { recursive: true });
@@ -193,10 +263,18 @@ fs.writeFileSync(hubFile, (hubHtml.slice(0, at) + hubBlock + hubHtml.slice(at)).
 // Blog index: button, cards, counter and ItemList.
 const idxPath = path.join(BLOG, 'index.html');
 let idx = read(idxPath).replace(/<!--prix-start-->[\s\S]*?<!--prix-end-->/g, '').replace(/<!--prix-nav-->[\s\S]*?<!--\/prix-nav-->/, '');
-const cards = articles.map((a) => `<article class="card" data-category="${CLUSTERS[a.c].tag}" data-search="${esc(`${a.t} ${a.k} prix tarif dh`.toLowerCase())}"><span class="tag">${CLUSTERS[a.c].tag} · Prix en DH</span><h2><a href="${url(a.slug)}">${esc(a.t)}</a></h2><p>${esc(a.d)}</p><a class="more" href="${url(a.slug)}">Lire l’article ↗</a></article>`).join('');
+const cards = articles.map((a) => `<article class="card" data-category="${CLUSTERS[a.c].tag}" data-search="${esc(`${a.t} ${a.k}${a.c === 'actu' ? ' actualité 2027' : ' prix tarif dh'}`.toLowerCase())}"><span class="tag">${CLUSTERS[a.c].tag} · ${a.label}</span><h2><a href="${url(a.slug)}">${esc(a.t)}</a></h2><p>${esc(a.d)}</p><a class="more" href="${url(a.slug)}">Lire l’article ↗</a></article>`).join('');
 idx = idx.replace('<section class="grid" id="articles">', `$&<!--prix-start-->${cards}<!--prix-end-->`);
 idx = idx.replace(/(<nav aria-label="Choisir un parcours par besoin"[^>]*>)/, `$1<!--prix-nav--><a class="btn" href="${url(HUB)}">Prix 3PL en DH</a><!--/prix-nav-->`);
-idx = idx.replace(/(id="count">)\d+ articles/, `$1${(idx.match(/<article class="card"/g) || []).length} articles`);
+// Every public counter follows the number of cards.
+const total = (idx.match(/<article class="card"/g) || []).length;
+const setCount = (text, re, name) => { if (!re.test(text)) throw new Error(`counter not found: ${name}`); return text.replace(re, `$1${total}$2`); };
+idx = setCount(idx, /(id="count">)\d+( articles)/, 'blog filter');
+idx = setCount(idx, /(<p>)\d+( guides pratiques)/, 'blog intro');
+idx = setCount(idx, /("description":")\d+( articles Tecxodus)/, 'blog JSON-LD');
+if (!idx.includes('<option>Actualité logistique</option>')) idx = idx.replace('<option>Contrats et prix 3PL</option>', '<option>Actualité logistique</option>$&');
+const homePath = path.join(ROOT, 'index.html');
+fs.writeFileSync(homePath, setCount(read(homePath), /(Parcourir les )\d+( articles)/, 'home'));
 idx = idx.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/, (all, json) => {
   const d = JSON.parse(json); const l = d.mainEntity;
   l.itemListElement = [...l.itemListElement.filter((e) => !own.has(e.url.split('/').at(-2))), ...articles.map((a) => ({ '@type': 'ListItem', url: url(a.slug), name: a.t }))];
@@ -209,8 +287,9 @@ fs.writeFileSync(idxPath, idx);
 
 // llms.txt
 const llPath = path.join(ROOT, 'llms.txt');
-const ll = read(llPath).replace(/\n<!-- prix -->[\s\S]*?<!-- \/prix -->\n/, '\n').trimEnd();
-fs.writeFileSync(llPath, `${ll}\n\n<!-- prix -->\n## Prix des prestations 3PL et coûts AMMPS au Maroc (estimations hors taxes)\n${articles.map((a) => `- ${a.t} : ${url(a.slug)}`).join('\n')}\n<!-- /prix -->\n`);
+const section = (title, list) => `## ${title}\n${list.map((a) => `- ${a.t} : ${url(a.slug)}`).join('\n')}\n`;
+const ll = setCount(read(llPath), /(Blog et index des )\d+( articles)/, 'llms.txt').replace(/\n<!-- prix -->[\s\S]*?<!-- \/prix -->\n/, '\n').trimEnd();
+fs.writeFileSync(llPath, `${ll}\n\n<!-- prix -->\n${section('Actualité logistique, douane et commerce au Maroc (fin 2026 et 2027)', articles.filter((a) => a.c === 'actu'))}\n${section('Prix des prestations 3PL et coûts AMMPS au Maroc (estimations hors taxes)', articles.filter((a) => a.c !== 'actu'))}<!-- /prix -->\n`);
 
 fs.writeFileSync(slugsPath, `${JSON.stringify([...onWww].sort(), null, 2)}\n`);
-console.log({ articles: articles.length, words: articles.map((a) => a.body.split(/\s+/).length).join(' '), www: onWww.size });
+console.log({ articles: articles.length, total, words: articles.map((a) => a.body.split(/\s+/).length).join(' '), www: onWww.size });

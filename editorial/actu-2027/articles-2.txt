@@ -1,0 +1,410 @@
+@@ petits-colis-maroc-europe-droit-3-euros
+t: Vendre du Maroc vers l’Europe : le droit de 3 € par article expliqué
+s: Colis du Maroc vers l’Europe : le droit de 3 € expliqué
+d: Droit de 3 € depuis juillet 2026, frais de traitement de 2 € : ce que paie un e-commerçant marocain qui expédie en Europe, et comment réduire la note.
+c: actu
+k: droit de douane 3 euros colis Maroc, vendre en Europe depuis le Maroc, taxe petits colis UE
+img: expedition
+src: eu3,eu3fr,bladi
+r: ppwr-emballage-export-maroc-europe,passeport-numerique-textile-maroc,choisir-emballage-expedition,exporter-chine-droit-zero-maroc
+---
+> Depuis le 1er juillet 2026, l’Union européenne applique un droit de 3 euros aux petits colis achetés en ligne hors d’Europe, jusqu’à 150 euros de valeur. Il se compte par catégorie de produit, pas par colis. Une boutique marocaine qui livre ses clients en France ou en Espagne est concernée.
+## Comment se calculent les 3 euros
+|Contenu du colis|Catégories|Droit|
+|5 tee-shirts|1|3 €|
+|3 tee-shirts et 1 montre|2|6 €|
+Le vendeur ou l’importateur déclare et paie. La mesure est prévue jusqu’au 1er juillet 2028.
+## Les 2 euros de frais de traitement
+Le nouveau code des douanes européen, adopté en septembre 2026, prévoit en plus 2 euros de frais de traitement par article vendu à distance. L’échéance annoncée était le 1er novembre 2026. Demandez à votre transporteur la date d’application réelle et le montant qu’il refacture.
+Depuis le 1er novembre 2026, un identifiant produit devient aussi une donnée obligatoire de la déclaration.
+## L’exception à connaître
+Une marchandise qui bénéficie d’un tarif préférentiel grâce à un accord commercial peut échapper au droit de 3 euros, si la déclaration respecte les conditions. Le Maroc a un accord avec l’Union européenne. Un produit réellement fabriqué au Maroc a donc intérêt à prouver son origine. Un article acheté en Chine et réexpédié depuis Casablanca n’a pas cet avantage. Les frais de traitement, eux, restent dus.
+## L’effet sur la marge
+Un foulard vendu 25 euros supporte 5 euros de prélèvements si les deux montants s’appliquent, soit {{pct(5,25)}} % du prix. Sur un panier de 100 euros d’une seule catégorie, le droit de 3 euros ne pèse plus que 3 %. Trois réponses possibles :
+- **Vendre des lots** : trois pièces de la même catégorie paient un seul droit de 3 euros.
+- **Relever le panier moyen**, avec une livraison offerte à partir d’un seuil.
+- **Envoyer un stock groupé** vers un entrepôt en Europe, dédouané en une fois, puis livrer de là-bas. Il faut alors un importateur établi et des formalités complètes.
+## La liste de contrôle avant expédition
+1. Code douanier et description précise de chaque article.
+2. Valeur réelle, identique à la facture.
+3. Preuve d’origine si le produit y a droit.
+4. Identifiant produit renseigné.
+5. Prix affiché au client avec les frais inclus, pour éviter un refus à la livraison.
+? Le droit de 3 euros s’applique-t-il aux cadeaux envoyés à la famille ?
+= La mesure vise les ventes à distance. Un envoi privé entre proches ne relève pas de ce dispositif, dans les limites de valeur prévues par la douane du pays.
+? Est-ce 3 euros par colis ?
+= Non, par catégorie tarifaire. Un colis avec deux types de produits paie 6 euros.
+? Un produit artisanal marocain paie-t-il ce droit ?
+= Il peut y échapper si son origine marocaine est prouvée et déclarée selon les règles. Faites valider le cas par votre transporteur ou un transitaire.
+
+@@ ppwr-emballage-export-maroc-europe
+t: Emballages et règlement européen PPWR : le guide de l’exportateur marocain
+s: PPWR : les emballages pour exporter du Maroc vers l’UE
+d: Le règlement emballages de l’UE s’applique depuis le 12 août 2026. Documents à fournir, limite de vide en 2030 et contrôle des cartons pour l’exportateur.
+c: actu
+k: PPWR Maroc, règlement emballage européen 2026, emballage export Europe
+img: preparation
+src: ppwrec,ppwrti,ppwreu
+r: petits-colis-maroc-europe-droit-3-euros,choisir-emballage-expedition,passeport-numerique-textile-maroc,fardelage-filmage-palette-entrepot
+---
+> Depuis le 12 août 2026, tout emballage qui entre sur le marché européen doit pouvoir prouver sa conformité, y compris le carton d’un exportateur marocain. L’importateur européen doit vérifier les documents. S’il ne les a pas, la marchandise peut être retenue.
+## Ce qui s’applique et ce qui attend
+|Règle|Date|
+|Déclaration de conformité et dossier technique|depuis le 12 août 2026|
+|Plomb, cadmium, mercure et chrome VI limités à 100 mg/kg au total|depuis le 12 août 2026|
+|Limites de PFAS au contact des aliments|depuis le 12 août 2026|
+|Critères détaillés de recyclabilité|à partir de 2030 pour l’essentiel|
+|Vide limité à 50 % dans les colis|à partir de 2030|
+Certains articles annoncent la limite de 50 % dès 2026. La plupart des sources la placent en 2030.
+## Ce que votre client européen va demander
+- le type d’emballage et son matériau : carton, film, calage, étiquette ;
+- la déclaration de conformité du fabricant ;
+- le dossier technique, conservé cinq ans pour un emballage à usage unique et dix ans s’il est réutilisable ;
+- le nom et l’adresse des responsables, sur l’emballage ou un document joint.
+Si le carton porte votre marque, vous pouvez être considéré comme son fabricant, même si un cartonnier l’a produit.
+## Mesurer le vide dès maintenant
+Le papier froissé, les coussins d’air et le papier bulle comptent comme du vide. Exemple : un produit de 6 litres dans un carton de 15 litres laisse {{pct(9,15)}} % de vide. Dans un carton de 10 litres, il en reste {{pct(4,10)}} %. Le second passe sous 50 %, et il voyage aussi à moindre coût.
+## Le plan en cinq étapes
+1. Inventoriez les emballages utilisés à l’export, par référence.
+2. Demandez les documents à chaque fournisseur de cartons et de films.
+3. Classez-les avec un code, rattaché à la fiche produit.
+4. Réduisez le nombre de formats et choisissez le plus juste.
+5. Faites porter la bonne référence de carton dans la consigne de préparation.
+Les stocks de cartons fabriqués avant le 12 août 2026 n’ont pas à être détruits. Gardez la preuve de leur date.
+? Le PPWR concerne-t-il une entreprise marocaine ?
+= Oui de fait, si ses produits emballés sont vendus dans l’Union européenne. L’importateur porte des obligations et demandera les documents à son fournisseur.
+? La palette est-elle un emballage ?
+= Oui. Le règlement couvre aussi les palettes, le calage et les films.
+? Un entrepôt peut-il délivrer la déclaration de conformité ?
+= Non. Elle vient du fabricant de l’emballage. L’entrepôt peut contrôler la bonne référence et garder la traçabilité.
+
+@@ passeport-numerique-textile-maroc
+t: Passeport numérique du textile : ce que doit préparer un exportateur marocain
+s: Passeport numérique textile : se préparer au Maroc
+d: Le passeport numérique européen du textile est attendu après un acte prévu fin 2027. Données à collecter, rôle du QR code et tâches de l’entrepôt.
+c: actu
+k: passeport numérique produit textile, DPP textile Maroc, export textile Europe 2027
+img: preparation
+src: dppeu,dppma
+r: ppwr-emballage-export-maroc-europe,petits-colis-maroc-europe-droit-3-euros,stockage-vetements-entrepot-ecommerce,etiquetage-reetiquetage-produit-entrepot
+---
+> Le passeport numérique sera une fiche en ligne attachée à chaque vêtement vendu en Europe, accessible par un QR code. La Commission européenne prévoit d’adopter le texte propre au textile au quatrième trimestre 2027. L’obligation viendra ensuite. Un exportateur marocain a donc du temps, mais la collecte des données est longue.
+## Ce que l’on sait
+- Le textile d’habillement fait partie des produits prioritaires du règlement européen sur l’écoconception.
+- Le passeport sera lisible en ligne et sur le produit, par exemple avec un QR code.
+- L’obligation pèsera d’abord sur celui qui met le produit sur le marché européen : fabricant, marque ou importateur.
+- Les fournisseurs devront transmettre les informations qu’ils détiennent.
+## Ce que l’on ne sait pas encore
+La liste exacte des données n’est pas fixée. Le calendrier peut bouger. Méfiez-vous d’une offre qui vend un passeport « déjà conforme ».
+## Les données utiles à réunir
+|Donnée|Qui la détient|
+|Composition des fibres|fournisseur de tissu, atelier|
+|Pays et étapes de fabrication|atelier, donneur d’ordre|
+|Consignes d’entretien et de réparation|marque|
+|Fin de vie et recyclage|marque, fournisseur|
+|Numéro de modèle, de lot ou d’article|atelier et entrepôt|
+## Le rôle de l’entrepôt
+Le QR code ne sert à rien s’il est posé sur le mauvais article. L’entrepôt devra :
+1. contrôler que l’étiquette correspond à la taille, à la couleur et au lot ;
+2. scanner le code au départ et l’associer à la commande ;
+3. isoler les pièces sans étiquette lisible ;
+4. garder le lien entre un retour et son lot d’origine.
+Un étiquetage simple revient à environ {{H/400}} à {{H/200}} DH par pièce, selon nos hypothèses de cadence. Pour 10 000 pièces, prévoyez de l’ordre de {{10000*H/400}} à {{10000*H/200}} DH, hors étiquettes. Le détail est dans [le prix de l’étiquetage](@prix-etiquetage-reetiquetage-maroc).
+## Commencer petit
+Choisissez une famille, par exemple un tee-shirt en deux couleurs. Réunissez les données d’un seul lot, du tissu à l’expédition. Notez ce qui manque et qui doit le fournir. Cet essai coûte peu et montre vos vrais trous.
+? Le passeport numérique textile est-il obligatoire en 2027 ?
+= L’adoption du texte est prévue fin 2027. Les obligations concrètes viendront après, selon le délai fixé par ce texte.
+? Une PME marocaine sous-traitante est-elle concernée ?
+= Oui, indirectement. Son client européen lui demandera des données sur les matières et la fabrication.
+? Faut-il un logiciel dès maintenant ?
+= Non. Un tableau propre par modèle et par lot suffit pour commencer.
+
+@@ exporter-chine-droit-zero-maroc
+t: Exporter vers la Chine à 0 % de droits : les conditions pour le Maroc
+s: Exporter vers la Chine à 0 % de droits depuis le Maroc
+d: Depuis mai 2026, les produits d’origine marocaine entrent en Chine sans droit de douane. Règle des 40 %, certificat, transport direct et erreurs à éviter.
+c: actu
+k: exporter vers la Chine Maroc, droit de douane zéro Chine, certificat origine Chine ADII
+img: expedition
+src: chinelm,chinech,chinehe
+r: petits-colis-maroc-europe-droit-3-euros,preparer-stock-enlevement-transporteur,etiquette-palette-sscc-reception,cosmetiques-naturels-argan-export
+---
+> Du 1er mai 2026 au 30 avril 2028, un produit d’origine marocaine peut entrer en Chine à 0 % de droit de douane. L’avantage n’est pas automatique. Il faut un certificat d’origine délivré par la douane marocaine, une vraie fabrication au Maroc et un transport conforme.
+## Une occasion, vu l’écart actuel
+En 2025, le Maroc a importé 114,1 milliards de dirhams de Chine et y a vendu 3,8 milliards. Pour un exportateur, le droit à zéro peut rendre un prix acceptable là où il ne l’était pas.
+## Votre produit est-il d’origine marocaine ?
+|Cas|Condition|
+|Entièrement obtenu au Maroc|récoltes, minéraux, pêche selon les règles|
+|Fait uniquement de matières originaires|toutes les matières doivent être originaires|
+|Fait avec des matières étrangères|au moins 40 % de valeur régionale, dernière étape au Maroc|
+Calcul de la valeur régionale : prix franco à bord moins matières non originaires, divisé par le prix franco à bord. Exemple : un produit à 100 DH qui contient 55 DH de matières étrangères atteint 45 %, il passe. Avec 65 DH, il tombe à 35 %, il échoue. Certains produits suivent une règle spéciale.
+## Ce qu’un entrepôt ne peut pas créer
+Trier, laver, étiqueter, changer l’emballage, mettre en bouteille ou assembler simplement ne donne pas l’origine. Stocker et réemballer à Casablanca un produit venu d’ailleurs ne le rend donc pas marocain.
+## Les règles pratiques
+- **Certificat** : en anglais, délivré avant ou au moment de l’expédition, valable un an.
+- **Petits envois** : pas de certificat jusqu’à 1 000 dollars de valeur en douane, sauf fractionnement volontaire.
+- **Transport** : direct, ou avec un transit justifié de six mois au plus sous surveillance douanière.
+- **Preuves** : à conserver au moins trois ans.
+## Préparer l’expédition
+1. Faites valider le classement douanier et la règle d’origine du produit.
+2. Demandez à votre client chinois les normes et l’enregistrement exigés chez lui.
+3. Déposez la demande de certificat avec la déclaration d’exportation.
+4. Vérifiez que facture, colisage, étiquettes palettes et certificat disent la même chose.
+5. Archivez le dossier par numéro d’envoi.
+? Jusqu’à quand dure le droit à 0 % ?
+= Jusqu’au 30 avril 2028, selon l’avis du ministère de l’Industrie et du Commerce rapporté par la presse.
+? Qui délivre le certificat d’origine ?
+= L’Administration des douanes et impôts indirects, selon le modèle publié dans sa circulaire du 20 novembre 2026.
+? Peut-on obtenir le certificat après l’expédition ?
+= Oui, dans l’année qui suit, pour un motif valable comme une erreur involontaire. Il vaut mieux l’avoir avant le départ.
+
+@@ certificat-conformite-import-maroc
+t: Certificat de conformité à l’import au Maroc : qui doit l’avoir et quand
+s: Certificat de conformité à l’import au Maroc : le guide
+d: Contrôle avant départ ou à l’arrivée, liste des produits, documents et rôle de PortNet : le certificat de conformité expliqué à l’importateur au Maroc.
+c: actu
+k: certificat de conformité importation Maroc, COC Maroc, contrôle conformité produits industriels
+img: reception
+src: tuv,sgs
+r: importer-maroc-portnet-titre-avant-stockage,droits-douane-2027-maroc-importateurs,controle-qualite-reception-marchandises,zone-quarantaine-stock-entrepot
+---
+> Beaucoup de produits industriels importés au Maroc doivent prouver qu’ils respectent les normes marocaines. Selon le produit, le contrôle a lieu dans le pays de départ, avec un certificat de conformité, ou à l’arrivée au Maroc. Se tromper de circuit bloque la marchandise.
+## Deux circuits
+|Circuit|Quand|Résultat|
+|Contrôle au pays d’exportation|avant l’embarquement|certificat de conformité joint au dossier|
+|Contrôle à destination|à l’arrivée|résultat enregistré par l’organisme agréé|
+C’est le code douanier et la norme applicable qui décident du circuit, pas votre préférence. Le programme de vérification est en place depuis février 2020.
+## Les familles souvent concernées
+Les organismes citent notamment les jouets, les appareils électriques, les textiles, les plastiques et les pièces automobiles. Cette liste évolue. Faites-la confirmer pour votre code exact. Les cosmétiques et les dispositifs médicaux suivent une autre voie, celle de [l’AMMPS](@importation-produits-sante-ammps).
+## Les étapes avant de payer le fournisseur
+1. Demandez le code douanier marocain à votre transitaire.
+2. Vérifiez le circuit auprès d’un organisme agréé par le ministère.
+3. Exigez du fournisseur un rapport d’essai récent, au nom du bon modèle.
+4. Écrivez dans la commande que le solde est dû après le certificat, si le contrôle se fait au départ.
+5. Déposez les documents sur la plateforme indiquée, PortNet pour les certificats de produits industriels.
+## Les erreurs qui coûtent cher
+- un rapport d’essai pour un modèle voisin ;
+- une référence différente entre la facture, le carton et le certificat ;
+- un produit changé par l’usine après l’essai ;
+- un certificat réutilisé pour un autre envoi, alors qu’il vaut pour l’expédition contrôlée.
+## Pendant l’attente
+Une marchandise non libérée ne doit pas être vendue. En entrepôt, placez-la en zone de quarantaine, avec un statut bloqué dans le système. Comptez aussi le stockage : 15 palettes pendant 20 jours reviennent à {{15*20*S}} DH au tarif d’exemple Tecxodus. L’article sur [la zone de quarantaine](@zone-quarantaine-stock-entrepot) décrit la méthode.
+? Le marquage CE suffit-il pour le Maroc ?
+= Non, pas à lui seul. Le contrôle se réfère aux normes marocaines, en partie alignées sur les normes ISO et européennes. Un rapport d’essai européen peut toutefois aider le dossier.
+? Qui demande le certificat ?
+= Le contrôle au départ est en général lancé par l’exportateur ou l’importateur auprès d’un organisme agréé. L’importateur dépose ensuite le document.
+? Combien coûte un certificat de conformité ?
+= Le prix dépend du produit, des essais et du type de contrôle. Demandez un devis à au moins deux organismes agréés.
+
+@@ intelligence-artificielle-entrepot-maroc
+t: Intelligence artificielle en entrepôt : par où commencer quand on est une PME
+s: IA en entrepôt au Maroc : par où commencer en PME
+d: Prévision, rangement, contrôle des écarts : les usages de l’IA utiles à une PME marocaine, les données nécessaires et un test de 30 jours sans gros budget.
+c: actu
+k: intelligence artificielle logistique Maroc, IA entrepôt, IA prévision stock PME
+img: operations
+src: achats16,ia24,dge
+r: robots-entrepot-maroc-rentabilite,prevoir-besoin-stockage-ventes,fiabilite-donnees-stock,wms-gestion-entrepot-definition
+---
+> Pour une PME, l’intelligence artificielle utile en logistique n’est pas un robot. C’est un calcul qui aide à prévoir les ventes, à repérer une anomalie de stock ou à lire un document. Elle ne marche que si les données de stock sont justes. Commencez donc par un seul usage et un test court.
+## Où en sont les entreprises marocaines
+Dans le baromètre AMCA et UM6P sur les achats, 16 % des entreprises interrogées disent avoir déployé l’IA dans leurs processus d’achat. Une enquête en ligne de Médias24 trouve deux répondants sur trois engagés dans une démarche d’IA, mais son échantillon n’est pas représentatif. Beaucoup testent, peu ont intégré l’outil à leur travail quotidien.
+## Quatre usages concrets
+|Usage|Donnée nécessaire|Gain attendu|
+|Prévoir les ventes par référence|12 mois de sorties|moins de ruptures et de surstock|
+|Proposer un rangement|sorties et volumes par article|moins de pas au picking|
+|Signaler un écart suspect|mouvements et inventaires|erreur trouvée plus tôt|
+|Lire factures et listes de colisage|documents lisibles|moins de saisie|
+## Le test des données
+Avant d’acheter un outil, vérifiez trois points :
+- chaque article a un code unique et une unité claire ;
+- le stock informatique correspond au stock réel sur un échantillon de 50 références ;
+- les ventes perdues par rupture sont notées, sinon la prévision sera trop basse.
+Si un point manque, corrigez-le d’abord. Voir [fiabiliser les données de stock](@fiabilite-donnees-stock).
+## Un essai de 30 jours
+1. **Semaine 1** : choisissez 20 références et une question, par exemple « combien commander ? ».
+2. **Semaine 2** : comparez la prévision de l’outil à une moyenne simple des quatre dernières semaines.
+3. **Semaine 3** : laissez l’acheteur décider, avec les deux chiffres sous les yeux.
+4. **Semaine 4** : mesurez l’écart avec les ventes réelles.
+Si l’outil ne bat pas la moyenne simple, gardez la moyenne simple.
+## Chiffrer l’intérêt
+Supposons que l’outil évite 15 palettes de surstock pendant un an. Au tarif d’exemple Tecxodus, cela représente {{15*S*360}} DH de stockage, plus l’argent immobilisé dans la marchandise. Un abonnement plus cher que ce gain n’a pas de sens.
+## Les limites à garder en tête
+- Ne collez pas de données clients dans un outil public.
+- Une prévision ignore ce qu’on ne lui dit pas : ramadan, promotion, rupture chez un concurrent.
+- La décision d’achat reste humaine, avec un responsable nommé.
+? L’IA peut-elle remplacer un logiciel d’entrepôt ?
+= Non. Le logiciel enregistre les mouvements. L’IA utilise ces données pour proposer une décision.
+? Faut-il recruter un spécialiste ?
+= Pas pour un premier essai. Un responsable de stock qui connaît ses données et un outil simple suffisent.
+? Quel est le premier usage à tester ?
+= La prévision des ventes sur vos meilleures références, car le résultat se vérifie en quelques semaines.
+
+@@ robots-entrepot-maroc-rentabilite
+t: Robots en entrepôt au Maroc : à partir de quand est-ce rentable ?
+s: Robots en entrepôt au Maroc : le calcul de rentabilité
+d: Un robot d’entrepôt se compare à des heures de travail. Formule de calcul, exemple en dirhams au coût marocain et étapes à franchir avant d’automatiser.
+c: actu
+k: robot entrepôt Maroc, automatisation entrepôt Maroc, AMR logistique rentabilité
+img: operations
+src: raas,robotsma,smig
+r: intelligence-artificielle-entrepot-maroc,productivite-par-process-entrepot,calcul-effectifs-productivite-process,stock-rotation-abc-affectation-emplacements
+---
+> Un robot devient rentable quand il économise chaque mois plus d’heures qu’il n’en coûte. Au Maroc, l’heure de travail est moins chère qu’en Europe : il faut donc plus de volume pour l’amortir. Dans la plupart des petits entrepôts, un meilleur rangement rapporte avant un robot.
+## La formule
+Heures à économiser par mois = coût mensuel du robot ÷ coût d’une heure d’opérateur.
+Avec une heure à {{H}} DH, notre hypothèse de calcul :
+|Coût mensuel du robot|Heures à économiser|Soit, à 191 heures par mois|
+|8 000 DH|{{8000/H}} heures|{{8000/H/191}} poste|
+|15 000 DH|{{15000/H}} heures|{{15000/H/191}} poste|
+|25 000 DH|{{25000/H}} heures|{{25000/H/191}} poste|
+Les coûts mensuels sont des exemples. Incluez la location ou l’amortissement, la maintenance, le logiciel et l’intégration.
+## Ce que montre un cas européen
+Un éditeur de logiciels publie un scénario avec 25 robots mobiles : 450 000 € de robots, mais 650 000 € d’investissement total avec l’intégration et les licences. Le retour est estimé à environ 3,6 ans, dans un entrepôt de 15 000 m² qui traite 12 000 lignes par jour. Deux leçons : le robot ne représente qu’une partie du budget, et le volume est élevé.
+## Où en est le Maroc
+La robotique est installée dans l’automobile et l’aéronautique. La logistique interne figure parmi les secteurs jugés prometteurs par un intégrateur marocain. La location et les projets pilotes commencent à intéresser les PME.
+## Ce qu’il faut faire avant
+1. **Mesurer** : combien de minutes pour marcher, chercher, prendre, emballer ?
+2. **Ranger** : placez les articles les plus vendus près de l’expédition. Voir [le classement ABC](@stock-rotation-abc-affectation-emplacements).
+3. **Regrouper** : préparez plusieurs commandes dans la même tournée.
+4. **Scanner** : supprimez le papier et la double saisie.
+5. **Mécaniser simplement** : convoyeur à rouleaux, table à bonne hauteur, transpalette électrique.
+Exemple : 4 préparateurs qui gagnent chacun 45 minutes par jour grâce au rangement économisent {{4*0.75*26}} heures sur 26 jours, soit {{4*0.75*26*H}} DH par mois, sans machine.
+## Quand le robot devient sérieux
+- un volume stable, sur deux ou trois équipes ;
+- de longues distances répétées ;
+- un sol plat, un bon réseau sans fil, des emplacements bien étiquetés ;
+- des difficultés réelles à recruter ;
+- des charges lourdes ou un risque d’accident.
+Travailler en trois équipes change beaucoup le calcul : la même machine sert trois fois plus.
+? Combien coûte un robot d’entrepôt ?
+= Le prix dépend du modèle et de l’intégration. Dans le scénario cité, 25 robots coûtent 450 000 €, soit 18 000 € pièce avant intégration.
+? Peut-on louer des robots ?
+= Oui, certains fournisseurs louent au mois ou à l’usage. Comparez avec les heures réellement économisées.
+? Le robot supprime-t-il des emplois ?
+= Au Maroc, les professionnels du secteur décrivent surtout la reprise de tâches répétitives. Les opérateurs passent au contrôle et à l’emballage.
+
+@@ delais-paiement-loi-69-21-stock
+t: Délais de paiement et loi 69-21 : l’effet sur votre stock en 2027
+s: Loi 69-21 : délais de paiement et stock en 2027
+d: 60 jours par défaut, 120 au maximum, déclaration chaque trimestre : la loi 69-21 expliquée et le lien entre délai fournisseur, stock et trésorerie.
+c: actu
+k: loi 69-21 délais de paiement, amende retard paiement Maroc, délai paiement fournisseur 2027
+img: stockage
+src: delais
+r: rotation-stock-references-lentes,acompte-importateurs-3-pourcent-2027,facturation-electronique-maroc-logistique,cout-stockage-externalise-logistique
+---
+> La loi 69-21 fixe le paiement d’un fournisseur à 60 jours sans accord écrit, et à 120 jours au plus avec un accord. Depuis 2026, les entreprises concernées déclarent chaque trimestre. Conséquence : un stock qui met plus de temps à se vendre que votre délai de paiement est financé par vous.
+## Les règles en bref
+|Point|Règle|
+|Entreprises visées|chiffre d’affaires hors taxes supérieur à 2 millions de DH|
+|Sans accord|60 jours à compter de la facturation|
+|Avec accord|120 jours au maximum|
+|Secteurs avec décret|jusqu’à 180 jours|
+|Déclaration|chaque trimestre, avant la fin du mois suivant|
+|Amende de retard|taux directeur, plus 0,85 % par mois supplémentaire|
+Le taux directeur est de 2,25 %. Même sans retard, la déclaration est à déposer. Faites confirmer votre cas par votre comptable.
+## Exemple d’amende
+Une facture de 100 000 DH TTC est payée avec un peu plus de deux mois de retard, donc trois mois entamés. Premier mois : 2,25 %. Deux mois suivants : 0,85 % chacun. Total : 3,95 %, soit {{100000*0.0395}} DH. L’amende va au Trésor, pas au fournisseur.
+## Le lien avec le stock
+Comparez deux durées :
+- **Durée de stock** : stock moyen ÷ coût des ventes par jour.
+- **Délai fournisseur** : le nombre de jours avant paiement.
+Exemple : 900 000 DH de stock et 10 000 DH de ventes au prix d’achat par jour donnent {{900000/10000}} jours de stock. Avec un paiement à 60 jours, vous financez 30 jours, soit {{30*10000}} DH de trésorerie.
+## Cinq actions
+1. Classez vos références par durée de stock et traitez les plus lentes.
+2. Commandez moins à la fois et plus souvent quand le fournisseur est local.
+3. Négociez un accord écrit si vous avez besoin de plus de 60 jours.
+4. Faites valider les réceptions le jour même : une facture bloquée par un écart de quantité avance vers le retard.
+5. Vendez vite les fins de série au lieu de payer leur stockage.
+## Le rôle du prestataire logistique
+Le bon de réception daté est votre preuve en cas de désaccord sur une quantité. Demandez un rapport de réception avec les écarts, les photos et l’heure. Il permet au service comptable de payer la bonne somme à temps.
+? Une petite entreprise est-elle concernée par la loi 69-21 ?
+= Oui, si son chiffre d’affaires annuel hors taxes dépasse 2 millions de dirhams.
+? Un litige sur la livraison suspend-il l’amende ?
+= Selon le cabinet cité en source, l’amende est suspendue quand le litige est porté en justice. Un simple désaccord ne suffit pas.
+? Peut-on convenir de 150 jours ?
+= Non, sauf secteur couvert par un décret. L’accord entre partenaires est limité à 120 jours.
+
+@@ paiement-en-ligne-maroc-ecommerce-cod
+t: Paiement en ligne au Maroc : les chiffres 2025 et l’effet sur la livraison
+s: Paiement en ligne au Maroc : chiffres et effet sur le COD
+d: 44,8 millions de paiements en ligne en 2025 pour 12,1 milliards de DH. Ce que cela change pour les commandes, les retours et la trésorerie d’une boutique.
+c: actu
+k: paiement en ligne Maroc chiffres, e-commerce Maroc 2026, paiement carte ou COD Maroc
+img: preparation
+src: bamcartes,bamrapport,interchange,lf27
+r: paiement-livraison-retours-cod-maroc,encaissement-cod-reversement-maroc,prix-fulfillment-maroc-dh,confirmation-commandes-cod-maroc
+---
+> Les Marocains ont réalisé 44,8 millions de paiements en ligne par carte en 2025, pour 12,1 milliards de dirhams. C’est 16 % d’opérations de plus qu’en 2024. Pour une boutique, chaque commande payée d’avance évite un refus à la porte. Le bon objectif n’est pas de supprimer le paiement à la livraison, mais de réduire sa part.
+## La progression en chiffres
+|Année|Paiements en ligne|Montant|
+|2021|19,9 millions|7,3 milliards de DH|
+|2023|32,1 millions|9,9 milliards de DH|
+|2024|38,5 millions|11 milliards de DH|
+|2025|44,8 millions|12,1 milliards de DH|
+Le montant moyen est d’environ {{12127/44.8}} DH par paiement en 2025. Ces chiffres incluent les factures et services publics payés en ligne, pas seulement les achats en boutique.
+## Deux mesures favorables aux commerçants
+- **Commission plafonnée.** Depuis le 1er octobre 2026, les frais d’interchange sont limités à 0,50 %, contre 0,65 % avant. Ils ne sont qu’une partie de votre commission : redemandez un prix à votre prestataire de paiement.
+- **Avantage fiscal.** La loi de finances 2027 accorde jusqu’à fin 2031 un abattement de 50 % sur la base imposable liée aux encaissements électroniques. Il vise les personnes physiques sous certains régimes, dont l’auto-entrepreneur.
+## Combien coûte un refus
+Prenons 100 commandes au tarif d’exemple Tecxodus de {{V}} DH par livraison.
+|Mode|Colis refusés|Livraisons payées pour rien|
+|Paiement à la livraison, 25 % de refus|25|{{25*V}} DH|
+|Paiement en ligne, 5 % de refus|5|{{5*V}} DH|
+Les taux de refus sont des hypothèses. Remplacez-les par les vôtres. Ajoutez le contrôle du retour, environ {{H/25}} à {{H/12}} DH par colis.
+## Convertir sans brusquer
+1. Proposez les deux modes, avec un petit avantage pour la carte.
+2. Affichez le délai, la politique de retour et un numéro joignable.
+3. Demandez un acompte sur les produits chers ou personnalisés.
+4. Confirmez par message avant de préparer un colis à payer à la livraison.
+5. Suivez le taux de refus par ville et par produit.
+## Ce que l’entrepôt doit savoir
+Le mode de paiement doit figurer sur la commande transmise. Une commande déjà payée peut partir tout de suite. Une commande à encaisser attend sa confirmation. Ce simple tri évite de préparer pour rien.
+? Quelle part des paiements par carte se fait en ligne ?
+= 20 % en nombre et 17 % en valeur en 2025, selon Bank Al-Maghrib.
+? Faut-il arrêter le paiement à la livraison au Maroc ?
+= Non, une partie de vos clients y tient. Réduisez surtout les refus, par la confirmation et un avantage au paiement en ligne.
+? Le paiement en ligne supprime-t-il les retours ?
+= Non. Le client peut toujours renvoyer un article. Il réduit surtout les refus au moment de la livraison.
+
+@@ zones-logistiques-casablanca-2026
+t: Zones logistiques autour de Casablanca : la carte fin 2026
+s: Zones logistiques de Casablanca : la carte fin 2026
+d: Zenata, Oulad Saleh, Nouaceur, Aïn Sebaâ : l’avancement des zones logistiques autour de Casablanca et les critères pour choisir où placer son stock.
+c: actu
+k: zone logistique Casablanca, Oulad Saleh, Zenata logistique, entrepôt Nouaceur
+img: stockage
+src: amdl,hubmaroc
+r: entreposage-ain-sebaa-casablanca,zone-industrielle-logistique-casablanca,nador-west-med-importateurs-maroc,entrepot-propre-ou-3pl-cout
+---
+> Le Maroc vise 750 hectares de zones logistiques en 2028 et en compte environ 500 en cours de développement, à différents stades. Autour de Casablanca, les projets se partagent entre Zenata au nord et Nouaceur au sud. Pour une PME, le bon choix dépend moins de la zone neuve que de l’endroit où vont ses camions.
+## Les projets à connaître
+|Zone|Situation|État annoncé en 2026|
+|Zenata|nord de Casablanca|développement en cours, tournée vers le commerce extérieur|
+|Oulad Saleh|Nouaceur, au sud|environ 70 hectares, travaux avancés, pour la distribution nationale|
+|Nouvelle zone de Nouaceur|au sud|120 hectares programmés|
+|Aïn Sebaâ|nord-est de la ville|quartier industriel existant, proche du port|
+Hors de la région, Laqliaa, près d’Agadir, est entièrement commercialisée. Ras El Ma, près de Fès, est en travaux.
+## Choisir selon ses flux
+- **Vous importez par le port de Casablanca** : le nord-est, avec Aïn Sebaâ et Zenata, réduit le trajet du conteneur.
+- **Vous livrez surtout Marrakech, Agadir et le sud** : Nouaceur évite de traverser la ville.
+- **Vous livrez des clients en ville** : la distance au centre et les horaires d’accès des camions comptent plus que le loyer.
+- **Vous utilisez l’aérien** : la proximité de l’aéroport Mohammed V joue pour Nouaceur.
+## Le calcul à faire
+Prenez vos trajets d’un mois et comparez deux emplacements. Exemple : 60 trajets, 18 km de moins par trajet, cela fait {{60*18}} km évités. Avec un coût complet hypothétique de 8 DH par km, l’économie est de {{60*18*8}} DH par mois. Comparez ce montant à l’écart de loyer.
+## Zone neuve ou bâtiment existant ?
+Une plateforme neuve offre des quais, de la hauteur et un accès poids lourds. Elle demande souvent de grandes surfaces et un engagement long. Un bâtiment existant se visite et s’utilise tout de suite. Entre les deux, un prestataire 3PL permet de stocker à la palette sans signer de bail. Voir [entrepôt propre ou 3PL](@entrepot-propre-ou-3pl-cout).
+## Les points à vérifier sur place
+1. Accès des semi-remorques et aire de manœuvre.
+2. Nombre de quais et hauteur utile.
+3. Sécurité incendie et gardiennage.
+4. Horaires autorisés pour les camions.
+5. Transport du personnel, surtout pour les équipes de nuit.
+Tecxodus travaille à Aïn Sebaâ, au Softpark, dépôt A9, boulevard Al Bina.
+? Où se trouve la zone logistique d’Oulad Saleh ?
+= À Nouaceur, au sud de Casablanca. Elle couvre environ 70 hectares et vise la distribution des marchandises dans le pays.
+? Quel est l’objectif national ?
+= 750 hectares de zones logistiques à l’horizon 2028, dont environ 500 en développement mi-2026, selon l’AMDL.
+? Une PME peut-elle s’installer dans ces zones ?
+= Oui en principe, selon les surfaces proposées. Passer par un prestataire déjà installé demande moins d’engagement.

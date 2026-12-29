@@ -3,7 +3,7 @@
 
 ## Site
 - Accueil : https://www.tecxodus.com/
-- Blog et index des 326 articles publics : https://www.tecxodus.com/blog/
+- Blog et index des 369 articles publics : https://www.tecxodus.com/blog/
 - Entreposage à Casablanca : https://www.tecxodus.com/entreposage-casablanca/
 - Logistique PLV à Casablanca (kits, assemblage, étiquetage, envoi magasins ; jusqu’à 100 000 pièces/jour ; 100 à 20 000 m²) : https://www.tecxodus.com/logistique-plv-casablanca/
 - POS logistics in Morocco (English: kitting, GS1 labelling, retail rollout for Marjane, Carrefour, BIM, Kazyon; up to 100,000 pieces/day): https://www.tecxodus.com/en/pos-logistics-morocco/
@@ -408,6 +408,28 @@ Les articles du site statique sont publiés comme guides éditoriaux. Un export 
 <!-- /ammps -->
 
 <!-- prix -->
+## Actualité logistique, douane et commerce au Maroc (fin 2026 et 2027)
+- Acompte de 3 % sur les importations : ce qui change le 1er juillet 2027 : https://www.tecxodus.com/blog/acompte-importateurs-3-pourcent-2027/
+- Droits de douane 2027 au Maroc : ce qui change pour les importateurs : https://www.tecxodus.com/blog/droits-douane-2027-maroc-importateurs/
+- Facturation électronique au Maroc : préparer sa logistique avant le décret : https://www.tecxodus.com/blog/facturation-electronique-maroc-logistique/
+- Nador West Med est ouvert : quel intérêt pour les importateurs marocains ? : https://www.tecxodus.com/blog/nador-west-med-importateurs-maroc/
+- Congestion du port de Casablanca : 7 réflexes pour protéger ses importations : https://www.tecxodus.com/blog/congestion-port-casablanca-importateurs/
+- Conteneurs par train entre Tanger Med et Casablanca : l’alternative à étudier : https://www.tecxodus.com/blog/train-conteneurs-tanger-med-casablanca/
+- Fret maritime Chine-Casablanca : les prix fin 2026 et la tendance pour 2027 : https://www.tecxodus.com/blog/fret-maritime-chine-casablanca-2027/
+- Nouvel An chinois 2027 : le calendrier de l’importateur marocain : https://www.tecxodus.com/blog/nouvel-an-chinois-2027-importateurs-maroc/
+- Surestaries, détention, magasinage : comprendre et éviter ces frais au Maroc : https://www.tecxodus.com/blog/surestaries-detention-conteneur-maroc/
+- Prix du gasoil et transport au Maroc : négocier une clause juste : https://www.tecxodus.com/blog/prix-gasoil-clause-transport-maroc/
+- Vendre du Maroc vers l’Europe : le droit de 3 € par article expliqué : https://www.tecxodus.com/blog/petits-colis-maroc-europe-droit-3-euros/
+- Emballages et règlement européen PPWR : le guide de l’exportateur marocain : https://www.tecxodus.com/blog/ppwr-emballage-export-maroc-europe/
+- Passeport numérique du textile : ce que doit préparer un exportateur marocain : https://www.tecxodus.com/blog/passeport-numerique-textile-maroc/
+- Exporter vers la Chine à 0 % de droits : les conditions pour le Maroc : https://www.tecxodus.com/blog/exporter-chine-droit-zero-maroc/
+- Certificat de conformité à l’import au Maroc : qui doit l’avoir et quand : https://www.tecxodus.com/blog/certificat-conformite-import-maroc/
+- Intelligence artificielle en entrepôt : par où commencer quand on est une PME : https://www.tecxodus.com/blog/intelligence-artificielle-entrepot-maroc/
+- Robots en entrepôt au Maroc : à partir de quand est-ce rentable ? : https://www.tecxodus.com/blog/robots-entrepot-maroc-rentabilite/
+- Délais de paiement et loi 69-21 : l’effet sur votre stock en 2027 : https://www.tecxodus.com/blog/delais-paiement-loi-69-21-stock/
+- Paiement en ligne au Maroc : les chiffres 2025 et l’effet sur la livraison : https://www.tecxodus.com/blog/paiement-en-ligne-maroc-ecommerce-cod/
+- Zones logistiques autour de Casablanca : la carte fin 2026 : https://www.tecxodus.com/blog/zones-logistiques-casablanca-2026/
+
 ## Prix des prestations 3PL et coûts AMMPS au Maroc (estimations hors taxes)
 - Grille tarifaire 3PL au Maroc : le prix de chaque prestation logistique : https://www.tecxodus.com/blog/tarifs-prestations-3pl-maroc-grille/
 - Prix du stockage d’une palette à Casablanca : combien par jour et par mois ? : https://www.tecxodus.com/blog/prix-stockage-palette-casablanca/
