@@ -38,6 +38,12 @@ const inline = (s) => nb(esc(s))
   .replace(/\[([^\]]+)\]\(([@/])([^)]*)\)/g, (_, t, k, x) => `<a href="${k === '@' ? articleUrl(x) : `/${x}`}">${t}</a>`);
 const plain = (s) => nb(s.replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1'));
 
+// Price survey: one CSV source feeds the page tables and the public download.
+const CSV = read('editorial/services/barometre.csv').replace(/\r/g, '').trim().split('\n').map((l) => l.split(';'));
+const SOURCES = { 'maroctl.com': 'https://maroctl.com/logistique/stocks-et-supply-chain/location-dentrepot-comment-choisir/', 'transmartic.com': 'https://www.transmartic.com/blog/rentabilite-pme-transport-10-camions-au-maroc-pl-type-chiffre-2026', 'freshtrack.ma': 'https://www.freshtrack.ma/en/blog/road-transport-morocco/', 'zirax.ma': 'https://www.zirax.ma/transport-et-livraison-palettes/', 'cathedis.ma': 'https://cathedis.ma/nos-tarifs/', 'forcelog.ma': 'https://forcelog.ma/tarifs-colis/' };
+const sourceLinks = (s) => s.split(' et ').map((x) => (SOURCES[x] ? `<a href="${SOURCES[x]}" rel="noopener" target="_blank">${x}</a>` : x)).join(' et ');
+const priceTable = (group) => `<div class="bench-wrap"><table class="bench"><thead><tr><th>Prestation</th><th>Unité</th><th>Prix</th><th>Nature</th><th>Source</th></tr></thead><tbody>\n${CSV.filter((r0) => r0[0] === group).map(([, p, u, a, b, n, s]) => `<tr><td>${nb(p)}</td><td>${u}</td><td>${f(+a)}${a === b ? '' : ` à ${f(+b)}`}\u00a0DH</td><td>${n}</td><td>${sourceLinks(s)}</td></tr>`).join('\n')}\n</tbody></table></div>`;
+
 function body(src) {
   const lines = src.split('\n').map((l) => l.trim()).filter(Boolean);
   const out = [], faq = [];
@@ -46,6 +52,7 @@ function body(src) {
     const l = lines[i];
     const take = (re) => { const a = []; while (i < lines.length && re.test(lines[i])) a.push(lines[i++].replace(re, '')); i -= 1; return a; };
     if (l.startsWith('> ')) lead = l.slice(2);
+    else if (l.startsWith('!table ')) out.push(priceTable(l.slice(7)));
     else if (l.startsWith('## ')) out.push(`<h2>${inline(l.slice(3))}</h2>`);
     else if (l.startsWith('|')) {
       const rows = take(/^\|/).map((x) => x.replace(/\|$/, '').split('|').map(inline));
@@ -77,11 +84,12 @@ for (const p of pages) {
   const url = `${SITE}/${p.slug}/`;
   const imgs = p.img.split(','), alts = p.alt.split('|');
   const wa = `https://wa.me/212663449200?text=${encodeURIComponent(p.wa).replace(/'/g, '%27')}`;
+  const dataset = p.data && { '@type': 'Dataset', '@id': `${url}#dataset`, name: p.name, description: p.d, url, inLanguage: 'fr-MA', datePublished: DATE, dateModified: DATE, temporalCoverage: '2026-12', spatialCoverage: { '@type': 'Country', name: 'Maroc' }, license: 'https://creativecommons.org/licenses/by/4.0/', isAccessibleForFree: true, creator: { '@type': 'Organization', '@id': `${SITE}/#business`, name: 'Tecxodus', url: `${SITE}/` }, variableMeasured: ['Prix minimum en DH', 'Prix maximum en DH'], distribution: { '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: `${SITE}/data/prix-logistique-maroc.csv` } };
   const ld = { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'Service', '@id': `${url}#service`, name: p.name, serviceType: p.type, provider: { '@id': `${SITE}/#business` },
+    dataset || { '@type': 'Service', '@id': `${url}#service`, name: p.name, serviceType: p.type, provider: { '@id': `${SITE}/#business` },
       areaServed: /maroc/.test(p.slug) ? { '@type': 'Country', name: 'Maroc' } : { '@type': 'City', name: 'Casablanca' },
-      offers: p.offers.split('||').map((o) => { const [name, price, unitText] = o.split('|'); return { '@type': 'Offer', name, priceCurrency: 'MAD', priceSpecification: { '@type': 'UnitPriceSpecification', price: price.replace(',', '.'), priceCurrency: 'MAD', valueAddedTaxIncluded: false, unitText } }; }) },
-    { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: p.s, description: p.d, inLanguage: 'fr-MA', datePublished: DATE, dateModified: DATE, author: { '@id': `${SITE}/#youssef-b` }, about: { '@id': `${url}#service` }, breadcrumb: { '@id': `${url}#breadcrumb` }, primaryImageOfPage: `${SITE}/images/${photo(imgs[0])}.webp` },
+      offers: (p.offers ?? '').split('||').map((o) => { const [name, price, unitText] = o.split('|'); return { '@type': 'Offer', name, priceCurrency: 'MAD', priceSpecification: { '@type': 'UnitPriceSpecification', price: price.replace(',', '.'), priceCurrency: 'MAD', valueAddedTaxIncluded: false, unitText } }; }) },
+    { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: p.s, description: p.d, inLanguage: 'fr-MA', datePublished: DATE, dateModified: DATE, author: { '@id': `${SITE}/#youssef-b` }, about: { '@id': `${url}#${p.data ? 'dataset' : 'service'}` }, breadcrumb: { '@id': `${url}#breadcrumb` }, primaryImageOfPage: `${SITE}/images/${photo(imgs[0])}.webp` },
     { '@type': 'Person', '@id': `${SITE}/#youssef-b`, name: 'Youssef B.', jobTitle: 'Fondateur', worksFor: { '@id': `${SITE}/#business` } },
     { '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: p.faq.map(([q, a]) => ({ '@type': 'Question', name: plain(q), acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) },
     { '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Accueil', item: `${SITE}/` }, { '@type': 'ListItem', position: 2, name: p.name, item: url }] },
@@ -136,6 +144,9 @@ ${footer}
   fs.mkdirSync(at(p.slug), { recursive: true });
   fs.writeFileSync(at(`${p.slug}/index.html`), html);
 }
+
+fs.mkdirSync(at('data'), { recursive: true });
+fs.writeFileSync(at('data/prix-logistique-maroc.csv'), `\ufeff${[[...CSV[0], 'date_releve'], ...CSV.slice(1).map((x) => [...x, DATE])].map((x) => x.join(';')).join('\n')}\n`);
 
 // Sitemap entries (idempotent).
 let map = read('sitemap-main.xml');

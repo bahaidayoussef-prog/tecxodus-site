@@ -269,3 +269,50 @@ L’entrepôt se trouve à Aïn Sebaâ, à Casablanca. Chaque client dispose d�
 = Oui. Demandez s’il existe un minimum mensuel et comparez le total au temps que votre équipe passe déjà à ranger, préparer et expédier.
 ? Peut-on externaliser seulement le stockage ?
 = Oui. Vous pouvez confier un débord ou un arrivage, puis ajouter la préparation ou la livraison plus tard.
+
+@@ barometre-prix-logistique-maroc
+name: Baromètre des prix logistiques au Maroc
+tag: Baromètre · Prix · Logistique au Maroc
+h1: Baromètre des prix logistiques au Maroc : stockage, préparation, colis, transport
+s: Prix de la logistique au Maroc : baromètre 2026-2027 | Tecxodus
+d: Prix de la logistique au Maroc en DH : stockage à la palette, loyer d’entrepôt, préparation, colis, transport de palettes. Sources, dates et fichier CSV.
+leadHero: 27 prix relevés fin décembre 2026, avec leur source. Données téléchargeables et réutilisables librement en citant Tecxodus.
+img: stockage,expedition
+alt: Palettes stockées dans un entrepôt à Casablanca|Marchandises prêtes à partir
+wa: Bonjour Tecxodus, j’ai une question sur le baromètre des prix logistiques.
+kpi: {{S}} DH|stockage d’une palette par jour||20–84 DH|loyer d’entrepôt par m² et par mois||20–35 DH|livraison d’un colis||250–600 DH|une palette de 500 kg au départ de Casablanca
+type: Relevé des prix de la logistique au Maroc
+data: 1
+rel: tarifs-prestations-3pl-maroc-grille,prix-stockage-palette-casablanca,prix-preparation-commandes-b2b-maroc,prix-fulfillment-maroc-dh,entrepot-propre-ou-3pl-cout,exemple-prix-complet-prestation-3pl
+---
+> Au Maroc, fin décembre 2026, le stockage d’une palette avec service coûte environ {{S}} DH par jour, la préparation d’une ligne de commande {{L}} DH et la livraison d’un colis de 20 à 35 DH. Une palette de 500 kg au départ de Casablanca coûte de 250 DH vers Rabat à 600 DH vers Agadir. Les loyers d’entrepôt vont de 20 à 84 DH par m² et par mois.
+## Prix du stockage et loyers d’entrepôt
+Le stockage d’une palette coûte environ {{S*30}} DH par mois chez Tecxodus. Un entrepôt loué se paie au m², avec 15 à 25 % de charges en plus.
+!table stockage
+## Prix des opérations en entrepôt
+Le prix d’une opération dépend surtout de la cadence. Ces tarifs partent d’une heure d’opérateur à {{H}} DH et d’une heure de cariste avec chariot à {{C}} DH, hors taxes.
+!table operations
+## Prix de la livraison d’un colis
+Les transporteurs relevés demandent 20 DH dans Casablanca et 35 DH vers Agadir. Tecxodus applique un tarif d’exemple unique de {{V}} DH partout au Maroc.
+!table colis
+## Prix du transport de palettes et de camions
+Une palette seule coûte plus cher qu’une palette dans un camion plein. La [page transport et distribution](/transport-distribution-maroc/) donne la grille complète, avec Fès et les palettes de 1 000 kg.
+!table transport
+## Comment lire ces chiffres
+- **Tarif Tecxodus :** prix d’exemple hors taxes de notre entreprise, confirmé au devis. Tecxodus vend ces prestations : comparez-les avec d’autres offres.
+- **Prix publié :** montant affiché par un autre site, repris tel quel. Le site ne précise pas toujours si la TVA est comprise.
+- **Annonces relevées :** loyers demandés dans quelques annonces, pas une moyenne du marché.
+Ce relevé n’est pas une statistique officielle. L’échantillon est petit, et un prix réel dépend du produit, du volume, de la durée et de la date.
+## Télécharger et citer les données
+Le tableau complet est disponible en CSV : [prix-logistique-maroc.csv](/data/prix-logistique-maroc.csv). Vous pouvez le reprendre dans un article, une étude ou un cours sous licence CC BY 4.0.
+Citation proposée : « Tecxodus, Baromètre des prix logistiques au Maroc, décembre 2026 ».
+? Combien coûte le stockage d’une palette au Maroc ?
+= Environ {{S}} DH hors taxes par jour, soit {{S*30}} DH par mois, au tarif d’exemple Tecxodus à Casablanca. Les entrées et sorties s’ajoutent, à {{C/12}} à {{C/8}} DH par palette.
+? Quel est le loyer d’un entrepôt au Maroc ?
+= De 55 à 80 DH par m² et par mois en classe A à Casablanca et Tanger, de 40 à 60 DH en classe B et de 20 à 35 DH en classe C, selon le guide maroctl.com.
+? Combien coûte l’envoi d’un colis au Maroc ?
+= Deux transporteurs affichent 20 DH dans Casablanca et 35 DH vers Agadir. Chez Tecxodus, le tarif d’exemple est de {{V}} DH partout au Maroc.
+? Quel est le prix du transport au kilomètre au Maroc ?
+= Un éditeur de logiciels de transport publie 11 à 14 DH hors taxes par kilomètre pour un porteur de 19 t et 13 à 17 DH pour une semi-remorque, en 2026.
+? Combien coûte un prestataire 3PL au Maroc ?
+= Pour 40 palettes en stock, un conteneur par mois et 480 lignes préparées, notre exemple donne {{17.5*H+24*C/10+40*30*S+480*L+30*C/10+1000*H/250}} DH par mois hors transport.

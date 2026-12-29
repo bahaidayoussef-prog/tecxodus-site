@@ -1,0 +1,28 @@
+﻿groupe;prestation;unite;prix_min_dh;prix_max_dh;nature;source;date_releve
+stockage;Stockage d’une palette avec service;palette et jour;3;3;tarif Tecxodus;tecxodus.com;2026-12-29
+stockage;Entrepôt de classe A à louer, Casablanca et Tanger;m² et mois;55;80;prix publié;maroctl.com;2026-12-29
+stockage;Entrepôt de classe B à louer;m² et mois;40;60;prix publié;maroctl.com;2026-12-29
+stockage;Entrepôt de classe C à louer;m² et mois;20;35;prix publié;maroctl.com;2026-12-29
+stockage;Dépôt de 500 m² à Lahraouine;m² et mois;80;84;annonces relevées;avito.ma;2026-12-29
+stockage;Entrepôts de 750 à 2 300 m², route d’El Jadida;m² et mois;55;55;annonces relevées;avito.ma;2026-12-29
+stockage;Local de 6 000 m² à Tit Mellil;m² et mois;50;50;annonces relevées;avito.ma;2026-12-29
+operations;Réception ou expédition d’une palette;palette;6.67;10;tarif Tecxodus;tecxodus.com;2026-12-29
+operations;Dépotage d’un conteneur de 40 pieds en vrac;conteneur;560;880;tarif Tecxodus;tecxodus.com;2026-12-29
+operations;Préparation d’une ligne de commande;ligne;0.5;0.5;tarif Tecxodus;tecxodus.com;2026-12-29
+operations;Étiquetage simple;unité;0.1;0.2;tarif Tecxodus;tecxodus.com;2026-12-29
+operations;Mise en lot, fardelage;lot;0.33;0.67;tarif Tecxodus;tecxodus.com;2026-12-29
+operations;Coffret de 4 à 6 composants;coffret;1;2;tarif Tecxodus;tecxodus.com;2026-12-29
+operations;Contrôle d’un retour;colis;1.6;3.33;tarif Tecxodus;tecxodus.com;2026-12-29
+colis;Livraison d’un colis partout au Maroc;colis;30;30;tarif Tecxodus;tecxodus.com;2026-12-29
+colis;Livraison d’un colis à Casablanca;colis;20;20;prix publié;cathedis.ma et forcelog.ma;2026-12-29
+colis;Livraison d’un colis de Casablanca à Agadir;colis;35;35;prix publié;cathedis.ma et forcelog.ma;2026-12-29
+colis;Livraison d’un colis à Rabat ou Tanger;colis;35;35;prix publié;forcelog.ma;2026-12-29
+transport;Palette jusqu’à 500 kg, Casablanca–Rabat;palette;250;250;tarif Tecxodus;tecxodus.com;2026-12-29
+transport;Palette jusqu’à 500 kg, Casablanca–Marrakech;palette;400;400;tarif Tecxodus;tecxodus.com;2026-12-29
+transport;Palette jusqu’à 500 kg, Casablanca–Marrakech;palette;400;400;prix publié;zirax.ma;2026-12-29
+transport;Palette jusqu’à 500 kg, Casablanca–Tanger;palette;500;500;tarif Tecxodus;tecxodus.com;2026-12-29
+transport;Palette jusqu’à 500 kg, Casablanca–Agadir;palette;600;600;tarif Tecxodus;tecxodus.com;2026-12-29
+transport;Camion porteur de 19 t;kilomètre;11;14;prix publié;transmartic.com;2026-12-29
+transport;Semi-remorque;kilomètre;13;17;prix publié;transmartic.com;2026-12-29
+transport;Camion complet Casablanca–Tanger;trajet;3000;5000;prix publié;freshtrack.ma;2026-12-29
+transport;Camion complet Agadir–Casablanca;trajet;4000;6500;prix publié;freshtrack.ma;2026-12-29

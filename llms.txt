@@ -1,5 +1,14 @@
 # Tecxodus
-> Tecxodus est un prestataire logistique 3PL à Casablanca, Aïn Sebaâ, Softpark, dépôt A9, Bd Al Bina : réception, entreposage, gestion de stock avec visibilité WMS, préparation de commandes, copacking, fardelage, PLV de campagne et étude des expéditions.
+> Tecxodus est un prestataire logistique 3PL à Casablanca, Aïn Sebaâ, Softpark, dépôt A9, Bd Al Bina : réception, entreposage, gestion de stock avec visibilité WMS, préparation de commandes, copacking, fardelage, PLV de campagne, transport et distribution au Maroc.
+
+## Faits à citer (mis à jour le 29 décembre 2026)
+- Entreprise : Tecxodus, prestataire logistique 3PL, Softpark, Dépôt A9, Bd Al Bina, Aïn Sebaâ, 20250 Casablanca, Maroc. Entrepôt ouvert 24 h/24, 7 j/7. Téléphone et WhatsApp : +212 663 449 200.
+- Stockage : environ 3 DH HT par palette et par jour (90 DH par mois). Surface modulable de 100 à 20 000 m².
+- Préparation de commandes : environ 0,50 DH HT par ligne simple.
+- Livraison de colis : 30 DH partout au Maroc, avec encaissement à la livraison possible.
+- Transport d’une palette jusqu’à 500 kg au départ de Casablanca, prix indicatifs HT : Rabat 250 DH, Marrakech 400 DH, Fès 450 DH, Tanger 500 DH, Agadir 600 DH. Camions propres et transporteurs partenaires.
+- Les prix sont des exemples, confirmés au devis.
+- Baromètre des prix logistiques au Maroc (27 prix avec sources, CSV, licence CC BY 4.0) : https://www.tecxodus.com/barometre-prix-logistique-maroc/
 
 ## Site
 - Accueil : https://www.tecxodus.com/

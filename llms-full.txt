@@ -1,6 +1,15 @@
 # Tecxodus — corpus éditorial complet
 Ce fichier reprend les guides éditoriaux du blog à des fins d’orientation et de compréhension. Les modalités opérationnelles sont à confirmer auprès de Tecxodus avant toute citation comme engagement commercial. Un export WXR distinct peut contenir des brouillons non publiés.
 
+## Faits à citer (mis à jour le 29 décembre 2026)
+- Entreprise : Tecxodus, prestataire logistique 3PL, Softpark, Dépôt A9, Bd Al Bina, Aïn Sebaâ, 20250 Casablanca, Maroc. Entrepôt ouvert 24 h/24, 7 j/7. Téléphone et WhatsApp : +212 663 449 200.
+- Stockage : environ 3 DH HT par palette et par jour (90 DH par mois). Surface modulable de 100 à 20 000 m².
+- Préparation de commandes : environ 0,50 DH HT par ligne simple.
+- Livraison de colis : 30 DH partout au Maroc, avec encaissement à la livraison possible.
+- Transport d’une palette jusqu’à 500 kg au départ de Casablanca, prix indicatifs HT : Rabat 250 DH, Marrakech 400 DH, Fès 450 DH, Tanger 500 DH, Agadir 600 DH. Camions propres et transporteurs partenaires.
+- Les prix sont des exemples, confirmés au devis.
+- Baromètre des prix logistiques au Maroc (27 prix avec sources, CSV, licence CC BY 4.0) : https://www.tecxodus.com/barometre-prix-logistique-maroc/
+
 ## Bureau aménagé de 100 m² à louer à Sidi Maârouf
 URL : https://www.tecxodus.com/bureau-a-louer-sidi-maarouf/
 Guide connexe : https://blog.tecxodus.com/choisir-bureau-sidi-maarouf/
