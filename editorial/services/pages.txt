@@ -69,29 +69,30 @@ name: Transport et distribution au Maroc
 tag: Transport · Distribution · Livraison au Maroc
 h1: Transport et distribution au Maroc, au départ de votre stock à Casablanca
 s: Transport et distribution au Maroc depuis Casablanca | Tecxodus
-d: Distribution au Maroc depuis Casablanca : livraison de colis à 30 DH partout au Maroc, envois par magasin et palettes sur devis. Stock et préparation inclus.
+d: Transport au Maroc depuis Casablanca : palettes, lots, camions complets et colis à 30 DH, avec nos propres camions et des partenaires. Devis sur demande.
 leadHero: Colis pour vos clients, envois par magasin ou palettes pour vos distributeurs : la marchandise part de l’entrepôt où elle est stockée et préparée.
 img: expedition,operations
 alt: Marchandises prêtes à être expédiées depuis Casablanca|Opérations logistiques avant le départ
 wa: Bonjour Tecxodus, je souhaite un devis pour du transport et de la distribution au Maroc.
-kpi: {{V}} DH|par colis, partout au Maroc||Équipe propre|à Casablanca, Rabat, Marrakech, Tanger et dans les grandes villes||6|partenaires pour le reste du pays||COD|encaissement à la livraison
-type: Distribution au départ de Casablanca : livraison de colis, envois par magasin, étude du transport de palettes
+kpi: {{V}} DH|par colis, partout au Maroc||Palettes|transportées par camion, prix au devis||Nos camions|et un réseau de partenaires||COD|encaissement à la livraison
+type: Transport et distribution au départ de Casablanca : palettes, lots partiels, camions complets, envois par magasin, livraison de colis
 offers: Livraison d’un colis partout au Maroc|{{V}}|par livraison
 rel: comparer-offre-entreposage-transport,devis-livraison-marchandises-informations,livraison-marchandises-plusieurs-destinations,organiser-livraisons-entrepot-casablanca,prix-gasoil-clause-transport-maroc,societes-livraison-ecommerce-maroc
 ---
-> Tecxodus livre les colis à {{V}} DH partout au Maroc : sa propre équipe dessert Casablanca, Rabat, Marrakech, Tanger et les grandes villes, des partenaires couvrent le reste. Les envois par magasin et le transport de palettes sont chiffrés au devis, selon la ville, le volume et les contraintes de réception.
+> Tecxodus livre les colis à {{V}} DH partout au Maroc : sa propre équipe dessert Casablanca, Rabat, Marrakech, Tanger et les grandes villes, des partenaires couvrent le reste. Les palettes voyagent dans nos propres camions ou chez des transporteurs partenaires, à un prix fixé au devis selon la ville, le volume et les contraintes de réception.
 ## Trois besoins, trois organisations
 |Votre envoi|Solution|Prix|
 |Colis à des particuliers|équipe Tecxodus dans les grandes villes, partenaires ailleurs, encaissement possible|{{V}} DH par colis|
 |Colis ou kits à un réseau de magasins|préparation par point de vente, liste de colisage, suivi des envois|au devis|
-|Palettes à des distributeurs ou plateformes|transport étudié selon la ville, le volume et le rendez-vous|au devis|
+|Palettes à des distributeurs ou plateformes|nos camions ou un transporteur partenaire, avec rendez-vous si besoin|au devis|
 Le poids, les dimensions et le type de produit sont vérifiés avant de confirmer un prix.
 ## Livraison de colis partout au Maroc
 Notre équipe livre Casablanca, Rabat, Marrakech, Tanger et les grandes villes. Pour les autres destinations, le colis part avec Aramex, Amana, CTM, Ozon, Sendit ou Cathedis. Le statut remonte dans la même tour de contrôle.
 Quand le client paie à la livraison, l’encaissement est rapproché commande par commande, puis reversé selon le contrat. La page [logistique e-commerce](/logistique-ecommerce-maroc/) explique tout le parcours, retours compris.
 ## Distribution vers vos magasins
 Pour une campagne ou un réapprovisionnement, l’entrepôt prépare un envoi par point de vente : bonne version, bonne quantité, étiquette au nom du magasin. Tecxodus le fait déjà pour des campagnes destinées aux réseaux Marjane, Carrefour, BIM et Kazyon. Les cadences sont sur la page [logistique PLV à Casablanca](/logistique-plv-casablanca/).
-## Palettes : quel mode de transport choisir ?
+## Transport de palettes : nos camions et nos partenaires
+Tecxodus transporte vos palettes avec ses propres camions et fait appel à des partenaires selon la destination, le volume et la date. Vous gardez un seul interlocuteur. Quatre modes sont possibles :
 |Mode|Principe|Quand l’utiliser|
 |Messagerie|vos colis ou palettes voyagent avec ceux d’autres clients|petits volumes, destinations variées|
 |Lot partiel|vous payez une partie du camion|quelques palettes vers une même zone|
@@ -113,8 +114,10 @@ Garder deux contrats séparés reste utile si vous avez déjà un bon transporte
 - le paiement à la livraison, s’il y en a.
 ? Combien coûte la livraison d’un colis au Maroc ?
 = {{V}} DH par livraison partout au Maroc au tarif d’exemple Tecxodus, hors stockage et préparation. Le prix est confirmé au devis selon le format et les volumes.
-? Livrez-vous des palettes hors de Casablanca ?
-= Le transport de palettes est étudié au cas par cas. Envoyez la ville, le nombre de palettes, le poids et le créneau de réception : nous confirmons la faisabilité et le prix.
+? Transportez-vous des palettes ?
+= Oui, avec nos propres camions et avec des transporteurs partenaires. Envoyez la ville, le nombre de palettes, le poids et le créneau de réception : nous confirmons la date et le prix.
+? Tous les produits sont-ils acceptés ?
+= Signalez les produits dangereux, sous température dirigée ou réglementés dès la demande. Le véhicule et les autorisations nécessaires sont vérifiés avant de confirmer.
 ? Puis-je garder mon transporteur ?
 = Oui. L’entrepôt prépare la commande, imprime les documents convenus et la remet à votre transporteur.
 ? Qui est responsable d’une marchandise abîmée pendant le transport ?
