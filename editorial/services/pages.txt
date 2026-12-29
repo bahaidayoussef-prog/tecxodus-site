@@ -1,0 +1,257 @@
+@@ preparation-de-commandes-casablanca
+name: Préparation de commandes à Casablanca
+tag: Préparation de commandes · Picking · Casablanca
+h1: Préparation de commandes à Casablanca, pour vos clients pros et vos ventes en ligne
+s: Préparation de commandes à Casablanca : prix, B2B | Tecxodus
+d: Préparation de commandes à Casablanca : picking, contrôle, emballage, étiquetage et expédition. Dès 0,50 DH par ligne, suivi WMS, B2B et e-commerce.
+leadHero: Vous envoyez les commandes, nous prélevons, contrôlons, emballons et étiquetons à Aïn Sebaâ. Vous suivez l’avancement dans votre accès WMS.
+img: preparation,expedition
+alt: Préparation de commandes dans l’entrepôt|Zone d’expédition des commandes préparées
+wa: Bonjour Tecxodus, je souhaite un devis pour de la préparation de commandes.
+kpi: {{L}} DH|par ligne de commande||{{S}} DH|par palette et par jour de stockage||1 000 000|commandes par an : capacité de traitement||WMS|accès client au stock et aux préparations
+type: Préparation de commandes : picking, contrôle, emballage, étiquetage, mise à disposition
+offers: Préparation de commande|{{L}}|par ligne de commande||Stockage|{{S}}|par palette et par jour
+rel: pick-and-pack-maroc-entrepot,prix-preparation-commandes-b2b-maroc,preparation-commandes-gms,reduire-erreurs-preparation,sla-preparation-commandes,preparation-commandes-fulfillment-difference
+---
+> La préparation de commandes consiste à prélever les articles en stock, les contrôler, les emballer et les remettre au transport. Chez Tecxodus, à Casablanca, une ligne simple coûte environ {{L}} DH hors taxes. Dix cartons du même article comptent pour une seule ligne, avec un complément possible au-delà d’un seuil fixé au devis.
+## Ce que nous prenons en charge
+- **Prélèvement :** à l’article, au carton ou à la palette, commande par commande ou par lot.
+- **Contrôle :** référence, quantité, lot ou date limite quand votre produit le demande.
+- **Emballage :** carton, calage et documents selon vos consignes.
+- **Étiquetage :** étiquette transport, étiquette logistique GS1 ou code-barres produit.
+- **Kits et coffrets :** assemblage avant expédition, promotions et lots.
+- **Expédition :** remise au transporteur, ou [livraison organisée par Tecxodus](/transport-distribution-maroc/).
+## Commandes professionnelles ou commandes en ligne
+|Point à régler|Clients professionnels|Boutique en ligne|
+|Contenu type|cartons et palettes, plusieurs références|un à trois articles|
+|Arrivée des commandes|fichier ou ERP, souvent la veille|flux continu depuis la boutique|
+|Documents|bon de livraison, étiquettes au format du client|étiquette transport, facture|
+|Rendez-vous|jour et heure imposés par le magasin|créneau du livreur|
+|Point sensible|palette conforme, date minimale restante|vitesse, refus et retours|
+Pour la vente en ligne, la page [logistique e-commerce au Maroc](/logistique-ecommerce-maroc/) détaille la connexion à Shopify, YouCan, WooCommerce et Jumia, la livraison et l’encaissement.
+## Combien coûte la préparation de commandes ?
+|Opération|Prix approximatif hors taxes|
+|Ligne de commande simple|{{L}} DH|
+|Carton complet prélevé|{{H/200}} à {{H/120}} DH|
+|Palette complète|{{C/12}} à {{C/8}} DH|
+|Filmage d’une palette, film en plus|{{H/20}} à {{H/12}} DH|
+|Coffret de 4 à 6 composants|{{H/40}} à {{H/20}} DH|
+Exemple pour un distributeur qui expédie 80 commandes par mois, soit 640 lignes et 45 palettes :
+|Poste|Calcul|Montant|
+|Préparation|640 lignes × {{L}} DH|{{640*L}} DH|
+|Filmage|45 palettes × {{H/15}} DH|{{45*H/15}} DH|
+|Chargement|45 palettes × {{C/10}} DH|{{45*C/10}} DH|
+|**Total**||**{{640*L+45*H/15+45*C/10}} DH, soit {{(640*L+45*H/15+45*C/10)/80}} DH par commande**|
+Le stockage, les consommables et le transport s’ajoutent. Ces montants sont des exemples : le devis dépend du produit, du nombre d’unités par ligne et de vos contraintes. Le détail se trouve dans [le prix de la préparation B2B](@prix-preparation-commandes-b2b-maroc).
+## Comment démarrer
+1. **Vos données :** références, dimensions, commandes et lignes par mois, pics.
+2. **Vos règles :** heure limite, contrôle, emballage, substitutions, urgences.
+3. **Réception du stock :** comptage et création des emplacements.
+4. **Essai :** un lot de commandes réelles, avec relevé des erreurs et du temps passé.
+5. **Rythme normal :** suivi des délais et des écarts, ajustement avant les pics.
+## Ce qu’il faut nous envoyer pour un devis
+- le nombre de références et le stock moyen en palettes ou en cartons ;
+- les commandes et les lignes par mois, en moyenne et au plus haut ;
+- les unités ou cartons par ligne ;
+- le type d’emballage et d’étiquette ;
+- l’heure limite de commande et les villes à livrer.
+? Quel est le prix d’une préparation de commande à Casablanca ?
+= Environ {{L}} DH hors taxes par ligne simple. Une commande de trois références coûte donc environ {{3*L}} DH de préparation, avant emballage et transport.
+? Faut-il stocker chez vous pour faire préparer ses commandes ?
+= Pour une activité régulière, oui : le stock doit être sur place et compté dans le WMS. Une opération ponctuelle, comme des kits ou un réétiquetage, peut aussi être étudiée sur votre site.
+? Préparez-vous des commandes pour la grande distribution ?
+= Tecxodus prépare déjà des envois par magasin pour des campagnes destinées à Marjane, Carrefour, BIM et Kazyon. Transmettez le cahier des charges de l’enseigne : nous vérifions chaque exigence avant de chiffrer.
+? Comment suivre mes commandes ?
+= Votre accès WMS montre le stock et l’avancement des préparations. Les droits d’accès sont fixés au démarrage.
+
+@@ transport-distribution-maroc
+name: Transport et distribution au Maroc
+tag: Transport · Distribution · Livraison au Maroc
+h1: Transport et distribution au Maroc, au départ de votre stock à Casablanca
+s: Transport et distribution au Maroc depuis Casablanca | Tecxodus
+d: Distribution au Maroc depuis Casablanca : livraison de colis à 30 DH partout au Maroc, envois par magasin et palettes sur devis. Stock et préparation inclus.
+leadHero: Colis pour vos clients, envois par magasin ou palettes pour vos distributeurs : la marchandise part de l’entrepôt où elle est stockée et préparée.
+img: expedition,operations
+alt: Marchandises prêtes à être expédiées depuis Casablanca|Opérations logistiques avant le départ
+wa: Bonjour Tecxodus, je souhaite un devis pour du transport et de la distribution au Maroc.
+kpi: {{V}} DH|par colis, partout au Maroc||Équipe propre|à Casablanca, Rabat, Marrakech, Tanger et dans les grandes villes||6|partenaires pour le reste du pays||COD|encaissement à la livraison
+type: Distribution au départ de Casablanca : livraison de colis, envois par magasin, étude du transport de palettes
+offers: Livraison d’un colis partout au Maroc|{{V}}|par livraison
+rel: comparer-offre-entreposage-transport,devis-livraison-marchandises-informations,livraison-marchandises-plusieurs-destinations,organiser-livraisons-entrepot-casablanca,prix-gasoil-clause-transport-maroc,societes-livraison-ecommerce-maroc
+---
+> Tecxodus livre les colis à {{V}} DH partout au Maroc : sa propre équipe dessert Casablanca, Rabat, Marrakech, Tanger et les grandes villes, des partenaires couvrent le reste. Les envois par magasin et le transport de palettes sont chiffrés au devis, selon la ville, le volume et les contraintes de réception.
+## Trois besoins, trois organisations
+|Votre envoi|Solution|Prix|
+|Colis à des particuliers|équipe Tecxodus dans les grandes villes, partenaires ailleurs, encaissement possible|{{V}} DH par colis|
+|Colis ou kits à un réseau de magasins|préparation par point de vente, liste de colisage, suivi des envois|au devis|
+|Palettes à des distributeurs ou plateformes|transport étudié selon la ville, le volume et le rendez-vous|au devis|
+Le poids, les dimensions et le type de produit sont vérifiés avant de confirmer un prix.
+## Livraison de colis partout au Maroc
+Notre équipe livre Casablanca, Rabat, Marrakech, Tanger et les grandes villes. Pour les autres destinations, le colis part avec Aramex, Amana, CTM, Ozon, Sendit ou Cathedis. Le statut remonte dans la même tour de contrôle.
+Quand le client paie à la livraison, l’encaissement est rapproché commande par commande, puis reversé selon le contrat. La page [logistique e-commerce](/logistique-ecommerce-maroc/) explique tout le parcours, retours compris.
+## Distribution vers vos magasins
+Pour une campagne ou un réapprovisionnement, l’entrepôt prépare un envoi par point de vente : bonne version, bonne quantité, étiquette au nom du magasin. Tecxodus le fait déjà pour des campagnes destinées aux réseaux Marjane, Carrefour, BIM et Kazyon. Les cadences sont sur la page [logistique PLV à Casablanca](/logistique-plv-casablanca/).
+## Palettes : quel mode de transport choisir ?
+|Mode|Principe|Quand l’utiliser|
+|Messagerie|vos colis ou palettes voyagent avec ceux d’autres clients|petits volumes, destinations variées|
+|Lot partiel|vous payez une partie du camion|quelques palettes vers une même zone|
+|Camion complet|le véhicule vous est réservé|gros volume, une ou deux adresses|
+|Tournée|un véhicule, plusieurs arrêts|clients réguliers dans une même ville|
+Le remplissage décide du coût. Une semi-remorque de 13,60 m prend 33 palettes Europe au sol. Au même prix de camion, 11 palettes reviennent {{33/11}} fois plus cher chacune que 33. Regrouper deux départs par semaine en un seul est souvent la première économie.
+## Pourquoi partir de l’entrepôt où se trouve le stock
+- une seule date limite pour la commande, la préparation et le départ ;
+- pas de transfert entre un dépôt et un quai de transporteur ;
+- un seul interlocuteur quand un colis manque ;
+- des retours contrôlés puis remis en stock au même endroit.
+Garder deux contrats séparés reste utile si vous avez déjà un bon transporteur. Notre article [un seul prestataire ou deux](@prestataire-entreposage-transport) compare les deux choix.
+## Ce qu’il faut nous envoyer pour un devis
+- les villes livrées et la part de chacune ;
+- le nombre d’envois par semaine, en moyenne et au plus haut ;
+- le poids, les dimensions et le nombre de palettes ou de colis ;
+- les horaires et rendez-vous imposés par vos clients ;
+- la valeur de la marchandise et la preuve de livraison attendue ;
+- le paiement à la livraison, s’il y en a.
+? Combien coûte la livraison d’un colis au Maroc ?
+= {{V}} DH par livraison partout au Maroc au tarif d’exemple Tecxodus, hors stockage et préparation. Le prix est confirmé au devis selon le format et les volumes.
+? Livrez-vous des palettes hors de Casablanca ?
+= Le transport de palettes est étudié au cas par cas. Envoyez la ville, le nombre de palettes, le poids et le créneau de réception : nous confirmons la faisabilité et le prix.
+? Puis-je garder mon transporteur ?
+= Oui. L’entrepôt prépare la commande, imprime les documents convenus et la remet à votre transporteur.
+? Qui est responsable d’une marchandise abîmée pendant le transport ?
+= Cela dépend du contrat de transport et des réserves notées à la livraison. Faites préciser le plafond d’indemnisation et déclarez la valeur de la marchandise avant le départ.
+
+@@ entrepot-a-louer-casablanca
+name: Entrepôt à louer à Casablanca
+tag: Entrepôt à louer · Dépôt · Casablanca
+h1: Entrepôt à louer à Casablanca : loyers, zones, ou stockage à la palette
+s: Entrepôt à louer à Casablanca : prix au m² et zones | Tecxodus
+d: Entrepôt à louer à Casablanca : loyers relevés de 50 à 84 DH/m² par zone, coût réel d’un bail et stockage à 3 DH par palette et par jour, sans bail.
+leadHero: Avant de signer un bail, comparez trois choses : le loyer, le coût de l’équipe et du matériel, et le prix d’un stockage déjà équipé.
+img: stockage,entreposage
+alt: Rayonnages dans un entrepôt à Casablanca|Marchandises stockées en entrepôt
+wa: Bonjour Tecxodus, je cherche un espace de stockage à Casablanca.
+kpi: 50–84 DH|par m² et par mois, loyers relevés||15–25 %|de charges en plus du loyer||{{S}} DH|par palette et par jour, sans bail||100–20 000 m²|de surface modulable chez Tecxodus
+type: Stockage de marchandises à la palette avec service, solution de remplacement à la location d’un entrepôt
+offers: Stockage|{{S}}|par palette et par jour
+rel: entrepot-propre-ou-3pl-cout,prix-stockage-palette-casablanca,stock-debord-ponctuel-externaliser,calcul-surface-entrepot-zones,questions-visite-entrepot-logistique,entrepot-plateforme-logistique-centre-distribution
+src: 1
+---
+> À Casablanca, les annonces d’entrepôts que nous avons relevées fin décembre 2026 demandent de 50 à 84 DH par m² et par mois, avant charges, personnel et matériel. Tecxodus propose une autre solution à Aïn Sebaâ : du stockage avec service, à environ {{S}} DH hors taxes par palette et par jour.
+## Loyers relevés à Casablanca et autour
+|Zone|Surface|Loyer demandé|Par m² et par mois|
+|Lahraouine|500 m²|40 000 à 42 000 DH|80 à 84 DH|
+|Route d’El Jadida, Lissasfa extension|750, 1 500 et 2 300 m²|selon la surface|55 DH|
+|Casablanca, parc logistique avec quais|2 200 m²|130 000 DH affichés|55 à 59 DH|
+|Tit Mellil|6 000 m²|300 000 DH|50 DH|
+Ce sont des prix demandés dans quelques annonces, pas une moyenne du marché. Les petites surfaces y coûtent plus cher au m². Demandez toujours si le prix est hors taxes et si la mezzanine est comptée dans la surface.
+Un guide professionnel donne des repères proches : 55 à 80 DH pour la classe A, 40 à 60 DH pour la classe B et 20 à 35 DH pour les bâtiments anciens de classe C.
+## Bail ou stockage avec service : la différence
+|Point|Entrepôt loué|Stockage chez un prestataire|
+|Engagement|durée du bail, dépôt de garantie|durée fixée au contrat de prestation|
+|Vous payez|toute la surface, pleine ou vide|les palettes et les opérations|
+|Équipe et chariots|à votre charge|compris dans la prestation|
+|Logiciel de stock|à acheter|accès au WMS|
+|Accès au site|libre|selon les règles du prestataire|
+|Convient à|stock stable, production sur place|volume variable, démarrage, débord|
+## Le calcul pour 100 palettes
+|Solution|Ce qui est compté|Par mois|
+|Entrepôt de 300 m²|loyer à 50 DH, 20 % de charges, deux magasiniers au SMIG|{{r(300*50*1.2+2*191*SMIG*(1+CH))}} DH|
+|Stockage Tecxodus|100 palettes, 200 mouvements, 1 500 lignes préparées|{{100*S*30+200*C/10+1500*L}} DH|
+Le premier total ne compte ni rayonnage, ni chariot, ni logiciel. Avec ces hypothèses, l’entrepôt loué devient intéressant vers {{f((300*50*1.2+2*191*SMIG*(1+CH))/(30*S+2*C/10+15*L))}} palettes stables toute l’année. Le détail est dans [entrepôt en propre ou 3PL](@entrepot-propre-ou-3pl-cout).
+## Quelle zone choisir ?
+- **Aïn Sebaâ :** zone industrielle au nord-est, proche du port et de l’autoroute de Rabat. C’est là que se trouve Tecxodus.
+- **Zenata et Aïn Harrouda :** entre Casablanca et Mohammedia, pour distribuer vers Rabat et le nord.
+- **Tit Mellil et Lahraouine :** à l’est, pour les surfaces industrielles.
+- **Lissasfa, Bouskoura et Ouled Saleh :** au sud et au sud-ouest, vers El Jadida, Marrakech et l’aéroport.
+Notez vos dix adresses les plus fréquentes, fournisseurs et clients, puis chronométrez les trajets aux heures où vous roulez. Un loyer plus bas de 5 DH par m² se perd vite en carburant.
+## À vérifier avant de signer un bail
+1. la hauteur libre et la charge admise au sol ;
+2. le nombre de quais et l’espace de manœuvre pour une semi-remorque ;
+3. la protection incendie et ce que votre assureur exige ;
+4. l’autorisation d’exercer votre activité dans ce local ;
+5. la puissance électrique, l’eau et l’accès de nuit ;
+6. les charges, la révision du loyer et la remise en état à la sortie.
+Faites relire le bail par un professionnel du droit.
+## Stocker sans louer un entrepôt
+Tecxodus réceptionne vos palettes à Softpark, dépôt A9, Bd Al Bina, Aïn Sebaâ. Le stock est suivi dans le WMS et les commandes peuvent être préparées sur place. La place disponible et l’acceptation du produit sont confirmées avant l’envoi. Voyez la page [entreposage à Casablanca](/entreposage-casablanca/).
+? Quel est le prix d’un entrepôt à louer à Casablanca ?
+= De 50 à 84 DH par m² et par mois dans les annonces relevées fin décembre 2026. Ajoutez 15 à 25 % de charges, puis l’équipe, le rayonnage et les chariots.
+? Peut-on louer seulement quelques emplacements de palettes ?
+= Oui, c’est le principe du stockage à la palette. Comptez environ {{S*30}} DH par palette et par mois au tarif d’exemple Tecxodus, plus les entrées et les sorties.
+? Combien de palettes tiennent dans 100 m² ?
+= Une palette Europe occupe 0,96 m². Au sol, avec les allées, comptez la moitié de la surface : environ {{Math.floor(50/0.96)}} palettes sur un niveau. Le rayonnage multiplie ce nombre si la hauteur et le sol le permettent.
+? Tecxodus loue-t-il des locaux vides ?
+= Notre offre est un stockage avec service : réception, suivi du stock et préparation. Pour un local vide à votre nom, passez par une agence ou des annonces, avec la liste de vérification ci-dessus.
+
+@@ externalisation-logistique-maroc
+name: Externalisation logistique au Maroc
+tag: Prestation logistique · Externalisation · Maroc
+h1: Externalisation logistique au Maroc : confiez tout ou partie de vos opérations
+s: Externalisation logistique au Maroc : services, prix | Tecxodus
+d: Externaliser sa logistique au Maroc : stockage, préparation, copacking, distribution. Prix en DH de chaque prestation, exemple de facture et étapes.
+leadHero: Stockage, préparation de commandes, conditionnement, distribution : choisissez les opérations à confier et gardez les autres.
+img: operations,reception
+alt: Opérations de conditionnement logistique|Réception de marchandises à l’entrepôt
+wa: Bonjour Tecxodus, je souhaite étudier l’externalisation de ma logistique.
+kpi: {{S}} DH|par palette et par jour||{{L}} DH|par ligne préparée||{{V}} DH|par colis livré au Maroc||100–20 000 m²|de surface modulable
+type: Externalisation logistique : réception, stockage, préparation, copacking, distribution, retours
+offers: Stockage|{{S}}|par palette et par jour||Préparation de commande|{{L}}|par ligne de commande||Livraison d’un colis partout au Maroc|{{V}}|par livraison
+rel: tarifs-prestations-3pl-maroc-grille,logistique-3pl-maroc-definition,audit-flux-avant-externalisation-logistique,matrice-responsabilites-client-3pl-entrepot,demarrage-nouveau-prestataire-entrepot,comparer-offres-prestataires-logistiques-perimetre
+---
+> Externaliser sa logistique, c’est confier à un prestataire, appelé 3PL, le stockage, la préparation ou la distribution de ses produits. Au Maroc, comptez à titre d’exemple {{S}} DH par palette et par jour, {{L}} DH par ligne préparée et {{V}} DH par colis livré, hors taxes et selon devis.
+## Trouvez la prestation qui correspond à votre besoin
+|Vous cherchez|Prestation|Page à lire|
+|De la place pour vos marchandises|stockage à la palette, suivi WMS|[Entreposage à Casablanca](/entreposage-casablanca/)|
+|Un entrepôt à louer|loyers par zone et comparaison|[Entrepôt à louer à Casablanca](/entrepot-a-louer-casablanca/)|
+|Quelqu’un pour préparer vos commandes|picking, contrôle, emballage|[Préparation de commandes](/preparation-de-commandes-casablanca/)|
+|Une logistique pour votre boutique en ligne|fulfillment, livraison, encaissement, retours|[Logistique e-commerce](/logistique-ecommerce-maroc/)|
+|Livrer clients et magasins|colis, envois par magasin, palettes|[Transport et distribution](/transport-distribution-maroc/)|
+|Monter des kits ou de la PLV|assemblage, étiquetage, envoi par magasin|[Logistique PLV](/logistique-plv-casablanca/)|
+## Le prix de chaque prestation
+|Prestation|Prix approximatif hors taxes|
+|Stockage|{{S}} DH par palette et par jour|
+|Réception d’une palette|{{C/12}} à {{C/8}} DH|
+|Dépotage d’un conteneur de 40 pieds en vrac|{{H*14}} à {{H*22}} DH|
+|Préparation|{{L}} DH par ligne|
+|Étiquetage simple|{{H/400}} à {{H/200}} DH par unité|
+|Mise en lot, fardelage|{{H/120}} à {{H/60}} DH par lot|
+|Contrôle d’un retour|{{H/25}} à {{H/12}} DH par colis|
+|Livraison d’un colis|{{V}} DH partout au Maroc|
+Ces ordres de grandeur partent d’une heure d’opérateur à {{H}} DH et d’une heure de cariste avec chariot à {{C}} DH. La méthode est dans la [grille tarifaire 3PL au Maroc](@tarifs-prestations-3pl-maroc-grille).
+## Exemple : un importateur avec 40 palettes en stock
+Un conteneur de 40 pieds en vrac par mois, 480 lignes préparées, 30 palettes expédiées et 1 000 unités à étiqueter :
+|Poste|Montant par mois|
+|Dépotage et réception|{{17.5*H+24*C/10}} DH|
+|Stockage|{{40*30*S}} DH|
+|Préparation et sorties|{{480*L+30*C/10}} DH|
+|Étiquetage|{{1000*H/250}} DH|
+|**Total hors transport**|**{{17.5*H+24*C/10+40*30*S+480*L+30*C/10+1000*H/250}} DH**|
+## Quand externaliser, quand s’abstenir
+- **Externalisez** si le volume varie, si vos bureaux débordent de cartons ou si les commandes prennent le temps de vos vendeurs.
+- **Externalisez une partie** pour un débord, une gamme, une campagne ou une région.
+- **Gardez en interne** si le stock est stable, si la production est sur place ou si le produit exige une installation spécifique.
+- **Attendez** si vos références et vos quantités ne sont pas fiables : corrigez d’abord le fichier article et l’inventaire.
+## Les étapes d’un transfert réussi
+1. **Mesurer :** stock, commandes, lignes et pics sur douze mois.
+2. **Choisir le périmètre :** les opérations confiées et celles que vous gardez.
+3. **Comparer à périmètre égal :** mêmes volumes et mêmes hypothèses pour chaque offre.
+4. **Préparer les données :** références, dimensions, codes-barres, règles de commande.
+5. **Transférer et compter :** un inventaire signé des deux côtés.
+6. **Suivre :** délai, erreurs, écarts de stock et coût par commande.
+## Les clauses à lire avant de signer
+- le minimum mensuel et la durée d’engagement ;
+- les délais garantis et la façon de les mesurer ;
+- la responsabilité en cas de perte, de casse ou d’écart ;
+- l’assurance de la marchandise ;
+- la révision des prix ;
+- la sortie : préavis, inventaire final et restitution des données.
+## Pourquoi Tecxodus
+L’entrepôt se trouve à Aïn Sebaâ, à Casablanca. Chaque client dispose d’un accès WMS, et un accès caméra peut être prévu. Des marques comme Jumia, Marjane, L’Oréal, LG et Samsung nous ont confié des opérations. L’équipe est présentée sur la page [organisation](/organisation/).
+? Combien coûte l’externalisation logistique au Maroc ?
+= Cela dépend du stock et des mouvements. Dans notre exemple de 40 palettes, le total est de {{17.5*H+24*C/10+40*30*S+480*L+30*C/10+1000*H/250}} DH par mois hors transport, dont {{40*30*S}} DH de stockage.
+? Que veut dire 3PL ?
+= 3PL signifie third-party logistics : un prestataire réalise pour vous le stockage, la préparation ou le transport. La marchandise reste votre propriété.
+? Une petite entreprise peut-elle externaliser ?
+= Oui. Demandez s’il existe un minimum mensuel et comparez le total au temps que votre équipe passe déjà à ranger, préparer et expédier.
+? Peut-on externaliser seulement le stockage ?
+= Oui. Vous pouvez confier un débord ou un arrivage, puis ajouter la préparation ou la livraison plus tard.
