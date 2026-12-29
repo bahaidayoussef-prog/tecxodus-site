@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://www.tecxodus.com';
+const photo = (g) => (g.startsWith('illustration-') ? g : `tecxodus-${g}`);
 const DATE = '2026-12-29', DATE_FR = '29 décembre 2026';
 const at = (f) => path.join(ROOT, f);
 const read = (f) => fs.readFileSync(at(f), 'utf8');
@@ -80,7 +81,7 @@ for (const p of pages) {
     { '@type': 'Service', '@id': `${url}#service`, name: p.name, serviceType: p.type, provider: { '@id': `${SITE}/#business` },
       areaServed: /maroc/.test(p.slug) ? { '@type': 'Country', name: 'Maroc' } : { '@type': 'City', name: 'Casablanca' },
       offers: p.offers.split('||').map((o) => { const [name, price, unitText] = o.split('|'); return { '@type': 'Offer', name, priceCurrency: 'MAD', priceSpecification: { '@type': 'UnitPriceSpecification', price: price.replace(',', '.'), priceCurrency: 'MAD', valueAddedTaxIncluded: false, unitText } }; }) },
-    { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: p.s, description: p.d, inLanguage: 'fr-MA', datePublished: DATE, dateModified: DATE, author: { '@id': `${SITE}/#youssef-b` }, about: { '@id': `${url}#service` }, breadcrumb: { '@id': `${url}#breadcrumb` }, primaryImageOfPage: `${SITE}/images/tecxodus-${imgs[0]}.webp` },
+    { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: p.s, description: p.d, inLanguage: 'fr-MA', datePublished: DATE, dateModified: DATE, author: { '@id': `${SITE}/#youssef-b` }, about: { '@id': `${url}#service` }, breadcrumb: { '@id': `${url}#breadcrumb` }, primaryImageOfPage: `${SITE}/images/${photo(imgs[0])}.webp` },
     { '@type': 'Person', '@id': `${SITE}/#youssef-b`, name: 'Youssef B.', jobTitle: 'Fondateur', worksFor: { '@id': `${SITE}/#business` } },
     { '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: p.faq.map(([q, a]) => ({ '@type': 'Question', name: plain(q), acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) },
     { '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Accueil', item: `${SITE}/` }, { '@type': 'ListItem', position: 2, name: p.name, item: url }] },
@@ -120,7 +121,7 @@ ${ga}
 <p class="answer"><strong>En bref :</strong> ${inline(p.lead)}</p>
 <div class="kpis">${p.kpi.split('||').map((k) => { const [b, t] = k.split('|'); return `<div class="kpi"><b>${nb(esc(b))}</b><span>${esc(t)}</span></div>`; }).join('')}</div>
 ${p.html}
-${p.src ? `${RENT}\n` : ''}<div class="photos">${imgs.map((g, i) => `<figure><img alt="${esc(alts[i])}" height="496" loading="lazy" sizes="(max-width: 480px) 88vw, 370px" src="/images/tecxodus-${g}.webp" srcset="/images/tecxodus-${g}-480.webp 480w, /images/tecxodus-${g}.webp 800w" width="800"/></figure>`).join('')}</div>
+${p.src ? `${RENT}\n` : ''}<div class="photos">${imgs.map((g, i) => `<figure><img alt="${esc(alts[i])}" height="496" loading="lazy" sizes="(max-width: 480px) 88vw, 370px" src="/images/${photo(g)}.webp" srcset="/images/${photo(g)}-480.webp 480w, /images/${photo(g)}.webp 800w" width="800"/>${g.startsWith('illustration-') ? '<figcaption style="font-size:12px;color:#4c5d53">Photo d’illustration</figcaption>' : ''}</figure>`).join('')}</div>
 <h2>Questions fréquentes</h2>
 ${p.faq.map(([q, a]) => `<h3>${inline(q)}</h3>\n<p>${inline(a)}</p>`).join('\n')}
 </div>

@@ -71,10 +71,10 @@ h1: Transport et distribution au Maroc, au départ de votre stock à Casablanca
 s: Transport et distribution au Maroc depuis Casablanca | Tecxodus
 d: Transport au Maroc depuis Casablanca : palettes, lots, camions complets et colis à 30 DH, avec nos propres camions et des partenaires. Devis sur demande.
 leadHero: Colis pour vos clients, envois par magasin ou palettes pour vos distributeurs : la marchandise part de l’entrepôt où elle est stockée et préparée.
-img: expedition,operations
-alt: Marchandises prêtes à être expédiées depuis Casablanca|Opérations logistiques avant le départ
+img: illustration-camions-autoroute,illustration-camion-nuit
+alt: Camions de marchandises sur une autoroute|Camion de marchandises roulant de nuit
 wa: Bonjour Tecxodus, je souhaite un devis pour du transport et de la distribution au Maroc.
-kpi: {{V}} DH|par colis, partout au Maroc||Palettes|transportées par camion, prix au devis||Nos camions|et un réseau de partenaires||COD|encaissement à la livraison
+kpi: {{V}} DH|par colis, partout au Maroc||Dès 250 DH|la palette jusqu’à 500 kg, Casablanca–Rabat||Nos camions|et un réseau de partenaires||COD|encaissement à la livraison
 type: Transport et distribution au départ de Casablanca : palettes, lots partiels, camions complets, envois par magasin, livraison de colis
 offers: Livraison d’un colis partout au Maroc|{{V}}|par livraison
 rel: comparer-offre-entreposage-transport,devis-livraison-marchandises-informations,livraison-marchandises-plusieurs-destinations,organiser-livraisons-entrepot-casablanca,prix-gasoil-clause-transport-maroc,societes-livraison-ecommerce-maroc
@@ -84,7 +84,7 @@ rel: comparer-offre-entreposage-transport,devis-livraison-marchandises-informati
 |Votre envoi|Solution|Prix|
 |Colis à des particuliers|équipe Tecxodus dans les grandes villes, partenaires ailleurs, encaissement possible|{{V}} DH par colis|
 |Colis ou kits à un réseau de magasins|préparation par point de vente, liste de colisage, suivi des envois|au devis|
-|Palettes à des distributeurs ou plateformes|nos camions ou un transporteur partenaire, avec rendez-vous si besoin|au devis|
+|Palettes à des distributeurs ou plateformes|nos camions ou un transporteur partenaire, avec rendez-vous si besoin|dès 250 DH la palette|
 Le poids, les dimensions et le type de produit sont vérifiés avant de confirmer un prix.
 ## Livraison de colis partout au Maroc
 Notre équipe livre Casablanca, Rabat, Marrakech, Tanger et les grandes villes. Pour les autres destinations, le colis part avec Aramex, Amana, CTM, Ozon, Sendit ou Cathedis. Le statut remonte dans la même tour de contrôle.
@@ -99,6 +99,15 @@ Tecxodus transporte vos palettes avec ses propres camions et fait appel à des p
 |Camion complet|le véhicule vous est réservé|gros volume, une ou deux adresses|
 |Tournée|un véhicule, plusieurs arrêts|clients réguliers dans une même ville|
 Le remplissage décide du coût. Une semi-remorque de 13,60 m prend 33 palettes Europe au sol. Au même prix de camion, 11 palettes reviennent {{33/11}} fois plus cher chacune que 33. Regrouper deux départs par semaine en un seul est souvent la première économie.
+## Prix du transport de palettes au départ de Casablanca
+|Destination|Distance|Palette jusqu’à 500 kg|Palette jusqu’à 1 000 kg|Camion 19 t complet|Semi-remorque complète|
+|Rabat|81 km|250 DH|400 DH|900 à 1 100 DH|1 100 à 1 200 DH|
+|Marrakech|244 km|400 DH|600 DH|2 700 à 3 200 DH|3 200 à 3 700 DH|
+|Fès|289 km|450 DH|650 DH|3 200 à 3 800 DH|3 800 à 4 300 DH|
+|Tanger|332 km|500 DH|700 DH|3 700 à 4 300 DH|4 300 à 5 000 DH|
+|Agadir|463 km|600 DH|900 DH|5 100 à 6 000 DH|6 000 à 6 900 DH|
+Prix indicatifs hors taxes, pour un aller avec un point de chargement et un point de livraison, calculés à partir de tarifs publiés au Maroc. Le devis confirme le montant selon la date, le poids, la hauteur et l’attente au déchargement. Sur les trajets courts, un minimum par sortie peut s’appliquer.
+Dès une dizaine de palettes vers la même ville, comparez avec le camion complet : le prix par palette baisse vite. Vers Tanger, une semi-remorque de 33 palettes à 5 000 DH revient à environ 150 DH par palette, contre 500 DH pour une palette seule.
 ## Pourquoi partir de l’entrepôt où se trouve le stock
 - une seule date limite pour la commande, la préparation et le départ ;
 - pas de transfert entre un dépôt et un quai de transporteur ;
@@ -114,6 +123,8 @@ Garder deux contrats séparés reste utile si vous avez déjà un bon transporte
 - le paiement à la livraison, s’il y en a.
 ? Combien coûte la livraison d’un colis au Maroc ?
 = {{V}} DH par livraison partout au Maroc au tarif d’exemple Tecxodus, hors stockage et préparation. Le prix est confirmé au devis selon le format et les volumes.
+? Quel est le prix du transport d’une palette au Maroc ?
+= Au départ de Casablanca, comptez environ 250 DH vers Rabat, 400 DH vers Marrakech, 500 DH vers Tanger et 600 DH vers Agadir, hors taxes, pour une palette jusqu’à 500 kg.
 ? Transportez-vous des palettes ?
 = Oui, avec nos propres camions et avec des transporteurs partenaires. Envoyez la ville, le nombre de palettes, le poids et le créneau de réception : nous confirmons la date et le prix.
 ? Tous les produits sont-ils acceptés ?
