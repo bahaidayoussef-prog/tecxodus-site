@@ -12,7 +12,7 @@
 
 ## Site
 - Accueil : https://www.tecxodus.com/
-- Blog et index des 389 articles publics : https://www.tecxodus.com/blog/
+- Blog et index des 401 articles publics : https://www.tecxodus.com/blog/
 - Entreposage à Casablanca : https://www.tecxodus.com/entreposage-casablanca/
 - Préparation de commandes à Casablanca (B2B et e-commerce, environ 0,50 DH HT par ligne simple) : https://www.tecxodus.com/preparation-de-commandes-casablanca/
 - Transport et distribution au Maroc depuis Casablanca (palettes, lots, camions complets et envois par magasin au devis ; colis 30 DH partout au Maroc ; camions propres et transporteurs partenaires) : https://www.tecxodus.com/transport-distribution-maroc/
@@ -481,4 +481,18 @@ Les articles du site statique sont publiés comme guides éditoriaux. Un export 
 - Livraison sur rendez-vous en grande distribution : éviter le refus au quai : https://www.tecxodus.com/blog/livraison-rendez-vous-grande-distribution/
 - Tarif de transport : contrat annuel ou prix au voyage ? : https://www.tecxodus.com/blog/tarif-transport-contrat-annuel-ou-voyage/
 - Appel d’offres transport : la grille pour comparer trois offres à égalité : https://www.tecxodus.com/blog/appel-offres-transport-grille-comparaison/
+
+## Situations concrètes : plan, budget et demande de devis logistique à Casablanca
+- Votre conteneur arrive à Casablanca et vous n’avez pas d’entrepôt : que faire ? : https://www.tecxodus.com/blog/conteneur-arrive-sans-entrepot-casablanca/
+- Changer de prestataire logistique au Maroc sans arrêter vos ventes : https://www.tecxodus.com/blog/changer-prestataire-logistique-maroc/
+- Fournisseur européen : tester le marché marocain avec un petit stock à Casablanca : https://www.tecxodus.com/blog/fournisseur-europeen-stock-casablanca/
+- Stocker de 1 à 10 palettes à Casablanca : prix et solutions pour petits volumes : https://www.tecxodus.com/blog/stocker-quelques-palettes-casablanca/
+- Budget logistique d’un distributeur : trois exemples, de 50 à 400 palettes : https://www.tecxodus.com/blog/budget-logistique-mensuel-distributeur/
+- Première commande d’une enseigne : organiser la logistique en trois semaines : https://www.tecxodus.com/blog/premiere-commande-grande-distribution-logistique/
+- Boutique en ligne : à partir de combien de commandes arrêter d’expédier soi-même ? : https://www.tecxodus.com/blog/quand-externaliser-expedition-boutique-en-ligne/
+- Réapprovisionner un réseau de magasins depuis un seul entrepôt à Casablanca : https://www.tecxodus.com/blog/reapprovisionner-reseau-magasins-entrepot-central/
+- Coffrets Ramadan 2027 : délai et budget pour 1 000 à 10 000 pièces : https://www.tecxodus.com/blog/coffrets-ramadan-2027-delai-budget/
+- Réétiquetage urgent d’un stock importé : corriger 20 000 unités en cinq jours : https://www.tecxodus.com/blog/reetiquetage-urgent-stock-importe/
+- Fin de bail ou entrepôt à quitter : vider et reloger le stock en 60 jours : https://www.tecxodus.com/blog/fin-bail-entrepot-vider-60-jours/
+- Usine saturée : sortir les produits finis pour libérer de l’espace de production : https://www.tecxodus.com/blog/usine-stock-produits-finis-externaliser/
 <!-- /prix -->

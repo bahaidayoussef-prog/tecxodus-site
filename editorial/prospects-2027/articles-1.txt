@@ -1,0 +1,318 @@
+@@ conteneur-arrive-sans-entrepot-casablanca
+t: Votre conteneur arrive à Casablanca et vous n’avez pas d’entrepôt : que faire ?
+s: Conteneur à Casablanca sans entrepôt : que faire ?
+d: Conteneur en route pour Casablanca et aucun lieu de stockage ? Le plan sur 10 jours, le budget calculé et les informations à envoyer tout de suite.
+c: projet
+k: stocker conteneur Casablanca, entrepôt importateur Casablanca, dépotage et stockage conteneur
+img: reception
+src: baro
+svc: entreposage-casablanca|Entreposage à Casablanca
+cq: Votre conteneur est en mer ou déjà au port ?
+cp: Envoyez la date d’arrivée, la taille du conteneur et le type de produit. Tecxodus vérifie la place et l’équipe disponibles, puis vous répond avec un prix.
+wa: Bonjour Tecxodus, j’ai un conteneur à recevoir. Date d’arrivée : … Taille : 20 ou 40 pieds. Produit : … Palettes ou vrac : … Durée de stockage : …
+r: prix-depotage-conteneur-casablanca,surestaries-detention-conteneur-maroc,packing-list-reception-entrepot-import,stocker-quelques-palettes-casablanca
+---
+> Réservez un prestataire qui décharge et stocke à la palette, avant même la fin du dédouanement. Pour un conteneur de 40 pieds en vrac, comptez {{14*H}} à {{22*H}} DH de dépotage, puis {{S}} DH par palette et par jour, hors taxes. Vous n’avez pas de bail à signer.
+## Pourquoi il faut agir avant l’arrivée
+Un conteneur qui attend coûte de deux façons : au port, puis chez la compagnie maritime quand il n’est pas rendu vide à temps. Ces frais montent avec les jours. Trouver un entrepôt après la mainlevée de la douane, c’est chercher sous pression, donc accepter le premier prix. Le détail se trouve dans [surestaries et détention](@surestaries-detention-conteneur-maroc).
+## Le plan sur dix jours
+|Moment|Action|Qui|
+|J−10|envoyer la liste de colisage à l’entrepôt|vous|
+|J−8|confirmer la place, l’équipe et le prix|l’entrepôt|
+|J−5|vérifier les documents d’importation|votre transitaire|
+|J−2|fixer le créneau de déchargement|transporteur et entrepôt|
+|Jour J|décharger, compter, noter les écarts|l’entrepôt|
+|J+1|rendre le conteneur vide, recevoir le compte rendu|transporteur et entrepôt|
+S’il vous reste trois jours, faites les trois premières lignes dans la même matinée. L’ordre reste le même.
+## Combien cela coûte : un exemple
+Un conteneur de 40 pieds chargé en vrac, remis sur 20 palettes et gardé un mois :
+|Poste|Calcul|Montant|
+|Dépotage|estimation moyenne|{{18*H}} DH|
+|Stockage|20 palettes × 30 jours × {{S}} DH|{{20*30*S}} DH|
+|Sortie des palettes|20 × {{C/10}} DH|{{20*C/10}} DH|
+|**Total**||**{{18*H+20*30*S+20*C/10}} DH**|
+Les palettes, le film et le transport depuis le port s’ajoutent. Si vous vendez la moitié en deux semaines, le stockage baisse d’autant.
+## Palettes ou vrac : la question qui change tout
+Un conteneur palettisé se vide avec un chariot, en peu de temps. Un conteneur en vrac se vide carton par carton. Demandez à votre fournisseur une photo du chargement et une liste de colisage par référence. Avec 40 références mélangées, le tri prend parfois plus de temps que le déchargement.
+## Ce que l’entrepôt doit savoir
+- taille du conteneur et date prévue ;
+- produit, valeur approximative et conditions de conservation ;
+- nombre de cartons, poids du plus lourd, nombre de références ;
+- étiquetage à faire avant la vente ;
+- durée de stockage et rythme des sorties.
+Signalez tout produit dangereux, alimentaire ou de santé dès le premier message. Tous les entrepôts ne peuvent pas les accepter.
+## Et après le premier conteneur ?
+Gardez les chiffres : heures de déchargement, écarts, jours de stockage. Ils servent à négocier le deuxième. Si vous importez tous les mois, un tarif régulier et une place réservée remplacent la recherche en urgence.
+? Où stocker un conteneur à Casablanca sans louer d’entrepôt ?
+= Chez un prestataire logistique qui facture à la palette. Il décharge, compte et stocke, sans que vous ayez à signer un bail.
+? Combien de palettes contient un conteneur de 40 pieds ?
+= Environ 20 à 24 palettes au sol selon le format. En vrac, le nombre dépend du volume et de la hauteur des palettes refaites.
+? Peut-on livrer directement les clients depuis le conteneur ?
+= Oui, si les commandes sont prêtes. Les cartons sont triés par client et repartent sans entrer en stock.
+
+@@ changer-prestataire-logistique-maroc
+t: Changer de prestataire logistique au Maroc sans arrêter vos ventes
+s: Changer de prestataire logistique au Maroc : le plan
+d: Erreurs, retards, factures floues : quand changer de prestataire logistique, comment transférer le stock en 6 semaines et ce que coûte le transfert.
+c: projet
+k: changer de prestataire logistique, changer 3PL Maroc, remplacer prestataire logistique Casablanca
+img: operations
+src: baro
+svc: externalisation-logistique-maroc|Externalisation logistique au Maroc
+cq: Vous voulez comparer avec votre prestataire actuel ?
+cp: Envoyez vos volumes d’un mois et la liste des opérations. Tecxodus chiffre le même périmètre, poste par poste, pour une comparaison directe.
+wa: Bonjour Tecxodus, je souhaite comparer avec mon prestataire logistique actuel. Palettes en stock : … Commandes par mois : … Lignes par commande : … Difficulté principale : …
+r: demarrage-nouveau-prestataire-entrepot,comparer-offres-prestataires-logistiques-perimetre,transferer-stock-entrepot,contrat-entreposage-clauses-operationnelles
+---
+> Changez de prestataire quand le même problème revient trois mois de suite malgré un plan d’action écrit. Prévoyez environ six semaines : deux pour préparer, une pour tester, deux pour transférer par lots, une pour fermer l’ancien site. Le transfert par lots évite d’arrêter les ventes.
+## Cinq signes qui ne trompent pas
+1. Le stock affiché ne correspond jamais au stock compté.
+2. Vos clients vous apprennent les retards avant l’entrepôt.
+3. La facture contient des lignes que personne ne sait expliquer.
+4. Une question simple reste sans réponse plus d’une journée.
+5. Chaque pic de ventes devient une crise.
+Un seul signe se corrige. Trois signes ensemble annoncent un problème d’organisation.
+## Avant de partir : une dernière chance, par écrit
+Envoyez trois chiffres : erreurs, retards, écarts de stock. Demandez un plan avec des dates. Deux résultats possibles : le service s’améliore et vous évitez un déménagement, ou rien ne change et votre décision est claire.
+## Le calendrier en six semaines
+|Semaine|Travail|Résultat attendu|
+|1|relire le contrat : préavis, inventaire, sommes dues|date de sortie connue|
+|2|envoyer les données au nouvel entrepôt|références et règles créées|
+|3|tester avec une petite partie du stock|50 commandes réelles sans erreur bloquante|
+|4 et 5|transférer par lots, gros volumes en premier|deux stocks suivis en parallèle|
+|6|inventaire final et fermeture|écarts signés par les deux parties|
+Évitez les semaines de forte vente. Un transfert juste avant le ramadan ou la rentrée multiplie les risques.
+## Ce que coûte un transfert
+Pour 200 palettes déplacées dans Casablanca :
+|Poste|Calcul|Montant|
+|Sortie de l’ancien site|200 × {{C/10}} DH|{{200*C/10}} DH|
+|Entrée dans le nouveau|200 × {{C/10}} DH|{{200*C/10}} DH|
+|Transport|200 ÷ 33 palettes|7 semi-remorques, au devis|
+|**Manutention**||**{{2*200*C/10}} DH hors transport**|
+Ajoutez l’inventaire et quelques jours de double stockage. Comparez ce total aux pertes d’un mois ordinaire : commandes refaites, avoirs, clients partis.
+## Garder les ventes ouvertes
+- Transférez une famille de produits à la fois.
+- Gardez dans l’ancien entrepôt une semaine de ventes de la famille en cours.
+- Changez l’adresse de départ des commandes le soir, pas en journée.
+- Désignez une seule personne pour arbitrer les écarts.
+## Les clauses à regarder dans votre contrat
+Le préavis, le minimum restant à payer et le droit de l’entrepôt à retenir la marchandise en cas de facture impayée sont les trois points sensibles. Réglez ou contestez par écrit toute facture avant d’annoncer la date de sortie. En cas de désaccord, consultez un avocat.
+## Ne pas reproduire l’erreur
+Écrivez dans le nouveau contrat la façon de mesurer chaque engagement : heure limite, taux d’erreur, délai de réponse. Un engagement sans mode de calcul ne protège personne. Notre [méthode de comparaison à périmètre égal](@comparer-offres-prestataires-logistiques-perimetre) aide à choisir sans se tromper de prix.
+? Combien de temps faut-il pour changer de prestataire logistique ?
+= Environ six semaines pour un stock de quelques centaines de palettes, plus le préavis de votre contrat s’il est plus long.
+? Faut-il arrêter les ventes pendant le transfert ?
+= Non, si vous transférez par famille de produits. Prévoyez seulement un délai de livraison un peu plus long pendant deux semaines.
+? Qui paie les écarts de stock ?
+= Cela dépend du contrat. Un inventaire contradictoire, signé avant le départ, est indispensable pour en discuter.
+
+@@ fournisseur-europeen-stock-casablanca
+t: Fournisseur européen : tester le marché marocain avec un petit stock à Casablanca
+s: Vendre au Maroc avec un stock à Casablanca : le test
+d: Fabricant ou grossiste européen : testez le Maroc avec 20 palettes à Casablanca. Rôles, budget logistique sur 3 mois et décisions à prendre avant l’envoi.
+c: projet
+k: stock au Maroc entreprise étrangère, distribuer ses produits au Maroc, entrepôt Casablanca fournisseur européen
+img: stockage
+src: baro
+svc: externalisation-logistique-maroc|Externalisation logistique au Maroc
+cq: Vous préparez une entrée sur le marché marocain ?
+cp: Décrivez vos produits, le volume du premier envoi et vos clients visés. Tecxodus vous dit ce qui est faisable à Casablanca et chiffre la partie logistique.
+wa: Bonjour Tecxodus, nous souhaitons tester le marché marocain avec un stock à Casablanca. Pays d’origine : … Produit : … Palettes : … Clients visés : …
+r: marque-etrangere-vendre-maroc-ecommerce,importer-maroc-portnet-titre-avant-stockage,prix-transport-marchandises-maroc,budget-logistique-mensuel-distributeur
+---
+> Pour tester le Maroc, une vingtaine de palettes stockées à Casablanca suffit souvent. Le budget logistique local tourne autour de {{20*C/10+12*90*S+150*L+20*C/10}} DH sur trois mois dans notre exemple, hors importation et transport. La vraie question à régler d’abord est : qui importe et qui facture ?
+## Trois façons d’entrer sur le marché
+|Modèle|Qui importe|Avantage|Limite|
+|Vente directe depuis l’Europe|le client marocain|aucun stock local|délai long, grosses quantités|
+|Distributeur marocain|le distributeur|réseau déjà en place|moins de contrôle sur le prix|
+|Stock local chez un logisticien|une société établie au Maroc|livraison rapide, petites quantités|importateur à désigner|
+Le logisticien stocke, prépare et livre. Il n’est ni votre importateur, ni votre vendeur, sauf accord particulier. Faites valider le montage fiscal et douanier par un transitaire et un conseil marocain avant d’expédier.
+## Le budget d’un test de trois mois
+Hypothèse : 20 palettes à l’arrivée, 12 en moyenne sur la période, 50 lignes de commande par mois.
+|Poste|Calcul|Montant|
+|Réception|20 × {{C/10}} DH|{{20*C/10}} DH|
+|Stockage|12 palettes × 90 jours × {{S}} DH|{{12*90*S}} DH|
+|Préparation|150 lignes × {{L}} DH|{{150*L}} DH|
+|Sorties|20 × {{C/10}} DH|{{20*C/10}} DH|
+|**Total**||**{{20*C/10+12*90*S+150*L+20*C/10}} DH**|
+Pour comparer avec l’Europe, demandez toujours si le prix est par emplacement, par palette ou au mètre carré. Un minimum mensuel peut aussi s’appliquer à un petit volume.
+## Ce qu’il faut décider avant l’envoi
+1. **L’importateur :** société marocaine, distributeur ou filiale.
+2. **L’Incoterm :** il fixe qui paie le transport, les droits et le risque.
+3. **Les contrôles :** certains produits demandent un certificat ou une autorisation.
+4. **L’étiquette :** langue, mentions et importateur, selon le produit.
+5. **La fin du test :** réexporter, vendre en lot ou continuer ?
+La cinquième décision est souvent oubliée. Vingt palettes invendues sans plan de sortie coûtent {{20*30*S}} DH de stockage par mois.
+## Pourquoi Casablanca
+La ville concentre une grande partie des sièges, des grossistes et des enseignes. Depuis Aïn Sebaâ, le port se trouve à moins de 10 km. Un camion rejoint Rabat, à 81 km, dans la matinée et Marrakech, à 244 km, dans la journée. Le même stock peut servir un distributeur, dix magasins et une boutique en ligne.
+## Ce que le test doit vous apprendre
+- le délai réel entre la commande et la livraison ;
+- la taille moyenne d’une commande ;
+- les références qui ne bougent pas ;
+- les questions des clients sur l’étiquette ou le mode d’emploi ;
+- le coût logistique par unité vendue.
+Avec ces cinq chiffres, vous décidez d’un conteneur complet, ou vous arrêtez sans grosse perte.
+? Une société étrangère peut-elle avoir un stock au Maroc ?
+= C’est possible sous conditions. La question de l’importateur, de la TVA et de la facturation doit être validée par un transitaire et un conseil fiscal avant l’envoi.
+? Faut-il créer une filiale pour tester le marché ?
+= Pas forcément. Beaucoup d’entreprises commencent par un distributeur ou un importateur marocain qui achète le premier lot.
+? Peut-on ajouter une étiquette sur place ?
+= Oui, un entrepôt peut étiqueter les unités. Vérifiez d’abord si la règle de votre produit autorise l’étiquetage après l’arrivée.
+
+@@ stocker-quelques-palettes-casablanca
+t: Stocker de 1 à 10 palettes à Casablanca : prix et solutions pour petits volumes
+s: Stocker 1 à 10 palettes à Casablanca : prix par mois
+d: Stocker quelques palettes à Casablanca : dès 90 DH par palette et par mois. Le tableau de 1 à 10 palettes, les frais à prévoir et la bonne solution.
+c: projet
+k: stocker palettes Casablanca, petit stockage professionnel Casablanca, prix stockage palette mois
+img: stockage
+src: baro
+svc: entreposage-casablanca|Entreposage à Casablanca
+cq: Quelques palettes à mettre à l’abri ?
+cp: Envoyez le nombre de palettes, le produit et la durée. Tecxodus confirme la place, les conditions pour un petit volume et le prix.
+wa: Bonjour Tecxodus, je souhaite stocker quelques palettes. Nombre : … Produit : … Date d’arrivée : … Durée : … Sorties par semaine : …
+r: prix-stockage-palette-casablanca,stock-debord-ponctuel-externaliser,entreposage-courte-ou-longue-duree,conteneur-arrive-sans-entrepot-casablanca
+---
+> À {{S}} DH par palette et par jour, une palette coûte environ {{30*S}} DH par mois hors taxes, et dix palettes {{300*S}} DH. S’ajoutent l’entrée et la sortie. Pour un petit volume, demandez surtout s’il existe un minimum mensuel : c’est lui qui décide du prix réel.
+## Le prix de 1 à 10 palettes
+|Palettes|Stockage par mois|Entrée et sortie|Premier mois|
+|1|{{30*S}} DH|{{2*C/10}} DH|{{30*S+2*C/10}} DH|
+|3|{{3*30*S}} DH|{{3*2*C/10}} DH|{{3*(30*S+2*C/10)}} DH|
+|5|{{5*30*S}} DH|{{5*2*C/10}} DH|{{5*(30*S+2*C/10)}} DH|
+|10|{{10*30*S}} DH|{{10*2*C/10}} DH|{{10*(30*S+2*C/10)}} DH|
+Estimation hors taxes, pour un produit sec ordinaire, hors transport et hors minimum éventuel.
+## Palette, box ou garage ?
+|Besoin|Solution la plus logique|
+|Vous passez chaque jour prendre un objet|un local ou un box près de chez vous|
+|Vous stockez des cartons sur palette, avec quelques sorties|un entrepôt à la palette|
+|Vous expédiez à des clients|un entrepôt qui prépare aussi les commandes|
+|Vous stockez des archives ou des meubles|un garde-meuble|
+Un box se loue même vide. À la palette, vous payez la place occupée. Mais chaque sortie demande une manutention : si vous venez tous les jours, le box redevient intéressant.
+## Combien de cartons sur une palette ?
+Une palette Europe mesure 120 × 80 cm. Avec des cartons de 40 × 30 × 30 cm, on en place 8 par couche. Sur cinq couches, cela fait 40 cartons, pour une hauteur d’environ 1,65 m palette comprise. Trente cartons au bureau tiennent donc sur une seule palette.
+## Préparer un petit stock
+1. Regroupez par référence, pas par date d’achat.
+2. Écrivez la référence et la quantité sur deux faces de chaque carton.
+3. Filmez la palette et prenez une photo.
+4. Envoyez une liste simple : référence, cartons, unités.
+5. Dites ce qui sortira en premier.
+Ces dix minutes évitent d’ouvrir dix cartons à la première sortie.
+## Les questions à poser avant de déposer
+- Quel est le minimum par mois ?
+- Le jour d’entrée est-il compté ?
+- Combien coûte une sortie d’un seul carton ?
+- Qui assure la marchandise, et jusqu’à quel montant ?
+- Quel préavis pour reprendre le stock ?
+## Le cas où il ne faut pas externaliser
+Trois cartons par mois et une étagère libre : gardez-les. L’entrepôt devient utile quand le stock gêne le travail, abîme les produits ou empêche d’acheter en quantité.
+? Combien coûte le stockage d’une palette par mois à Casablanca ?
+= Environ {{30*S}} DH hors taxes au tarif d’exemple de {{S}} DH par jour, plus l’entrée et la sortie.
+? Peut-on stocker une seule palette ?
+= Oui en principe, mais un minimum mensuel peut s’appliquer. Demandez le montant total du premier mois, pas seulement le prix par jour.
+? Les particuliers sont-ils acceptés ?
+= Cela dépend de l’entrepôt et des biens. Pour des meubles, un garde-meuble est souvent mieux adapté.
+
+@@ budget-logistique-mensuel-distributeur
+t: Budget logistique d’un distributeur : trois exemples, de 50 à 400 palettes
+s: Budget logistique d’un distributeur : 3 exemples en DH
+d: Combien coûte par mois la logistique d’un distributeur à Casablanca ? Trois budgets calculés pour 50, 150 et 400 palettes, et le levier qui compte.
+c: projet
+k: budget logistique distributeur, coût logistique mensuel entreprise Maroc, prix logistique externalisée
+img: operations
+src: baro
+svc: externalisation-logistique-maroc|Externalisation logistique au Maroc
+cq: Quel serait votre budget ?
+cp: Envoyez quatre chiffres : palettes en stock, palettes reçues, palettes expédiées et lignes de commande par mois. Tecxodus vous répond avec un calcul du même type.
+wa: Bonjour Tecxodus, je souhaite un budget logistique mensuel. Palettes en stock : … Palettes reçues par mois : … Palettes expédiées par mois : … Lignes de commande par mois : …
+r: tarifs-prestations-3pl-maroc-grille,entrepot-propre-ou-3pl-cout,exemple-prix-complet-prestation-3pl,changer-prestataire-logistique-maroc
+---
+> Avec les tarifs d’exemple Tecxodus, un distributeur qui garde 150 palettes en stock paie environ {{150*30*S+1500*L+180*C/10}} DH hors taxes par mois pour le stockage, la préparation et la manutention. Le stockage pèse plus de 80 % du total. Le premier levier est donc la rotation, pas le prix de la ligne.
+## Trois profils, trois budgets
+|Par mois|Petit|Moyen|Grand|
+|Palettes en stock|50|150|400|
+|Palettes reçues|30|90|240|
+|Palettes expédiées|30|90|240|
+|Lignes de commande|400|1 500|5 000|
+|Stockage|{{50*30*S}} DH|{{150*30*S}} DH|{{400*30*S}} DH|
+|Préparation|{{400*L}} DH|{{1500*L}} DH|{{5000*L}} DH|
+|Manutention des palettes|{{60*C/10}} DH|{{180*C/10}} DH|{{480*C/10}} DH|
+|**Total**|**{{50*30*S+400*L+60*C/10}} DH**|**{{150*30*S+1500*L+180*C/10}} DH**|**{{400*30*S+5000*L+480*C/10}} DH**|
+Hypothèses : {{S}} DH par palette et par jour, {{L}} DH par ligne simple, {{C/10}} DH par palette manipulée. Le transport, les consommables et les opérations spéciales s’ajoutent. À 400 palettes, le prix se négocie.
+## Le levier que l’on oublie
+Prenons le profil moyen. Il expédie 90 palettes par mois avec 150 en stock, soit un mois et vingt jours de ventes d’avance. En passant à 110 palettes, il économise {{40*30*S}} DH par mois, soit {{12*40*30*S}} DH par an. Aucune négociation sur la préparation ne donne ce résultat : la ligne entière ne représente que {{1500*L}} DH.
+## Comment descendre de 150 à 110 palettes
+1. Classez vos références par ventes des trois derniers mois.
+2. Isolez celles qui n’ont pas bougé depuis 90 jours.
+3. Soldez, regroupez ou retournez ce lot.
+4. Commandez plus souvent les cinq meilleures ventes.
+5. Vérifiez les palettes à moitié vides : elles comptent souvent comme pleines.
+## Comparer avec votre coût actuel
+Beaucoup d’entreprises comparent ce budget à leur seul loyer. Ajoutez les salaires et les charges, l’électricité, le chariot, l’assurance, les erreurs et le temps du dirigeant. Notre comparaison [entrepôt propre ou 3PL](@entrepot-propre-ou-3pl-cout) donne la méthode complète.
+## Les quatre chiffres pour obtenir un vrai prix
+- palettes en stock, en moyenne et au plus haut ;
+- palettes reçues par mois ;
+- palettes et colis expédiés par mois ;
+- lignes de commande par mois.
+Prenez-les sur trois mois réels. Un devis bâti sur une estimation optimiste se corrige toujours à la première facture.
+? Combien coûte la logistique externalisée par mois ?
+= Dans nos exemples, de {{50*30*S+400*L+60*C/10}} DH pour 50 palettes à {{400*30*S+5000*L+480*C/10}} DH pour 400 palettes, hors taxes et hors transport.
+? Quel poste coûte le plus cher ?
+= Le stockage, dans les trois profils. C’est différent pour une boutique en ligne, où la livraison domine.
+? Peut-on réduire le budget sans changer de prestataire ?
+= Oui. Réduire les palettes dormantes a un effet immédiat si vous payez au nombre de palettes présentes.
+
+@@ premiere-commande-grande-distribution-logistique
+t: Première commande d’une enseigne : organiser la logistique en trois semaines
+s: Première commande GMS : la logistique en 3 semaines
+d: Une enseigne vous passe sa première commande ? Le plan sur 3 semaines : cahier des charges, palettes, étiquettes, livraison et coût par carton.
+c: projet
+k: livrer grande surface Maroc fournisseur, première commande GMS, logistique fournisseur grande distribution
+img: preparation
+src: baro,arrete
+svc: preparation-de-commandes-casablanca|Préparation de commandes à Casablanca
+cq: Une enseigne attend votre livraison ?
+cp: Envoyez le cahier des charges, la commande et la date. Tecxodus vérifie les exigences d’étiquetage et de palettisation avant de chiffrer.
+wa: Bonjour Tecxodus, je dois livrer une enseigne de grande distribution. Enseigne : … Date de livraison : … Cartons ou palettes : … Étiquetage demandé : …
+r: preparation-commandes-gms,livraison-rendez-vous-grande-distribution,etiquette-palette-sscc-reception,prix-preparation-commandes-b2b-maroc
+---
+> Une première commande d’enseigne se perd rarement sur le prix. Elle se perd sur une étiquette illisible, une palette trop haute ou un rendez-vous manqué. Trois semaines suffisent si vous lisez le cahier des charges le premier jour et préparez une palette d’essai avant la fin de la première semaine.
+## Semaine 1 : comprendre et tester
+1. Demandez le cahier des charges logistique à jour.
+2. Relevez cinq exigences : palette, hauteur, étiquette, documents, dates.
+3. Vérifiez les codes-barres du produit et du carton.
+4. Montez une palette d’essai et photographiez les quatre faces.
+5. Envoyez les photos à votre contact et demandez une réponse écrite.
+Cette dernière étape coûte dix minutes. Elle évite de refaire 40 palettes.
+## Semaine 2 : préparer
+- réservez le stock de la commande, sans y toucher pour d’autres clients ;
+- préparez par magasin ou par plateforme, selon la commande ;
+- contrôlez les dates limites palette par palette ;
+- éditez le bon de livraison avec le numéro de commande de l’enseigne.
+## Semaine 3 : livrer
+|Jour|Action|
+|J−5|prendre le rendez-vous|
+|J−3|confirmer le camion et le nombre de palettes|
+|J−1|contrôler les étiquettes et charger|
+|Jour J|livrer, obtenir le bon signé|
+|J+1|traiter les réserves et envoyer la facture|
+## Combien coûte cette préparation ?
+Exemple : 24 palettes, 960 cartons, une étiquette par carton et une par palette.
+|Poste|Calcul|Montant|
+|Prélèvement des cartons|960 × {{H/150}} DH|{{960*H/150}} DH|
+|Étiquettes carton|960 × {{H/200}} DH|{{960*H/200}} DH|
+|Filmage|24 × {{H/15}} DH|{{24*H/15}} DH|
+|Chargement|24 × {{C/10}} DH|{{24*C/10}} DH|
+|**Total**||**{{960*H/150+960*H/200+24*H/15+24*C/10}} DH, soit {{(960*H/150+960*H/200+24*H/15+24*C/10)/960}} DH par carton**|
+Le film, les étiquettes, les palettes et le transport s’ajoutent. Intégrez ces montants dans votre prix de vente avant de signer, pas après.
+## Les trois coûts cachés
+- **Les palettes :** l’enseigne les rend-elle, les échange-t-elle, ou sont-elles perdues ?
+- **Les pénalités :** retard, manquant, étiquette absente. Lisez le barème.
+- **Le délai de paiement :** vous financez le stock et la logistique jusqu’au règlement.
+## Faire soi-même ou confier ?
+Pour une commande unique de quelques palettes, votre équipe peut suffire. Confiez l’opération si vous n’avez ni quai, ni imprimante d’étiquettes, ni personne pour contrôler 960 cartons en deux jours. Tecxodus a déjà préparé des opérations destinées à Marjane, Carrefour, BIM et Kazyon.
+? Combien de temps faut-il pour préparer une première livraison GMS ?
+= Trois semaines sont confortables. En dix jours, c’est possible si les codes-barres et les emballages sont déjà conformes.
+? Que se passe-t-il si la palette est refusée ?
+= Elle revient à votre charge et la commande peut être réduite ou pénalisée. Faites valider une palette d’essai pour réduire ce risque.
+? Faut-il livrer chaque magasin ou une plateforme ?
+= Cela dépend de l’enseigne et du produit. La commande indique l’adresse. Une livraison par magasin demande une préparation et des documents séparés.

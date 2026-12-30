@@ -11,7 +11,7 @@ wa: Bonjour Tecxodus, je souhaite un devis pour de la préparation de commandes.
 kpi: {{L}} DH|par ligne de commande||{{S}} DH|par palette et par jour de stockage||1 000 000|commandes par an : capacité de traitement||WMS|accès client au stock et aux préparations
 type: Préparation de commandes : picking, contrôle, emballage, étiquetage, mise à disposition
 offers: Préparation de commande|{{L}}|par ligne de commande||Stockage|{{S}}|par palette et par jour
-rel: pick-and-pack-maroc-entrepot,prix-preparation-commandes-b2b-maroc,preparation-commandes-gms,reduire-erreurs-preparation,sla-preparation-commandes,preparation-commandes-fulfillment-difference
+rel: premiere-commande-grande-distribution-logistique,reapprovisionner-reseau-magasins-entrepot-central,coffrets-ramadan-2027-delai-budget,reetiquetage-urgent-stock-importe,pick-and-pack-maroc-entrepot,prix-preparation-commandes-b2b-maroc,preparation-commandes-gms,reduire-erreurs-preparation,sla-preparation-commandes,preparation-commandes-fulfillment-difference
 ---
 > La préparation de commandes consiste à prélever les articles en stock, les contrôler, les emballer et les remettre au transport. Chez Tecxodus, à Casablanca, une ligne simple coûte environ {{L}} DH hors taxes. Dix cartons du même article comptent pour une seule ligne, avec un complément possible au-delà d’un seuil fixé au devis.
 ## Ce que nous prenons en charge
@@ -147,7 +147,7 @@ wa: Bonjour Tecxodus, je cherche un espace de stockage à Casablanca.
 kpi: 50–84 DH|par m² et par mois, loyers relevés||15–25 %|de charges en plus du loyer||{{S}} DH|par palette et par jour, sans bail||100–20 000 m²|de surface modulable chez Tecxodus
 type: Stockage de marchandises à la palette avec service, solution de remplacement à la location d’un entrepôt
 offers: Stockage|{{S}}|par palette et par jour
-rel: entrepot-propre-ou-3pl-cout,prix-stockage-palette-casablanca,stock-debord-ponctuel-externaliser,calcul-surface-entrepot-zones,questions-visite-entrepot-logistique,entrepot-plateforme-logistique-centre-distribution
+rel: fin-bail-entrepot-vider-60-jours,stocker-quelques-palettes-casablanca,conteneur-arrive-sans-entrepot-casablanca,entrepot-propre-ou-3pl-cout,prix-stockage-palette-casablanca,stock-debord-ponctuel-externaliser,calcul-surface-entrepot-zones,questions-visite-entrepot-logistique,entrepot-plateforme-logistique-centre-distribution
 src: 1
 ---
 > À Casablanca, les annonces d’entrepôts que nous avons relevées fin décembre 2026 demandent de 50 à 84 DH par m² et par mois, avant charges, personnel et matériel. Tecxodus propose une autre solution à Aïn Sebaâ : du stockage avec service, à environ {{S}} DH hors taxes par palette et par jour.
@@ -210,7 +210,7 @@ wa: Bonjour Tecxodus, je souhaite étudier l’externalisation de ma logistique.
 kpi: {{S}} DH|par palette et par jour||{{L}} DH|par ligne préparée||{{V}} DH|par colis livré au Maroc||100–20 000 m²|de surface modulable
 type: Externalisation logistique : réception, stockage, préparation, copacking, distribution, retours
 offers: Stockage|{{S}}|par palette et par jour||Préparation de commande|{{L}}|par ligne de commande||Livraison d’un colis partout au Maroc|{{V}}|par livraison
-rel: tarifs-prestations-3pl-maroc-grille,logistique-3pl-maroc-definition,audit-flux-avant-externalisation-logistique,matrice-responsabilites-client-3pl-entrepot,demarrage-nouveau-prestataire-entrepot,comparer-offres-prestataires-logistiques-perimetre
+rel: budget-logistique-mensuel-distributeur,changer-prestataire-logistique-maroc,usine-stock-produits-finis-externaliser,fournisseur-europeen-stock-casablanca,quand-externaliser-expedition-boutique-en-ligne,tarifs-prestations-3pl-maroc-grille,logistique-3pl-maroc-definition,audit-flux-avant-externalisation-logistique,matrice-responsabilites-client-3pl-entrepot,demarrage-nouveau-prestataire-entrepot,comparer-offres-prestataires-logistiques-perimetre
 ---
 > Externaliser sa logistique, c’est confier à un prestataire, appelé 3PL, le stockage, la préparation ou la distribution de ses produits. Au Maroc, comptez à titre d’exemple {{S}} DH par palette et par jour, {{L}} DH par ligne préparée et {{V}} DH par colis livré, hors taxes et selon devis.
 ## Trouvez la prestation qui correspond à votre besoin

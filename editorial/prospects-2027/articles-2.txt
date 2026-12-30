@@ -1,0 +1,307 @@
+@@ quand-externaliser-expedition-boutique-en-ligne
+t: Boutique en ligne : à partir de combien de commandes arrêter d’expédier soi-même ?
+s: Boutique en ligne : quand externaliser l’expédition ?
+d: À partir de combien de commandes par jour confier l’expédition de votre boutique ? Le calcul pour 5, 20 et 60 commandes et les signes à surveiller.
+c: projet
+k: externalisation logistique e-commerce, externaliser expédition boutique en ligne Maroc, fulfillment Maroc petite boutique
+img: preparation
+src: baro
+svc: logistique-ecommerce-maroc|Logistique e-commerce au Maroc
+cq: Vos commandes prennent toutes vos soirées ?
+cp: Envoyez votre plateforme, vos commandes par jour et le nombre de références. Tecxodus chiffre le stockage, la préparation, la livraison et l’encaissement.
+wa: Bonjour Tecxodus, je souhaite confier l’expédition de ma boutique en ligne. Plateforme : … Commandes par jour : … Références : … Villes principales : …
+r: prix-fulfillment-maroc-dh,stockage-ecommerce-lancement,logistique-ecommerce-externalisee-maroc,encaissement-cod-reversement-maroc
+---
+> En dessous de 5 commandes par jour, expédiez vous-même : vous apprenez vos produits et vos clients. Vers 20 commandes par jour, la préparation occupe déjà près de 70 heures par mois et l’externalisation devient intéressante. Au-delà de 50, la question n’est plus le coût, mais la qualité.
+## Le temps que personne ne compte
+Imprimer, chercher l’article, emballer, étiqueter, remettre au livreur : comptez environ huit minutes par commande quand on travaille seul. Sur 26 jours ouvrés :
+|Commandes par jour|Commandes par mois|Temps de préparation|
+|5|130|{{Math.round(130*8/60)}} heures|
+|20|520|{{Math.round(520*8/60)}} heures|
+|60|1 560|{{Math.round(1560*8/60)}} heures|
+Chronométrez dix commandes réelles pour remplacer notre hypothèse de huit minutes.
+## Le coût à 20 commandes par jour
+|Poste|Chez vous|Chez un prestataire|
+|Préparation|{{Math.round(520*8/60)}} h au SMIG avec charges : {{520*8/60*SMIG*(1+CH)}} DH|520 commandes × 2 lignes : {{1040*L}} DH|
+|Stockage|votre local|5 palettes : {{5*30*S}} DH|
+|**Total**|**{{520*8/60*SMIG*(1+CH)}} DH, plus le local**|**{{1040*L+5*30*S}} DH**|
+L’emballage et la livraison sont à payer dans les deux cas. Les prix du prestataire sont des tarifs d’exemple hors taxes : demandez le minimum mensuel, qui peut changer le résultat pour une petite boutique.
+## Ce que le calcul ne montre pas
+Le plus cher n’est pas le salaire. C’est ce que vous ne faites pas pendant ces 70 heures : confirmer les commandes, améliorer les fiches, négocier avec le fournisseur, lancer une publicité. Une seule vente de plus par jour vaut souvent davantage que l’économie sur la préparation.
+## Les cinq signes qu’il est temps
+1. Vous vendez un article qui n’est plus en stock.
+2. Les colis partent le lendemain alors que vous promettez le jour même.
+3. Les retours s’empilent sans être contrôlés.
+4. Vous refusez une promotion par peur de ne pas suivre.
+5. Vous ne savez plus quel livreur vous doit quel encaissement.
+Le cinquième signe coûte de l’argent chaque semaine. Voir [encaissement et reversement COD](@encaissement-cod-reversement-maroc).
+## Les cas où il vaut mieux attendre
+- vos produits changent toutes les semaines ;
+- chaque commande est personnalisée à la main ;
+- vous n’avez pas encore de codes ou de noms fixes pour vos références ;
+- vos ventes dépendent d’une seule publicité, qui peut s’arrêter demain.
+## Passer le relais sans casse
+Commencez avec vos dix meilleures ventes. Gardez le reste chez vous pendant un mois. Comparez trois chiffres : délai d’expédition, erreurs et taux de livraison. Si les trois s’améliorent, transférez la suite. Chez Tecxodus, les boutiques Shopify, YouCan et WooCommerce se connectent au WMS ; les autres peuvent envoyer un fichier.
+? À partir de combien de commandes externaliser sa logistique e-commerce ?
+= Souvent entre 15 et 25 commandes par jour. En dessous, le minimum mensuel du prestataire peut annuler le gain.
+? Vais-je perdre le contrôle de mon stock ?
+= Non, si vous avez un accès au stock en temps réel et un inventaire régulier. Demandez une démonstration avant de signer.
+? Puis-je garder mon emballage personnalisé ?
+= Oui en général. Fournissez les boîtes et une consigne avec photo. Chaque geste en plus se chiffre.
+
+@@ reapprovisionner-reseau-magasins-entrepot-central
+t: Réapprovisionner un réseau de magasins depuis un seul entrepôt à Casablanca
+s: Réapprovisionner ses magasins : entrepôt central
+d: Approvisionner 5 à 30 magasins au Maroc depuis un stock central : rythme de livraison, préparation par magasin et budget calculé pour 12 boutiques.
+c: projet
+k: logistique réseau de magasins Maroc, entrepôt centre de distribution, approvisionner boutiques franchise
+img: expedition
+src: baro
+svc: preparation-de-commandes-casablanca|Préparation de commandes à Casablanca
+cq: Vous gérez plusieurs points de vente ?
+cp: Envoyez la liste des villes, le rythme souhaité et un exemple de réassort. Tecxodus chiffre le stock central, la préparation par magasin et la livraison.
+wa: Bonjour Tecxodus, je souhaite approvisionner plusieurs magasins depuis un stock central. Nombre de magasins : … Villes : … Livraisons par semaine : … Palettes en stock : …
+r: entrepot-plateforme-logistique-centre-distribution,livraison-marchandises-plusieurs-destinations,gestion-stock-omnicanal-entrepot,preparation-commandes-gms
+---
+> Dès cinq ou six magasins, un stock central évite de garder partout les mêmes réserves. Pour 12 boutiques livrées une fois par semaine, notre exemple donne {{40*30*S+1200*L+144*V}} DH hors taxes par mois, soit environ {{(40*30*S+1200*L+144*V)/12}} DH par magasin, stockage, préparation et livraison compris.
+## Le problème des réserves de magasin
+Chaque boutique garde « un peu de tout ». Résultat : la taille 38 manque à Rabat pendant que trois paires dorment à Fès. Le stock total est élevé et les ruptures continuent. Un stock central garde la réserve à un seul endroit et l’envoie là où elle se vend.
+## Le budget pour 12 boutiques
+Hypothèse : 40 palettes en stock central, un réassort par semaine, 25 lignes et 3 cartons par envoi.
+|Poste|Calcul|Par mois|
+|Stockage|40 × 30 × {{S}} DH|{{40*30*S}} DH|
+|Préparation|12 × 4 × 25 = 1 200 lignes × {{L}} DH|{{1200*L}} DH|
+|Livraison|12 × 4 × 3 = 144 colis × {{V}} DH|{{144*V}} DH|
+|**Total**||**{{40*30*S+1200*L+144*V}} DH**|
+La livraison représente la moitié du budget. Grouper trois cartons sur une seule livraison ou passer par une tournée change donc plus le total qu’une remise sur la préparation. Emballage et réceptions s’ajoutent.
+## Quel rythme choisir ?
+|Rythme|Convient à|Attention|
+|Deux fois par semaine|petites réserves, produits qui tournent vite|coût de livraison|
+|Une fois par semaine|la plupart des boutiques|jour fixe à tenir|
+|Tous les 15 jours|accessoires, références lentes|risque de rupture|
+Le même magasin peut avoir deux rythmes : chaque semaine pour les 20 meilleures ventes, tous les 15 jours pour le reste.
+## Qui décide des quantités ?
+1. **Le magasin commande :** simple, mais chacun se couvre.
+2. **Le siège envoie :** cohérent, mais loin du terrain.
+3. **Un seuil déclenche :** chaque vente fait baisser le stock du magasin ; sous le seuil, l’entrepôt prépare.
+La troisième méthode demande des ventes fiables et transmises chaque jour. Beaucoup de réseaux commencent par la deuxième, avec une correction possible par le responsable de magasin.
+## Faciliter la vie du magasin
+- cartons étiquetés par rayon ;
+- liste de colisage dans le premier carton, pas dans le dernier ;
+- livraison avant l’ouverture ou à une heure creuse ;
+- jour fixe, pour prévoir une personne ;
+- retour des invendus dans le même passage.
+Un vendeur qui range en vingt minutes au lieu d’une heure retourne plus vite auprès des clients.
+## Ouvrir le treizième magasin
+Avec un stock central, l’ouverture devient une commande particulière : l’assortiment de base, le mobilier léger, les sacs et la PLV partent ensemble. Préparez une liste type une fois, puis réutilisez-la.
+? À partir de combien de magasins créer un stock central ?
+= Souvent à partir de cinq ou six. Avec deux magasins proches, un transfert direct suffit.
+? Faut-il un entrepôt par région ?
+= Rarement pour moins de 30 magasins. Un stock à Casablanca couvre les grandes villes en une journée de route ou une nuit.
+? Peut-on servir aussi la boutique en ligne ?
+= Oui, le même stock peut servir les deux, à condition de réserver une quantité pour chaque canal.
+
+@@ coffrets-ramadan-2027-delai-budget
+t: Coffrets Ramadan 2027 : délai et budget pour 1 000 à 10 000 pièces
+s: Coffrets Ramadan 2027 : délai et budget de montage
+d: Monter des coffrets pour le Ramadan 2027 : compte à rebours, budget pour 1 000, 5 000 et 10 000 coffrets, et composants à commander en premier.
+c: projet
+k: coffret ramadan entreprise Maroc, montage coffrets Casablanca, conditionnement coffret cadeau
+img: preparation
+src: baro
+svc: preparation-de-commandes-casablanca|Préparation de commandes à Casablanca
+cq: Des coffrets à monter avant le Ramadan ?
+cp: Envoyez la photo ou la liste des composants, la quantité et la date de livraison. Tecxodus vérifie le délai et chiffre le montage.
+wa: Bonjour Tecxodus, j’ai des coffrets à faire monter pour le Ramadan. Quantité : … Composants par coffret : … Date de livraison : … Livraison : une adresse ou plusieurs ?
+r: prix-copacking-maroc,preparation-kit-coffret-entrepot,preparer-stock-ramadan-logistique-maroc,nouvel-an-chinois-2027-importateurs-maroc
+---
+> Le Ramadan 2027 est attendu autour du 8 février, selon l’observation de la lune. Pour livrer des coffrets une semaine avant, les composants doivent être réunis au plus tard le 12 janvier. Le montage d’un coffret de 4 à 6 éléments coûte environ {{H/40}} à {{H/20}} DH hors taxes, sans les composants.
+## Le compte à rebours
+|Date|Étape|
+|avant le 5 janvier|composition validée, composants disponibles au Maroc|
+|5 au 12 janvier|réception, comptage, coffret modèle signé|
+|13 au 25 janvier|montage et contrôle|
+|26 janvier au 1er février|livraison aux clients ou aux magasins|
+|vers le 8 février|début attendu du Ramadan|
+Une boîte importée qui n’est pas encore partie arrivera trop tard. À cette date, choisissez une boîte fabriquée localement ou un emballage déjà en stock.
+## Combien de temps pour les monter ?
+Une personne monte environ 20 à 40 coffrets de 4 à 6 éléments à l’heure.
+|Quantité|Heures de travail|Avec 5 personnes, 8 h par jour|Montage|
+|1 000|25 à 50 h|1 à 2 jours|{{1000*H/40}} à {{1000*H/20}} DH|
+|5 000|125 à 250 h|4 à 7 jours|{{5000*H/40}} à {{5000*H/20}} DH|
+|10 000|250 à 500 h|7 à 13 jours|{{10000*H/40}} à {{10000*H/20}} DH|
+Un ruban noué à la main ou une carte personnalisée peut doubler le temps. Faites chronométrer dix coffrets avant de fixer le prix.
+## Le composant qui bloque tout
+Dix mille coffrets avec cinq éléments demandent 50 000 pièces. S’il manque 300 boîtes de dattes ou 300 étiquettes, 300 coffrets restent ouverts. Commandez 2 à 3 % de plus pour chaque composant, surtout ceux qui cassent.
+## Choisir une composition facile à monter
+- des éléments qui tiennent sans calage compliqué ;
+- une boîte qui se ferme sans colle ;
+- un seul sens de montage ;
+- des produits dont la date limite dépasse largement la fête ;
+- un carton d’expédition prévu dès le départ.
+Si le coffret contient des aliments, vérifiez les règles d’étiquetage et les conditions exigées du lieu de conditionnement avant de lancer.
+## Livrer une adresse ou cinq cents ?
+Une livraison en palettes chez vous coûte peu par coffret. Cinq cents cadeaux envoyés à des clients différents deviennent 500 colis : à {{V}} DH chacun, la livraison atteint {{500*V}} DH. Préparez un fichier propre avec nom, téléphone, ville et adresse. Les adresses incomplètes causent la plupart des retours.
+## Prévoir l’après
+Gardez une petite quantité de composants non montés. Ils restent vendables à l’unité, alors qu’un coffret Ramadan invendu devra être démonté.
+? Combien coûte le montage d’un coffret ?
+= Environ {{H/40}} à {{H/20}} DH hors taxes pour 4 à 6 éléments, hors boîte, produits et livraison.
+? Quand faut-il commencer pour le Ramadan 2027 ?
+= Début janvier pour quelques milliers de coffrets. La réception de tous les composants compte plus que la date de montage.
+? Peut-on monter les coffrets chez nous ?
+= Tecxodus peut étudier une opération sur votre site si l’espace et les produits le permettent. Demandez les deux prix.
+
+@@ reetiquetage-urgent-stock-importe
+t: Réétiquetage urgent d’un stock importé : corriger 20 000 unités en cinq jours
+s: Réétiquetage urgent à Casablanca : 20 000 unités
+d: Étiquette manquante ou erronée sur un lot importé ? Le plan en 5 jours, l’équipe nécessaire et le coût pour 5 000, 20 000 et 50 000 unités.
+c: projet
+k: réétiquetage urgent Casablanca, étiquetage produits importés Maroc, corriger étiquette lot
+img: operations
+src: baro
+svc: preparation-de-commandes-casablanca|Préparation de commandes à Casablanca
+cq: Un lot bloqué à cause d’une étiquette ?
+cp: Envoyez une photo du produit, de l’étiquette actuelle et de la nouvelle, avec la quantité et la date limite. Tecxodus vérifie la cadence et vous donne un prix.
+wa: Bonjour Tecxodus, j’ai un lot à réétiqueter. Produit : … Quantité : … Étiquette prête : oui ou non. Lieu du stock : … Date limite : …
+r: prix-etiquetage-reetiquetage-maroc,etiquetage-reetiquetage-produit-entrepot,reetiquetage-cosmetiques-entrepot-regles,certificat-conformite-import-maroc
+---
+> Poser une étiquette simple sur 20 000 unités demande 50 à 100 heures de travail, soit deux à trois personnes pendant cinq jours. Le coût se situe autour de {{20000*H/400}} à {{20000*H/200}} DH hors taxes, sans l’ouverture des cartons ni les étiquettes. Mais avant de coller, faites valider le texte.
+## Jour 1 : comprendre l’erreur
+|Situation|Réponse habituelle|
+|Mention absente|étiquette ajoutée à un endroit libre|
+|Texte faux|étiquette de couverture, si la règle l’autorise|
+|Code-barres illisible|nouveau code, test au lecteur|
+|Date ou lot erroné|arrêt : accord du fabricant et contrôle de la règle|
+Ne masquez jamais une date limite, un numéro de lot ou un avertissement sans validation écrite. Pour un cosmétique, un dispositif médical ou un aliment, la règle du secteur décide, pas l’urgence.
+## Jour 2 : tester sur 50 unités
+Collez, attendez une nuit, puis frottez, pliez, mettez au froid si le produit y va. Une étiquette qui se décolle sur 20 000 unités coûte deux fois l’opération. Signez une unité modèle : elle sert de référence à toute l’équipe.
+## Jours 3 à 5 : produire
+|Quantité|Heures de pose|Personnes pour 3 jours|Coût de pose|
+|5 000|13 à 25 h|1 à 2|{{5000*H/400}} à {{5000*H/200}} DH|
+|20 000|50 à 100 h|3 à 5|{{20000*H/400}} à {{20000*H/200}} DH|
+|50 000|125 à 250 h|6 à 11|{{50000*H/400}} à {{50000*H/200}} DH|
+Calcul basé sur 200 à 400 poses à l’heure par personne et huit heures par jour. Un film à retirer, un étui à ouvrir ou une ancienne étiquette à décoller fait chuter la cadence.
+## Ne pas mélanger les unités faites et à faire
+1. Une zone pour le stock à traiter, une autre pour le stock fini.
+2. Une marque visible sur chaque carton terminé.
+3. Un comptage par palette, matin et soir.
+4. Un contrôle par échantillon, noté.
+5. Les étiquettes restantes comptées, puis détruites ou rendues.
+Le point 5 paraît excessif. Il prouve pourtant que toutes les unités prévues ont reçu leur étiquette.
+## Sur place ou en entrepôt ?
+Si le stock est déjà chez vous, déplacer l’équipe évite deux transports. S’il vient d’arriver du port, faites l’opération avant la mise en stock : vous ne manipulez les cartons qu’une fois. Demandez les deux solutions dans le même devis.
+## Éviter que cela recommence
+Faites valider l’étiquette par votre transitaire ou votre responsable réglementaire avant la production. Demandez au fournisseur une photo de l’unité, de l’étui et du carton. Une photo reçue avant le départ vaut cinq jours de travail à l’arrivée.
+? Combien coûte le réétiquetage de 20 000 produits ?
+= Environ {{20000*H/400}} à {{20000*H/200}} DH hors taxes pour la pose simple. L’ouverture des cartons, les étiquettes et le contrôle s’ajoutent.
+? Peut-on coller une étiquette par-dessus l’ancienne ?
+= Parfois. Cela dépend du produit et de l’information couverte. Demandez une validation écrite avant de commencer.
+? En combien de temps peut-on commencer ?
+= Dès que l’étiquette est validée et imprimée, si l’équipe est disponible. L’impression est souvent l’étape la plus longue.
+
+@@ fin-bail-entrepot-vider-60-jours
+t: Fin de bail ou entrepôt à quitter : vider et reloger le stock en 60 jours
+s: Quitter son entrepôt : reloger le stock en 60 jours
+d: Fin de bail, vente du local ou dépôt trop petit : le plan sur 60 jours pour trier, transférer et reloger 300 palettes, avec camions et budget.
+c: projet
+k: déménagement entrepôt Casablanca, transfert stock entrepôt, fin de bail dépôt
+img: stockage
+src: baro
+svc: entrepot-a-louer-casablanca|Entrepôt à louer à Casablanca
+cq: Une date de sortie approche ?
+cp: Envoyez la date, le nombre de palettes et l’adresse actuelle. Tecxodus étudie le transfert, le stockage à la palette et la reprise de vos expéditions.
+wa: Bonjour Tecxodus, je dois quitter mon entrepôt. Date limite : … Palettes : … Rayonnages : oui ou non. Adresse actuelle : … Expéditions par semaine : …
+r: transferer-stock-entrepot,entrepot-propre-ou-3pl-cout,stock-debord-ponctuel-externaliser,changer-prestataire-logistique-maroc
+---
+> Commencez par réduire le stock, pas par chercher un local. Sur 300 palettes, il est fréquent d’en trouver des dizaines à vendre, regrouper ou jeter. Il faut ensuite environ dix semi-remorques et {{2*300*C/10}} DH de manutention hors taxes. En 60 jours, c’est faisable sans arrêter les livraisons.
+## Jours 1 à 15 : trier
+|Groupe|Décision|
+|Vendu chaque semaine|transférer en dernier|
+|Vendu chaque mois|transférer en premier|
+|Pas vendu depuis six mois|solder, retourner ou donner|
+|Abîmé ou périmé|éliminer selon la règle du produit|
+|Palettes incomplètes|regrouper avant le départ|
+Chaque palette qui ne part pas économise un transport, deux manutentions et {{30*S}} DH de stockage par mois.
+## Jours 10 à 25 : choisir la destination
+Trois options, à chiffrer en parallèle :
+1. **Un nouveau bail :** adapté à un stock stable et important. Comptez le dépôt de garantie, les travaux et les rayonnages.
+2. **Un prestataire à la palette :** pas de bail ni de matériel, prix lié au stock réel.
+3. **Les deux :** un petit local pour les ventes courantes, le reste chez un prestataire.
+Avec un délai court, la deuxième option peut servir de relais pendant que vous cherchez le bon local.
+## Jours 25 à 50 : transférer
+Pour 300 palettes Europe non superposées :
+|Poste|Calcul|Résultat|
+|Camions|300 ÷ 33|10 semi-remorques|
+|Chargement|300 × {{C/10}} DH|{{300*C/10}} DH|
+|Déchargement|300 × {{C/10}} DH|{{300*C/10}} DH|
+|Rythme|2 camions par jour|5 jours|
+|Stockage ensuite|300 × {{S}} DH|{{300*S}} DH par jour|
+Étalez sur deux ou trois semaines plutôt que sur un week-end. Une erreur découverte au deuxième camion se corrige ; découverte au dixième, elle est partout.
+## Le plan de chargement
+- numérotez chaque palette avec une étiquette unique ;
+- notez la référence et la quantité dans un seul fichier ;
+- scannez ou cochez au départ et à l’arrivée ;
+- signez l’écart de chaque camion le jour même.
+Un numéro au départ sans contrôle à l’arrivée ne prouve rien.
+## Jours 50 à 60 : rendre les lieux
+Démontez les rayonnages après le dernier camion, avec une entreprise compétente. Réparez le sol, résiliez l’électricité et l’assurance à la bonne date. Faites un état des lieux avec photos. Relisez votre bail pour le préavis et la remise en état : en cas de doute, demandez conseil à un professionnel du droit.
+## L’erreur la plus chère
+Attendre d’avoir trouvé le local parfait. À trois semaines de la date, il ne reste que les solutions d’urgence et les prix élevés. Réservez une solution de repli dès le premier mois, même si vous espérez ne pas l’utiliser.
+? Combien de camions faut-il pour déménager un entrepôt ?
+= Divisez vos palettes au sol par 33 pour des semi-remorques. Pour 300 palettes, il en faut dix.
+? Peut-on continuer à livrer pendant le transfert ?
+= Oui, en gardant les meilleures ventes sur l’ancien site jusqu’à la dernière semaine.
+? Que faire des rayonnages ?
+= Les réutiliser, les revendre ou les laisser au locataire suivant avec un accord écrit. Faites vérifier leur état avant tout remontage.
+
+@@ usine-stock-produits-finis-externaliser
+t: Usine saturée : sortir les produits finis pour libérer de l’espace de production
+s: Usine saturée : externaliser les produits finis
+d: Votre usine stocke au lieu de produire ? Sortir 120 palettes de produits finis : espace libéré, coût mensuel, navettes et limites, avec un exemple.
+c: projet
+k: externaliser stock produits finis, stockage industriel Casablanca, usine manque de place stockage
+img: stockage
+src: baro
+svc: externalisation-logistique-maroc|Externalisation logistique au Maroc
+cq: Votre production manque de place ?
+cp: Envoyez le nombre de palettes produites et expédiées par semaine, le produit et l’adresse de l’usine. Tecxodus chiffre la navette, le stockage et les départs clients.
+wa: Bonjour Tecxodus, notre usine manque de place. Palettes de produits finis : … Production par semaine : … Expéditions par semaine : … Ville de l’usine : …
+r: externalisation-entrepot-grande-entreprise,entreposage-pieces-detachees-industrielles,rotation-stock-references-lentes,budget-logistique-mensuel-distributeur
+---
+> Sortir 120 palettes de produits finis libère environ 230 m² au sol si elles sont posées sans rayonnage. Leur stockage externe coûte {{120*30*S}} DH hors taxes par mois au tarif d’exemple. L’opération est rentable quand cet espace permet d’ajouter une ligne, une équipe ou un marché.
+## Combien de place gagnez-vous vraiment ?
+Une palette Europe couvre 0,96 m². Avec les allées, comptez environ le double quand elle est posée au sol.
+|Palettes sorties|Surface libérée environ|Stockage externe par mois|
+|60|115 m²|{{60*30*S}} DH|
+|120|230 m²|{{120*30*S}} DH|
+|240|460 m²|{{240*30*S}} DH|
+Si vos palettes sont sur rayonnage, la surface gagnée est plus faible. Mesurez votre zone réelle avant de décider.
+## Quoi sortir en premier
+1. Les produits finis déjà vendus mais pas encore enlevés.
+2. Les références fabriquées en grande série et vendues lentement.
+3. Les emballages achetés pour plusieurs mois.
+Gardez sur place les matières utilisées chaque jour et les produits en attente de contrôle qualité. Les déplacer ajoute des trajets et des risques d’erreur.
+## La navette : le vrai coût à surveiller
+Une usine qui produit 60 palettes par semaine a besoin d’environ deux semi-remorques. Remplissez-les : une navette à moitié vide double le coût de transport par palette. Trois règles simples :
+- un jour et une heure fixes ;
+- un camion qui part seulement plein, sauf urgence ;
+- un retour avec des emballages ou des palettes vides.
+Mieux encore : faites partir les clients directement de l’entrepôt externe. La marchandise ne revient jamais à l’usine.
+## Un exemple mensuel
+Pour 120 palettes en stock, 240 palettes qui entrent et 240 qui sortent :
+|Poste|Calcul|Montant|
+|Stockage|120 × 30 × {{S}} DH|{{120*30*S}} DH|
+|Entrées|240 × {{C/10}} DH|{{240*C/10}} DH|
+|Sorties|240 × {{C/10}} DH|{{240*C/10}} DH|
+|**Total**||**{{120*30*S+480*C/10}} DH hors navette**|
+Divisez ce total par 240 : cela fait {{(120*30*S+480*C/10)/240}} DH par palette vendue. C’est ce chiffre qu’il faut comparer à la marge gagnée par la production supplémentaire.
+## Le numéro de lot ne doit pas se perdre
+Transmettez avec chaque camion la référence, le lot, la date de fabrication et la quantité. L’entrepôt pourra livrer le plus ancien en premier et retrouver un lot en cas de rappel. Sans cette liste, l’externalisation déplace le désordre au lieu de le régler.
+## Quand il vaut mieux agrandir
+Si la production vient chercher la même palette plusieurs fois par semaine, si le produit exige une installation spéciale, ou si vos volumes sont stables pour dix ans, un bâtiment sur place peut coûter moins cher. Faites le calcul sur cinq ans, travaux compris.
+? Combien coûte le stockage externe de 120 palettes ?
+= Environ {{120*30*S}} DH hors taxes par mois au tarif d’exemple, plus les entrées, les sorties et la navette.
+? L’entrepôt peut-il livrer nos clients ?
+= Oui. Il prépare les commandes et les remet au transport. Vous évitez ainsi un retour à l’usine.
+? Comment suivre le stock à distance ?
+= Avec un accès au logiciel d’entrepôt et un inventaire régulier. Chez Tecxodus, chaque client dispose d’un accès WMS.

@@ -12,6 +12,7 @@ const WWW = 'https://www.tecxodus.com/blog/';
 const SUB = 'https://blog.tecxodus.com/';
 // Each batch keeps its publication date.
 const BATCHES = [
+  { files: ['prospects-2027/articles-1.txt', 'prospects-2027/articles-2.txt'], date: '2026-12-30', dateFr: '30 décembre 2026', label: 'Votre projet' },
   { files: ['transport-2027/articles-1.txt', 'transport-2027/articles-2.txt'], date: '2026-12-29', dateFr: '29 décembre 2026', label: 'Transport au Maroc' },
   { files: ['actu-2027/articles-1.txt', 'actu-2027/articles-2.txt'], date: '2026-12-29', dateFr: '29 décembre 2026', label: 'Fin 2026' },
   { files: ['prix-3pl/articles.txt'], date: '2026-12-28', dateFr: '28 décembre 2026', label: 'Prix en DH' },
@@ -25,7 +26,10 @@ const CLUSTERS = {
 };
 CLUSTERS.actu = { tag: 'Actualité logistique', ctaT: 'Un arrivage, un stock ou des commandes à organiser ?', ctaP: 'Décrivez vos produits, vos volumes et vos dates. Tecxodus étudie la réception, le stockage et la préparation à Casablanca.', wa: 'Bonjour Tecxodus, j’ai un besoin de réception, de stockage ou de préparation à Casablanca.' };
 CLUSTERS.transport = { tag: 'Transport et livraison', ctaT: 'Des palettes ou un camion à faire partir ?', ctaP: 'Envoyez les villes, le nombre de palettes, le poids et la date. Tecxodus répond avec un prix, avec ses propres camions ou un transporteur partenaire.', wa: 'Bonjour Tecxodus, je souhaite un prix pour un transport de marchandises.' };
+// Buyer situations: title, text, WhatsApp message and service page are set per article (cq, cp, wa, svc).
+CLUSTERS.projet = { tag: 'Solutions par activité' };
 const SOURCES = {
+  baro: ['https://www.tecxodus.com/barometre-prix-logistique-maroc/', 'Baromètre Tecxodus : tarifs et prix logistiques relevés au Maroc'],
   arrete: ['https://maroctl.com/routier/transport-de-marchandises/lois-et-reglements-transport-de-marchandises/arrete-n-1744-03-contrat-type-de-transport-routier-de-marchandises/', 'Arrêté n° 1744-03 : contrats types du transport routier de marchandises (texte repris par MarocTL)'],
   contrat: ['https://maroctl.com/routier/transport-de-marchandises/transport-national-international-de-marchandises/contrat-de-transport-routier-de-marchandise/', 'MarocTL : droits et obligations dans le contrat de transport'],
   poids: ['https://maroctl.com/routier/code-de-la-route/poids-et-dimensions-des-vehicules/', 'MarocTL : poids et dimensions des véhicules au Maroc'],
@@ -97,19 +101,29 @@ const IMAGES = {
 };
 // Existing articles that should point to the new ones.
 const BACKLINKS = {
+  'audit-flux-avant-externalisation-logistique': ['changer-prestataire-logistique-maroc', 'budget-logistique-mensuel-distributeur'],
+  'choisir-prestataire-entreposage-casablanca': ['changer-prestataire-logistique-maroc', 'stocker-quelques-palettes-casablanca'],
+  'marque-etrangere-vendre-maroc-ecommerce': ['fournisseur-europeen-stock-casablanca'],
+  'stockage-ecommerce-lancement': ['quand-externaliser-expedition-boutique-en-ligne'],
+  'logistique-ecommerce-externalisee-maroc': ['quand-externaliser-expedition-boutique-en-ligne'],
+  'entrepot-plateforme-logistique-centre-distribution': ['reapprovisionner-reseau-magasins-entrepot-central'],
+  'preparation-kit-coffret-entrepot': ['coffrets-ramadan-2027-delai-budget'],
+  'reetiquetage-cosmetiques-entrepot-regles': ['reetiquetage-urgent-stock-importe'],
+  'transferer-stock-entrepot': ['fin-bail-entrepot-vider-60-jours', 'changer-prestataire-logistique-maroc'],
+  'externalisation-entrepot-grande-entreprise': ['usine-stock-produits-finis-externaliser'],
   'comparer-offre-entreposage-transport': ['appel-offres-transport-grille-comparaison', 'prix-transport-marchandises-maroc'],
   'livraison-marchandises-plusieurs-destinations': ['transport-casablanca-fes-meknes-tournee', 'transport-casablanca-agadir-prix', 'transport-casablanca-oujda-nador'],
   'consolidation-expeditions-logistique': ['groupage-palettes-maroc-reduire-prix', 'messagerie-groupage-lot-partiel-choisir', 'retour-a-vide-prix-transport'],
-  'preparation-commandes-gms': ['livraison-rendez-vous-grande-distribution'],
+  'preparation-commandes-gms': ['livraison-rendez-vous-grande-distribution', 'premiere-commande-grande-distribution-logistique'],
   'palette-europe-120x80-entrepot': ['quel-camion-combien-palettes', 'metre-lineaire-plancher-calcul'],
   'choisir-emballage-expedition': ['ppwr-emballage-export-maroc-europe', 'petits-colis-maroc-europe-droit-3-euros', 'poids-volumetrique-colis-calcul'],
   'rendez-vous-quai-reception-fournisseur': ['attente-dechargement-facturation'],
   'prestataire-entreposage-transport': ['affretement-camion-complet-maroc', 'location-camion-chauffeur-ou-transporteur'],
   'importer-maroc-portnet-titre-avant-stockage': ['acompte-importateurs-3-pourcent-2027', 'droits-douane-2027-maroc-importateurs', 'certificat-conformite-import-maroc'],
   'importer-chine-ecommerce-maroc-stockage': ['fret-maritime-chine-casablanca-2027', 'nouvel-an-chinois-2027-importateurs-maroc', 'certificat-conformite-import-maroc'],
-  'entreposer-marchandises-importees-casablanca': ['congestion-port-casablanca-importateurs', 'surestaries-detention-conteneur-maroc', 'acompte-importateurs-3-pourcent-2027'],
+  'entreposer-marchandises-importees-casablanca': ['conteneur-arrive-sans-entrepot-casablanca', 'congestion-port-casablanca-importateurs', 'surestaries-detention-conteneur-maroc', 'acompte-importateurs-3-pourcent-2027'],
   'packing-list-reception-entrepot-import': ['surestaries-detention-conteneur-maroc', 'train-conteneurs-tanger-med-casablanca'],
-  'preparer-stock-ramadan-logistique-maroc': ['nouvel-an-chinois-2027-importateurs-maroc'],
+  'preparer-stock-ramadan-logistique-maroc': ['nouvel-an-chinois-2027-importateurs-maroc', 'coffrets-ramadan-2027-delai-budget'],
   'interface-wms-erp-echanges-donnees': ['facturation-electronique-maroc-logistique', 'intelligence-artificielle-entrepot-maroc'],
   'wms-gestion-entrepot-definition': ['intelligence-artificielle-entrepot-maroc', 'robots-entrepot-maroc-rentabilite'],
   'productivite-par-process-entrepot': ['robots-entrepot-maroc-rentabilite'],
@@ -133,7 +147,7 @@ const BACKLINKS = {
   'copacking-definition-entrepot': ['prix-copacking-maroc'], 'conditionnement-a-facon-logistique': ['prix-copacking-maroc'],
   'etiquetage-reetiquetage-produit-entrepot': ['prix-etiquetage-reetiquetage-maroc'], 'preparer-campagne-plv-entrepot': ['prix-logistique-plv-maroc'],
   'cross-docking-ou-entreposage': ['prix-cross-docking-casablanca'], 'gestion-retours-ecommerce-entrepot': ['prix-gestion-retours-maroc'],
-  'inventaire-stock-externalise': ['prix-inventaire-externalise-maroc'], 'depotage-conteneur-premier-importateur-maroc': ['prix-depotage-conteneur-casablanca'],
+  'inventaire-stock-externalise': ['prix-inventaire-externalise-maroc'], 'depotage-conteneur-premier-importateur-maroc': ['prix-depotage-conteneur-casablanca', 'conteneur-arrive-sans-entrepot-casablanca'],
   'importer-cosmetiques-maroc-guide': ['cout-importation-cosmetiques-budget', 'tarifs-ammps-enregistrement-certificats'],
   'enregistrement-produit-cosmetique-etapes': ['tarifs-ammps-enregistrement-certificats'], 'dossier-enregistrement-dispositif-medical': ['tarifs-ammps-enregistrement-certificats'],
   'declaration-etablissement-cosmetique-ammps': ['locaux-cosmetiques-sous-sol-interdit-ammps'], 'entrepot-3pl-produits-sante-cosmetiques': ['prix-stockage-cosmetiques-dispositifs-medicaux', 'locaux-cosmetiques-sous-sol-interdit-ammps'],
@@ -179,6 +193,7 @@ const titleOf = (slug) => {
 const errors = [];
 for (const a of articles) {
   if (!CLUSTERS[a.c]) errors.push(`${a.slug}: cluster`);
+  if (a.c === 'projet' && !(a.cq && a.cp && a.wa && /^[a-z-]+\|.+/.test(a.svc) && fs.existsSync(path.join(ROOT, a.svc.split('|')[0], 'index.html')))) errors.push(`${a.slug}: call to action`);
   if (!IMAGES[a.img]) errors.push(`${a.slug}: image`);
   if (articles.filter((x) => x.slug === a.slug).length > 1) errors.push(`${a.slug}: duplicate`);
   if (a.s.length > 62) errors.push(`${a.slug}: title ${a.s.length}`);
@@ -228,14 +243,17 @@ function render(body) {
 let seen = false;
 const STYLE = read(path.join(BLOG, 'prix-fulfillment-maroc-dh', 'index.html')).match(/<style>[\s\S]*?<\/style>/)[0]
   .replace(/\.kpis\{display:grid[\s\S]*?@media\(max-width:480px\)\{\.photos\{grid-template-columns:1fr\}\}/g, (m) => (seen ? '' : ((seen = true), m)))
-  .replace('</style>', '.warn{font-size:14px;background:#fff7e0;border:1px solid #f0dfa8;border-radius:12px;padding:14px 18px;margin:28px 0;color:#4d4120}.srcs li{margin-bottom:6px}</style>');
+  .replace('</style>', '.warn{font-size:14px;background:#fff7e0;border:1px solid #f0dfa8;border-radius:12px;padding:14px 18px;margin:28px 0;color:#4d4120}.srcs li{margin-bottom:6px}.quick{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:22px 0 8px}</style>');
 const ORG = { '@type': 'Organization', '@id': 'https://www.tecxodus.com/#business', name: 'Tecxodus', url: 'https://www.tecxodus.com/' };
 
 for (const a of articles) {
-  const c = CLUSTERS[a.c]; const canon = url(a.slug); const { html, faq, answer } = render(a.body);
+  const base = CLUSTERS[a.c]; const c = { ...base, ctaT: a.cq ? esc(a.cq) : base.ctaT, ctaP: a.cp ? esc(a.cp) : base.ctaP, wa: a.wa || base.wa }; const canon = url(a.slug);
+  const rendered = render(a.body); const { faq, answer } = rendered; const [svc, svcName] = (a.svc || '').split('|');
+  const quick = a.svc ? `<p class="quick"><a class="btn" href="https://wa.me/212663449200?text=${encodeURIComponent(c.wa)}" rel="noopener" target="_blank">Demander un prix sur WhatsApp ↗</a> <a href="https://www.tecxodus.com/${svc}/">${esc(svcName)}</a></p>\n` : '';
+  const html = quick + rendered.html;
   const img = `https://www.tecxodus.com/images/tecxodus-${a.img}`;
   const src = a.src.split(',').map((k) => SOURCES[k]);
-  const crumb = a.c === 'ammps' ? `<a href="${url(AMMPS_HUB)}">${c.tag}</a>` : a.c === 'transport' ? `<a href="https://www.tecxodus.com/transport-distribution-maroc/">${c.tag}</a>` : a.slug === HUB || a.c === 'actu' ? c.tag : `<a href="${url(HUB)}">${c.tag}</a>`;
+  const crumb = a.svc ? `<a href="https://www.tecxodus.com/${svc}/">${esc(svcName)}</a>` : a.c === 'ammps' ? `<a href="${url(AMMPS_HUB)}">${c.tag}</a>` : a.c === 'transport' ? `<a href="https://www.tecxodus.com/transport-distribution-maroc/">${c.tag}</a>` : a.slug === HUB || a.c === 'actu' ? c.tag : `<a href="${url(HUB)}">${c.tag}</a>`;
   const graph = [
     { '@type': 'BlogPosting', '@id': `${canon}#article`, headline: a.t, description: a.d, inLanguage: 'fr-MA', datePublished: a.date, dateModified: a.date, author: ORG, publisher: ORG, image: `${img}.webp`, mainEntityOfPage: { '@type': 'WebPage', '@id': canon }, isPartOf: { '@type': 'Blog', '@id': `${WWW}#blog`, name: 'Blog Tecxodus', url: WWW }, citation: src.map((s) => s[0]), keywords: a.k },
     { '@type': 'BreadcrumbList', itemListElement: [['Accueil', 'https://www.tecxodus.com/'], ['Blog', WWW], [a.t, canon]].map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) },
@@ -310,7 +328,7 @@ fs.writeFileSync(idxPath, idx);
 const llPath = path.join(ROOT, 'llms.txt');
 const section = (title, list) => `## ${title}\n${list.map((a) => `- ${a.t} : ${url(a.slug)}`).join('\n')}\n`;
 const ll = setCount(read(llPath), /(Blog et index des )\d+( articles)/, 'llms.txt').replace(/\s*<!-- prix -->[\s\S]*?<!-- \/prix -->\s*/g, '\n').trimEnd();
-fs.writeFileSync(llPath, `${ll}\n\n<!-- prix -->\n${section('Actualité logistique, douane et commerce au Maroc (fin 2026 et 2027)', articles.filter((a) => a.c === 'actu'))}\n${section('Prix des prestations 3PL et coûts AMMPS au Maroc (estimations hors taxes)', articles.filter((a) => a.c === 'prix' || a.c === 'ammps'))}\n${section('Transport de marchandises au Maroc : prix, camions et contrats', articles.filter((a) => a.c === 'transport'))}<!-- /prix -->\n`);
+fs.writeFileSync(llPath, `${ll}\n\n<!-- prix -->\n${section('Actualité logistique, douane et commerce au Maroc (fin 2026 et 2027)', articles.filter((a) => a.c === 'actu'))}\n${section('Prix des prestations 3PL et coûts AMMPS au Maroc (estimations hors taxes)', articles.filter((a) => a.c === 'prix' || a.c === 'ammps'))}\n${section('Transport de marchandises au Maroc : prix, camions et contrats', articles.filter((a) => a.c === 'transport'))}\n${section('Situations concrètes : plan, budget et demande de devis logistique à Casablanca', articles.filter((a) => a.c === 'projet'))}<!-- /prix -->\n`);
 
 fs.writeFileSync(slugsPath, `${JSON.stringify([...onWww].sort(), null, 2)}\n`);
 console.log({ articles: articles.length, total, words: articles.map((a) => a.body.split(/\s+/).length).join(' '), www: onWww.size });
