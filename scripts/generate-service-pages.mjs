@@ -76,7 +76,8 @@ const pages = fill(read('editorial/services/pages.txt').replace(/\r/g, '')).spli
   const [head, ...rest] = b.split(/^---$/m);
   const [slug, ...meta] = head.trim().split('\n');
   const m = Object.fromEntries(meta.map((x) => [x.slice(0, x.indexOf(':')), x.slice(x.indexOf(':') + 1).trim()]));
-  return { slug: slug.trim(), ...m, ...body(rest.join('---')) };
+  const [date, dateFr] = (m.date ?? `${DATE}|${DATE_FR}`).split('|');
+  return { slug: slug.trim(), ...m, date, dateFr, ...body(rest.join('---')) };
 });
 
 for (const p of pages) {
@@ -89,7 +90,7 @@ for (const p of pages) {
     dataset || { '@type': 'Service', '@id': `${url}#service`, name: p.name, serviceType: p.type, provider: { '@id': `${SITE}/#business` },
       areaServed: /maroc/.test(p.slug) ? { '@type': 'Country', name: 'Maroc' } : { '@type': 'City', name: 'Casablanca' },
       offers: (p.offers ?? '').split('||').map((o) => { const [name, price, unitText] = o.split('|'); return { '@type': 'Offer', name, priceCurrency: 'MAD', priceSpecification: { '@type': 'UnitPriceSpecification', price: price.replace(',', '.'), priceCurrency: 'MAD', valueAddedTaxIncluded: false, unitText } }; }) },
-    { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: p.s, description: p.d, inLanguage: 'fr-MA', datePublished: DATE, dateModified: DATE, author: { '@id': `${SITE}/#youssef-b` }, about: { '@id': `${url}#${p.data ? 'dataset' : 'service'}` }, breadcrumb: { '@id': `${url}#breadcrumb` }, primaryImageOfPage: `${SITE}/images/${photo(imgs[0])}.webp` },
+    { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: p.s, description: p.d, inLanguage: 'fr-MA', datePublished: p.date, dateModified: p.date, author: { '@id': `${SITE}/#youssef-b` }, about: { '@id': `${url}#${p.data ? 'dataset' : 'service'}` }, breadcrumb: { '@id': `${url}#breadcrumb` }, primaryImageOfPage: `${SITE}/images/${photo(imgs[0])}.webp` },
     { '@type': 'Person', '@id': `${SITE}/#youssef-b`, name: 'Youssef B.', jobTitle: 'Fondateur', worksFor: { '@id': `${SITE}/#business` } },
     { '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: p.faq.map(([q, a]) => ({ '@type': 'Question', name: plain(q), acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) },
     { '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Accueil', item: `${SITE}/` }, { '@type': 'ListItem', position: 2, name: p.name, item: url }] },
@@ -125,7 +126,7 @@ ${ga}
 <p>${inline(p.leadHero)}</p><div class="service-actions"><a class="btn" href="/#demande-rapide">Demander un devis ↗</a><a class="btn ghost" href="${wa}" rel="noopener" target="_blank">Échanger sur WhatsApp ↗</a></div></div>
 <article class="article"><div class="crumb"><a href="/">Accueil</a> / ${esc(p.name)}</div>
 <div class="article-content">
-<p class="byline">Par Youssef B., fondateur de Tecxodus · Mis à jour le ${DATE_FR}</p>
+<p class="byline">Par Youssef B., fondateur de Tecxodus · Mis à jour le ${p.dateFr}</p>
 <p class="answer"><strong>En bref :</strong> ${inline(p.lead)}</p>
 <div class="kpis">${p.kpi.split('||').map((k) => { const [b, t] = k.split('|'); return `<div class="kpi"><b>${nb(esc(b))}</b><span>${esc(t)}</span></div>`; }).join('')}</div>
 ${p.html}
@@ -152,13 +153,17 @@ fs.writeFileSync(at('data/prix-logistique-maroc.csv'), `\ufeff${[[...CSV[0], 'da
 let map = read('sitemap-main.xml');
 for (const p of pages) {
   const loc = `${SITE}/${p.slug}/`;
-  if (!map.includes(`<loc>${loc}</loc>`)) map = map.replace('</urlset>', `<url><loc>${loc}</loc><lastmod>${DATE}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url></urlset>`);
+  if (!map.includes(`<loc>${loc}</loc>`)) map = map.replace('</urlset>', `<url><loc>${loc}</loc><lastmod>${p.date}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url></urlset>`);
 }
 fs.writeFileSync(at('sitemap-main.xml'), map);
 console.log(pages.map((p) => `${p.slug} title=${p.s.length} desc=${p.d.length} faq=${p.faq.length}`).join('\n'));
 
 // One link from each closely related article to its service page (idempotent, rerun after the article generators).
 const LINKS = {
+  'acheteurs-logistique-maroc': ['Espace acheteurs : prix et modèle de consultation logistique', 'appel-offres-logistique-maroc rfi-rfq-rfp-consultation-logistique cahier-charges-entreposage-logistique contrat-entreposage-clauses-operationnelles'],
+  'stockage-debord-casablanca': ['Stock de débord à Casablanca : prix et mise en place', 'offre-tecxodus-stock-debord stockage-saisonnier-pics-activite usine-stock-produits-finis-externaliser'],
+  'copacking-fardelage-casablanca': ['Copacking et fardelage à Casablanca : services et prix', 'prix-copacking-maroc conditionnement-a-facon-logistique copacking-definition-entrepot offre-tecxodus-copacking-kit offre-tecxodus-fardelage-emballage valider-echantillon-pilote-copacking nomenclature-composants-kit-copacking reconcilier-composants-apres-copacking preparation-kit-coffret-entrepot coffrets-ramadan-2027-delai-budget reetiquetage-urgent-stock-importe prix-etiquetage-reetiquetage-maroc'],
+  'inventaire-externalise-maroc': ['Inventaire externalisé au Maroc : prix et méthode', 'prix-inventaire-externalise-maroc inventaire-cloture-exercice-entrepot inventaire-tournant-comptage-abc ecart-inventaire-entrepot-enquete inventaire-stock-externalise inventaire-initial-externaliser-stock'],
   'preparation-de-commandes-casablanca': ['Préparation de commandes à Casablanca : services et prix', 'pick-and-pack-maroc-entrepot picking-entrepot-definition-processus picking-par-lot-ou-par-commande preparation-commandes-gms preparation-commandes-multi-references preparation-commande-article-unique preparation-commandes-fulfillment-difference kpi-preparation-commandes-entrepot sla-preparation-commandes reduire-erreurs-preparation delai-preparation-commande-facteurs prix-preparation-commandes-b2b-maroc offre-tecxodus-preparation-commandes-regles vagues-preparation-entrepot logistique-grossiste-entrepot-preparation'],
   'transport-distribution-maroc': ['Transport et distribution au Maroc depuis Casablanca', 'prix-transport-marchandises-maroc transport-casablanca-tanger-prix transport-casablanca-agadir-prix transport-casablanca-marrakech-palette-camion transport-casablanca-fes-meknes-tournee transport-casablanca-oujda-nador transport-laayoune-dakhla-casablanca affretement-camion-complet-maroc messagerie-groupage-lot-partiel-choisir groupage-palettes-maroc-reduire-prix quel-camion-combien-palettes metre-lineaire-plancher-calcul poids-volumetrique-colis-calcul retour-a-vide-prix-transport location-camion-chauffeur-ou-transporteur camion-hayon-quand-demander attente-dechargement-facturation livraison-rendez-vous-grande-distribution tarif-transport-contrat-annuel-ou-voyage appel-offres-transport-grille-comparaison comparer-offre-entreposage-transport devis-livraison-marchandises-informations livraison-marchandises-plusieurs-destinations organiser-livraisons-entrepot-casablanca prestataire-entreposage-transport entreposage-avec-livraison-casablanca offre-tecxodus-expedition-transport-etude offre-tecxodus-stock-b2b-distribution preparer-stock-enlevement-transporteur prix-gasoil-clause-transport-maroc societes-livraison-ecommerce-maroc suivi-stock-et-livraison-logistique'],
   'entrepot-a-louer-casablanca': ['Entrepôt à louer à Casablanca : loyers et solutions', 'entrepot-propre-ou-3pl-cout prix-stockage-palette-casablanca stock-debord-ponctuel-externaliser calcul-surface-entrepot-zones questions-visite-entrepot-logistique entrepot-plateforme-logistique-centre-distribution entreposage-courte-ou-longue-duree entreposage-particulier-casablanca prix-entreposage-casablanca-facteurs'],

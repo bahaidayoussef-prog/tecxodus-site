@@ -316,3 +316,253 @@ Citation proposée : « Tecxodus, Baromètre des prix logistiques au Maroc, déc
 = Un éditeur de logiciels de transport publie 11 à 14 DH hors taxes par kilomètre pour un porteur de 19 t et 13 à 17 DH pour une semi-remorque, en 2026.
 ? Combien coûte un prestataire 3PL au Maroc ?
 = Pour 40 palettes en stock, un conteneur par mois et 480 lignes préparées, notre exemple donne {{17.5*H+24*C/10+40*30*S+480*L+30*C/10+1000*H/250}} DH par mois hors transport.
+
+@@ acheteurs-logistique-maroc
+date: 2026-12-30|30 décembre 2026
+name: Espace acheteurs : consulter un prestataire logistique
+tag: Achats · Appels d’offres · Logistique au Maroc
+h1: Acheteurs : consultez un prestataire logistique à Casablanca sur une base claire
+s: Acheteurs : consultation logistique au Maroc | Tecxodus
+d: Acheteurs PME et grands comptes : prix unitaires, modèle Excel de consultation et critères pour le stockage, le débord, le copacking, la PLV et l’inventaire.
+leadHero: Stockage, débord, copacking, fardelage, PLV ou inventaire : téléchargez le modèle de consultation, comparez trois offres et envoyez-nous la vôtre.
+img: entreposage,operations
+alt: Marchandises stockées dans l’entrepôt|Opérations logistiques en cours
+wa: Bonjour Tecxodus, je consulte pour une prestation logistique. Société : … Besoin : stockage, débord, copacking, fardelage, PLV ou inventaire. Volume : … Date de démarrage : … Date limite de réponse : …
+kpi: 100–20 000 m²|de surface modulable||6|prestations sur une seule consultation||{{S}} DH|par palette et par jour||WMS|accès client au stock
+type: Prestations logistiques pour entreprises : stockage, débord, copacking, fardelage, PLV, inventaire
+offers: Stockage|{{S}}|par palette et par jour||Préparation de commande|{{L}}|par ligne de commande
+rel: appel-offres-logistique-maroc,rfi-rfq-rfp-consultation-logistique,cahier-charges-entreposage-logistique,comparer-offres-prestataires-logistiques-perimetre,contrat-entreposage-clauses-operationnelles,budget-logistique-mensuel-distributeur
+---
+> Pour obtenir des offres comparables, envoyez à chaque prestataire les mêmes volumes, les mêmes opérations et la même grille de prix unitaires. Notre modèle Excel gratuit contient ces trois éléments et calcule le coût annuel de trois offres. Vous pouvez l’utiliser avec ou sans Tecxodus.
+## Le modèle de consultation à télécharger
+[Télécharger le modèle Excel](/data/modele-consultation-logistique.xlsx), sans formulaire ni inscription. Il comprend :
+- **Besoin :** produits, volumes moyens et de pointe, calendrier, contraintes ;
+- **Grille de prix :** 14 lignes à faire remplir, avec le total annuel de trois offres calculé automatiquement ;
+- **Notation :** cinq critères sur 100, avec des poids que vous modifiez ;
+- **Questions :** les points à vérifier avant de signer.
+## Six besoins, six unités de prix
+|Besoin|Unité à demander|Prix approximatif hors taxes|Détail|
+|Stockage d’exploitation|palette et jour|{{S}} DH|[entreposage](/entreposage-casablanca/)|
+|Stock de débord|palette et jour, plus entrée et sortie|{{S}} DH, puis {{f(C/10)}} DH par mouvement|[stock de débord](/stockage-debord-casablanca/)|
+|Copacking|coffret ou kit|{{H/40}} à {{H/20}} DH, 4 à 6 composants|[copacking et fardelage](/copacking-fardelage-casablanca/)|
+|Fardelage|lot|{{H/120}} à {{H/60}} DH|[copacking et fardelage](/copacking-fardelage-casablanca/)|
+|PLV|pièce, kit ou magasin|selon échantillon|[logistique PLV](/logistique-plv-casablanca/)|
+|Inventaire|palette, carton ou pièce|{{H/800}} à {{H/60}} DH par unité|[inventaire externalisé](/inventaire-externalise-maroc/)|
+Ce sont des estimations tirées de nos tarifs d’exemple. Emballages, consommables et transport sont chiffrés à part. Le devis fixe le prix final.
+## PME ou grand compte : deux façons de consulter
+|Point|PME|Grande société|
+|Point de départ|un message avec quatre chiffres|cahier des charges et grille|
+|Preuve attendue|visite et essai sur un petit volume|audit, procédures, indicateurs|
+|Prix|total mensuel facile à lire|prix unitaires et scénario de pointe|
+|Contrat|simple, sortie claire|niveaux de service, assurance, confidentialité|
+|Démarrage|un premier lot|un site, une gamme ou une région pilote|
+## Ce que vos équipes peuvent vérifier chez nous
+- **Achats :** prix poste par poste, avec la cadence utilisée pour le calcul.
+- **Supply chain :** accès WMS au stock et à l’avancement des préparations.
+- **Qualité :** application de vos modes opératoires, contrôle par échantillon au niveau que vous fixez.
+- **Marketing :** accord de confidentialité signé sur demande avant un lancement.
+- **Audit :** visite du site d’Aïn Sebaâ sur demande.
+Jumia, Marjane, Mars, L’Oréal, LG et Samsung font partie des noms qui nous ont confié des opérations.
+## Les pièces du dossier fournisseur
+Votre procédure de référencement demande sans doute des documents : registre de commerce, ICE, attestations fiscale et sociale, assurance, coordonnées bancaires. Indiquez la liste exacte dans la consultation. Si vous exigez une certification, précisez-la dès le départ : nous répondons clairement, oui ou non.
+## Du premier message au démarrage
+1. **Vous envoyez** le modèle rempli ou quatre chiffres : produit, volume, durée, date.
+2. **Nous posons nos questions** sur les points qui changent le prix.
+3. **Vous visitez** l’entrepôt ou nous venons voir le stock.
+4. **Nous chiffrons** poste par poste, avec les hypothèses écrites.
+5. **Un lot d’essai** confirme la cadence et la qualité.
+6. **Le contrat** reprend les chiffres de l’essai.
+? Le modèle Excel est-il vraiment gratuit ?
+= Oui. Il se télécharge sans inscription. La grille est neutre et vous pouvez l’envoyer à plusieurs prestataires.
+? Peut-on consulter pour une seule opération ?
+= Oui. Un débord de deux mois, une campagne de fardelage ou un inventaire peuvent être demandés seuls.
+? Combien de prestataires faut-il consulter ?
+= Trois à cinq suffisent. Avec la même grille pour tous, l’analyse prend une demi-journée au lieu d’une semaine.
+? Travaillez-vous sur le site du client ?
+= C’est possible pour la PLV, le conditionnement ou l’inventaire, après étude de l’espace, des accès et des consignes de sécurité.
+
+@@ stockage-debord-casablanca
+date: 2026-12-30|30 décembre 2026
+name: Stock de débord à Casablanca
+tag: Débord · Stockage temporaire · Casablanca
+h1: Stock de débord à Casablanca : de la place quand votre entrepôt est plein
+s: Stock de débord à Casablanca : prix et mise en place | Tecxodus
+d: Stock de débord à Casablanca pour PME et grandes sociétés : {{S}} DH par palette et par jour, entrée et sortie comptées, sans bail. Exemple pour 500 palettes.
+leadHero: Pic de ventes, arrivage en avance, travaux ou lancement : sortez le surplus et payez les palettes présentes, le temps nécessaire.
+img: stockage,reception
+alt: Palettes stockées sur rayonnage à Casablanca|Réception de palettes à quai
+wa: Bonjour Tecxodus, nous avons un stock de débord. Palettes : … Produit : … Date d’entrée : … Durée : … Sorties par semaine : … Adresse actuelle : …
+kpi: {{S}} DH|par palette et par jour||{{f(C/10)}} DH|environ par palette entrée ou sortie||100–20 000 m²|de surface modulable||0|bail à signer
+type: Stockage temporaire de palettes pour entreprises : débord, saison, arrivage, travaux
+offers: Stockage|{{S}}|par palette et par jour
+rel: stock-debord-ponctuel-externaliser,usine-stock-produits-finis-externaliser,stockage-saisonnier-pics-activite,fin-bail-entrepot-vider-60-jours,entreposage-courte-ou-longue-duree,prix-stockage-palette-casablanca
+---
+> Un stock de débord est un surplus que votre entrepôt ne peut plus recevoir pendant quelques semaines ou quelques mois. Chez Tecxodus, à Casablanca, il coûte environ {{S}} DH par palette et par jour hors taxes, plus {{f(C/10)}} DH à l’entrée et à la sortie. Quand le surplus baisse, la facture baisse.
+## Débord ou stockage d’exploitation ?
+|Question|Débord|Stockage d’exploitation|
+|Durée|quelques semaines à quelques mois|toute l’année|
+|Mouvements|peu de sorties, par palette|entrées et sorties chaque jour|
+|Contenu|quelques références en quantité|toute la gamme|
+|Suivi|quantité et lot|stock, commandes, dates|
+|Prix qui compte|jour de stockage|stockage et préparation|
+Pour une exploitation continue, voyez l’[entreposage à Casablanca](/entreposage-casablanca/) et la [préparation de commandes](/preparation-de-commandes-casablanca/).
+## Exemple : 500 palettes pendant 60 jours
+Le stock entre d’un coup, puis repart peu à peu. En moyenne, 350 palettes sont présentes.
+|Poste|Calcul|Montant|
+|Entrée|500 × {{f(C/10)}} DH|{{f(500*C/10)}} DH|
+|Stockage|350 × 60 jours × {{S}} DH|{{f(350*60*S)}} DH|
+|Sortie|500 × {{f(C/10)}} DH|{{f(500*C/10)}} DH|
+|**Total**||**{{f(1000*C/10+350*60*S)}} DH hors transport**|
+Posées au sol avec des allées, 500 palettes demandent environ 1 000 m². Un bail d’un an à 55 DH par m² et par mois coûterait {{f(1000*55*12)}} DH, avant charges, chariot et personnel. La location redevient logique si le besoin dure toute l’année.
+## Quel stock sortir en premier ?
+1. Les palettes complètes d’une seule référence.
+2. Les produits dont la prochaine vente est connue et lointaine.
+3. Les emballages et les articles de campagne.
+4. Les retours fournisseurs en attente.
+Gardez chez vous les références demandées chaque jour. Un aller-retour pour deux cartons coûte plus cher qu’un mois de stockage de la palette.
+## Garder la maîtrise du stock sorti
+- un bon d’entrée par camion, avec référence, quantité et lot ;
+- un accès WMS pour voir ce qui reste ;
+- une liste de personnes autorisées à demander une sortie ;
+- une date de revue fixée dès le premier jour.
+Cette date évite le piège classique : un débord de deux mois encore présent un an plus tard.
+## Les données pour un prix rapide
+- nombre de palettes, dimensions et poids ;
+- produit, contraintes de température ou de sécurité ;
+- date d’entrée et durée ;
+- rythme des sorties ;
+- adresse actuelle et moyens de chargement.
+Le transport du surplus peut partir dans nos camions ou chez un partenaire. La place et le délai sont confirmés après lecture de ces données.
+? Combien coûte un stock de débord à Casablanca ?
+= Environ {{S}} DH par palette et par jour hors taxes, plus {{f(C/10)}} DH à l’entrée et à la sortie. Demandez si un minimum s’applique à votre volume.
+? Quelle est la durée minimale ?
+= Elle est fixée au devis selon le volume et le produit. Annoncez une date de sortie probable, même approximative.
+? Peut-on sortir une partie des palettes ?
+= Oui, sur demande d’une personne autorisée. La facturation suit ensuite les palettes restantes.
+? Peut-on livrer nos clients depuis le débord ?
+= Oui. Le stock peut partir directement vers vos clients ou vos magasins, sans repasser par votre entrepôt.
+
+@@ copacking-fardelage-casablanca
+date: 2026-12-30|30 décembre 2026
+name: Copacking et fardelage à Casablanca
+tag: Copacking · Fardelage · Conditionnement à façon
+h1: Copacking et fardelage à Casablanca : lots, coffrets et mise sous film
+s: Copacking et fardelage à Casablanca : prix | Tecxodus
+d: Copacking et fardelage à Casablanca : lots dès {{H/120}} DH, coffrets de {{H/40}} à {{H/20}} DH, étiquetage et contrôle. Calcul du délai et du budget pour vos opérations.
+leadHero: Lots promotionnels, coffrets, ajout d’un cadeau, étiquetage ou remise en carton : dans notre entrepôt ou sur votre site, après étude.
+img: preparation,operations
+alt: Opération de conditionnement en entrepôt|Équipe en opération logistique
+wa: Bonjour Tecxodus, j’ai une opération de copacking ou de fardelage. Produit : … Quantité : … Composition du lot : … Film, manchon ou boîte : … Date de livraison : …
+kpi: {{H/120}}–{{H/60}} DH|le lot simple||{{H/40}}–{{H/20}} DH|le coffret de 4 à 6 éléments||100 000|pièces par jour atteintes sur une campagne PLV||GS1|étiquetage logistique
+type: Conditionnement secondaire : mise en lot, fardelage, coffrets, kits, étiquetage
+offers: Mise en lot, fardelage|{{H/60}}|par lot||Coffret de 4 à 6 composants|{{H/20}}|par coffret
+rel: prix-copacking-maroc,conditionnement-a-facon-logistique,valider-echantillon-pilote-copacking,nomenclature-composants-kit-copacking,coffrets-ramadan-2027-delai-budget,reetiquetage-urgent-stock-importe
+---
+> Le copacking consiste à regrouper ou reconditionner des produits déjà finis : lot promotionnel, coffret, kit, ajout d’un échantillon. Le fardelage les réunit sous un film ou un manchon. À Casablanca, comptez environ {{H/120}} à {{H/60}} DH de main-d’œuvre par lot simple, hors taxes et hors emballage.
+## Les opérations et leur prix
+|Opération|Cadence par personne|Prix approximatif|
+|Lot de 2 à 6 produits, film ou manchon|60 à 120 par heure|{{H/120}} à {{H/60}} DH|
+|Ajout d’un cadeau ou d’un échantillon|100 à 200 par heure|{{H/200}} à {{H/100}} DH|
+|Étiquetage simple|200 à 400 par heure|{{H/400}} à {{H/200}} DH|
+|Coffret de 4 à 6 composants|20 à 40 par heure|{{H/40}} à {{H/20}} DH|
+|Déballage et remise en carton|100 à 200 par heure|{{H/200}} à {{H/100}} DH|
+Le calcul est transparent : {{H}} DH par heure d’opérateur, divisés par la cadence. Un essai chronométré remplace ensuite ces moyennes.
+## Copacking, fardelage, PLV : ne pas confondre
+|Terme|Ce que l’on fait|Exemple|
+|Fardelage|réunir des unités identiques ou proches|2 shampoings sous film|
+|Copacking|composer une nouvelle unité de vente|coffret crème, savon, brosse|
+|PLV|préparer le matériel de communication|présentoir et affiches par magasin|
+|Filmage|stabiliser une palette pour le transport|film autour de 40 cartons|
+Pour les présentoirs et les kits par magasin, voyez la [logistique PLV à Casablanca](/logistique-plv-casablanca/).
+## Exemple : 50 000 lots de deux produits
+|Donnée|Calcul|Résultat|
+|Heures de travail|50 000 ÷ 90 par heure|{{f(50000/90)}} heures|
+|Équipe de 10 personnes|{{f(50000/90)}} ÷ 80 heures par jour|7 jours|
+|Main-d’œuvre|{{f(50000/90)}} × {{H}} DH|{{f(50000/90*H)}} DH|
+|**Par lot**||**{{H/90}} DH**|
+Ajoutez la mise en place, le film ou le manchon, l’étiquette et le contrôle. Avec une seule équipe, chaque arrêt pour un composant manquant décale la livraison d’autant.
+## Ce qui protège votre marge
+1. **Un échantillon signé.** Il fixe le sens, le serrage et la place de l’étiquette.
+2. **Un essai de 50 unités.** Il donne la vraie cadence avant la signature du prix.
+3. **Un taux de perte annoncé.** Deux ou trois pour cent de composants en plus évitent un arrêt.
+4. **Un nouveau code-barres**, si le lot devient une unité de vente différente.
+5. **Un rapprochement final.** Composants reçus, utilisés, cassés, rendus.
+## Produits qui demandent une vérification
+Pour un aliment, un cosmétique ou un produit de santé, le lieu et l’opération peuvent demander une autorisation ou des conditions particulières. Transmettez le produit exact : nous vérifions avant de chiffrer, et nous refusons si la règle n’est pas respectée.
+## Ce qu’il faut nous envoyer
+- photo ou échantillon du résultat attendu ;
+- liste des composants et quantités ;
+- emballage : fourni par vous ou à trouver ;
+- nombre d’unités, versions et date de livraison ;
+- palettisation et adresses de livraison.
+? Combien coûte le fardelage au Maroc ?
+= Environ {{H/120}} à {{H/60}} DH de main-d’œuvre par lot de 2 à 6 produits, hors taxes. Le film ou le manchon s’ajoute.
+? Quelle quantité minimale faut-il ?
+= Il n’y a pas de seuil technique, mais la mise en place pèse lourd sur une petite série. En dessous de 500 unités, demandez un prix global.
+? Fournissez-vous les emballages ?
+= Cela se décide au devis. Vous pouvez les fournir ou nous demander d’étudier l’achat.
+? Pouvez-vous travailler chez nous ?
+= Oui, après étude de l’espace, des accès et des consignes. C’est souvent utile quand le stock est déjà sur votre site.
+
+@@ inventaire-externalise-maroc
+date: 2026-12-30|30 décembre 2026
+name: Inventaire externalisé au Maroc
+tag: Inventaire · Comptage · Entrepôts et magasins
+h1: Inventaire externalisé au Maroc : une équipe pour compter vos stocks
+s: Inventaire externalisé au Maroc : prix et méthode | Tecxodus
+d: Inventaire externalisé au Maroc : palettes, cartons et pièces comptés sur votre site ou dans notre entrepôt. Prix par unité, méthode et exemple calculé.
+leadHero: Clôture d’exercice, changement de logiciel, transfert ou doute sur un stock : confiez le comptage à une équipe extérieure et gardez la vôtre au travail.
+img: operations,stockage
+alt: Opérations de contrôle en entrepôt|Allée de stockage à compter
+wa: Bonjour Tecxodus, nous cherchons une équipe pour un inventaire. Lieu : … Palettes : … Références : … Pièces à l’unité : … Date souhaitée : … Lecture de code-barres : oui ou non.
+kpi: {{H/100}}–{{H/60}} DH|par palette homogène||{{H/300}}–{{H/150}} DH|par carton fermé||{{H/800}}–{{H/400}} DH|par pièce||2|comptages sur les écarts
+type: Inventaire physique externalisé : comptage de palettes, cartons et pièces, recomptage et rapport d’écarts
+offers: Comptage d’une palette homogène|{{H/60}}|par palette
+rel: prix-inventaire-externalise-maroc,inventaire-cloture-exercice-entrepot,inventaire-tournant-comptage-abc,ecart-inventaire-entrepot-enquete,inventaire-stock-externalise,inventaire-initial-externaliser-stock
+---
+> Un inventaire externalisé confie le comptage de votre stock à une équipe extérieure, sur votre site ou en entrepôt. À titre d’estimation hors taxes, comptez {{H/100}} à {{H/60}} DH par palette homogène, {{H/300}} à {{H/150}} DH par carton et {{H/800}} à {{H/400}} DH par pièce, plus la préparation et les écarts.
+## Quand faire appel à une équipe extérieure
+- la clôture approche et vos magasiniers doivent continuer à livrer ;
+- vous changez de logiciel, de dépôt ou de prestataire ;
+- le stock informatique et le stock réel s’éloignent ;
+- un associé, un acheteur ou un auditeur demande un comptage indépendant ;
+- plusieurs magasins doivent être comptés à la même date.
+## Exemple : 2 000 palettes et 30 000 pièces
+|Étape|Calcul|Montant|
+|Préparation des zones et des listes|16 heures × {{H}} DH|{{16*H}} DH|
+|Comptage des palettes|2 000 ÷ 75 par heure × {{H}} DH|{{f(2000/75*H)}} DH|
+|Comptage des pièces|30 000 ÷ 500 par heure × {{H}} DH|{{f(30000/500*H)}} DH|
+|Second comptage sur 20 %|environ 17 heures × {{H}} DH|{{f(17*H)}} DH|
+|Recherche des écarts|16 heures × {{H}} DH|{{16*H}} DH|
+|Chariot avec cariste|10 heures × {{C}} DH|{{10*C}} DH|
+|**Total**||**{{f(16*H+2000/75*H+30000/500*H+17*H+16*H+10*C)}} DH**|
+Cela représente environ 136 heures de comptage et de contrôle, soit neuf personnes pendant deux jours. Le déplacement, le travail de nuit ou de week-end et le matériel de lecture s’ajoutent.
+## Notre méthode en cinq étapes
+1. **Préparer :** plan des zones, étiquettes, règle de comptage, heure d’arrêt des mouvements.
+2. **Tester :** une allée comptée ensemble pour vérifier la règle.
+3. **Compter :** une zone par équipe, sans afficher la quantité attendue.
+4. **Recompter :** une autre personne reprend les écarts et les produits chers.
+5. **Rendre :** un fichier par référence, avec quantité théorique, quantité comptée et écart.
+Vous validez les écarts. Nous ne corrigeons jamais vos stocks à votre place.
+## Ce que vous préparez de votre côté
+|Avant|Pendant|Après|
+|solder les réceptions en cours|une personne qui connaît les produits|valider les écarts|
+|isoler les produits cassés ou bloqués|bloquer les sorties ou les noter|chercher les causes|
+|fournir le fichier des références|ouvrir les accès et les zones|mettre à jour le logiciel|
+Un entrepôt rangé la veille se compte nettement plus vite. C’est la première économie possible.
+## Annuel, tournant ou ponctuel ?
+L’inventaire annuel donne une photo complète. L’inventaire tournant compte quelques références chaque semaine et corrige les erreurs plus tôt. Un comptage ponctuel suffit pour une gamme sensible. Pour la valeur comptable et les obligations de clôture, votre comptable ou votre commissaire aux comptes fixe les règles.
+## Les données pour un prix rapide
+- adresse et surface du site ;
+- nombre de palettes, de références et de pièces à l’unité ;
+- codes-barres présents ou non ;
+- numéros de lot ou de série à relever ;
+- date, horaires et possibilité d’arrêter les mouvements.
+? Combien coûte un inventaire externalisé ?
+= Dans notre exemple de 2 000 palettes et 30 000 pièces, environ {{f(16*H+2000/75*H+30000/500*H+17*H+16*H+10*C)}} DH hors taxes, hors déplacement et horaires spéciaux.
+? Intervenez-vous en dehors de Casablanca ?
+= L’intervention est étudiée selon la ville, la durée et la taille de l’équipe. Le déplacement est chiffré à part.
+? Faut-il arrêter l’activité ?
+= Le comptage est plus fiable sans mouvement. Si l’arrêt est impossible, on travaille zone par zone et chaque sortie est notée.
+? Remettez-vous un certificat d’inventaire ?
+= Nous remettons un rapport de comptage et d’écarts. Une attestation comptable relève de votre expert-comptable ou de votre commissaire aux comptes.

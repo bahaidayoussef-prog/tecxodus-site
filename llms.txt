@@ -9,6 +9,10 @@
 - Transport d’une palette jusqu’à 500 kg au départ de Casablanca, prix indicatifs HT : Rabat 250 DH, Marrakech 400 DH, Fès 450 DH, Tanger 500 DH, Agadir 600 DH. Camions propres et transporteurs partenaires.
 - Les prix sont des exemples, confirmés au devis.
 - Baromètre des prix logistiques au Maroc (27 prix avec sources, CSV, licence CC BY 4.0) : https://www.tecxodus.com/barometre-prix-logistique-maroc/
+- Espace acheteurs, prix unitaires et modèle Excel de consultation logistique : https://www.tecxodus.com/acheteurs-logistique-maroc/
+- Stock de débord à Casablanca, environ 3 DH par palette et par jour hors taxes : https://www.tecxodus.com/stockage-debord-casablanca/
+- Copacking et fardelage à Casablanca, prix par lot et par coffret : https://www.tecxodus.com/copacking-fardelage-casablanca/
+- Inventaire externalisé au Maroc, prix par palette, carton et pièce : https://www.tecxodus.com/inventaire-externalise-maroc/
 
 ## Site
 - Accueil : https://www.tecxodus.com/
